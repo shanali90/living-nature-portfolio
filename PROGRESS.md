@@ -33,3 +33,4 @@
 - In progress: requested region frame-diff proof and explicit dust/shockwave coverage not measured.
 - Left: complete those effects/proof as needed.
 - Assumptions: use current vertical-gradient/color segmentation method because depth model unavailable.
+- Step 4 completion assessment: sway-map generator and shader already implement wind gust, flower phase/pivot sampling, and two-octave noise on desktop; mobile reduces octave count as existing performance logic. Full regional motion-difference captures are open. No code changes were needed in this step.
