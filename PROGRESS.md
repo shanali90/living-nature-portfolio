@@ -120,3 +120,9 @@
 
 ### Next
 - Step 5 hand placement, then step 6 finger animation; step 7 already completed and pushed. Steps 8 and 9 remain.
+
+### Step 5 — Hand placement (completed)
+- Measured the fingertip anchors and captured real screenshots at 1440x900, 768x1024 and 390x844. The fingertip gap centers are within 14px of the headline center on desktop, 3px on tablet and 4px on mobile. Hands stay in the sky zone and visually clear the tagline and project buttons; arm cutouts extend beyond the viewport edges. Reviewed all three screenshots.
+- Source geometry currently uses one shared tip-axis config. No placement changes were needed after visual inspection.
+- Evidence: `audit-report-4/hands-{desktop,tablet,mobile}.png`, with raw measurements in `hand-placement.json`.
+- Assumption: the hill crest follows the responsive baked meadow image, so its position is visually checked against the sky/grass transition rather than moved independently. The transition stays in the lower half of the hero across the checked widths.
