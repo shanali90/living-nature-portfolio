@@ -22,3 +22,14 @@
 - In progress: step 3 butterfly state-machine rebuild.
 - Left: complete steps 3–9; step 0 README screenshot and visual crop proofs remain open.
 - Assumptions: do not re-run the hands extraction after user reports jagged contour without a precise original-source crop mapping; treat it as open until that contour is directly proven.
+## Step 3 — Butterflies
+- Done: retained existing split left/right sprite assets, 8 sprite cap, reduced-motion branch, and CSS/WAAPI flight paths. Rebuilt clean sprite cutouts in step 2.
+- In progress: requested shared state machine, content/hand-following perches, scroll migration, early takeoff triggers, and 120-second transition log are not implemented or proven. Existing implementation is deterministic looping flight, so not equivalent.
+- Left: finish those behaviors and capture state transition evidence.
+- Assumptions: keep existing motion implementation as baseline while extending, rather than replacing sprites/components wholesale.
+
+## Step 4 — Meadow liveness
+- Done: ran `scripts/build-sway-map.py`; generated 1344x756 map and 14 flower perch anchors. Existing scene already has shader meadow, motion, cloud parallax, and reduced motion.
+- In progress: requested region frame-diff proof and explicit dust/shockwave coverage not measured.
+- Left: complete those effects/proof as needed.
+- Assumptions: use current vertical-gradient/color segmentation method because depth model unavailable.
