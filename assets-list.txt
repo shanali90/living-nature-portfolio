@@ -1,0 +1,138 @@
+
+    Directory: C:\Users\shana\OneDrive\Documents\Modern portfolio\public\assets
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          12/12/2026  6:34 am                butterflies
+d----          12/12/2026  4:03 am                hands
+-a---          12/12/2026  6:35 am          80944 cloud-band-high.webp
+-a---          12/12/2026  6:35 am          76252 cloud-band-horizon.webp
+-a---          12/12/2026  6:35 am          70140 cloud-band-mid.webp
+-a---          15/12/2026 10:33 am            901 flower-perches.json
+-a---          12/12/2026  3:44 pm          63028 hand-human-mesh.json
+-a---          15/12/2026 10:14 am         120480 hand-human.webp
+-a---          12/12/2026  3:44 pm          50781 hand-robot-mesh.json
+-a---          15/12/2026 10:14 am         117158 hand-robot.webp
+-a---          15/12/2026  2:29 pm         171609 meadow-1280.avif
+-a---          15/12/2026  2:29 pm         175748 meadow-1280.webp
+-a---          15/12/2026 10:12 am         323694 meadow-1920.avif
+-a---          15/12/2026 10:12 am         321944 meadow-1920.webp
+-a---          15/12/2026 10:12 am         507307 meadow-2560.avif
+-a---          15/12/2026 10:12 am         491926 meadow-2560.webp
+-a---          15/12/2026 10:12 am         839575 meadow-3840.avif
+-a---          15/12/2026 10:12 am         820756 meadow-3840.webp
+-a---          15/12/2026  2:29 pm          78310 meadow-768.avif
+-a---          15/12/2026  2:29 pm          79328 meadow-768.webp
+-a---          12/12/2026  3:06 am         642681 meadow-backdrop.jpg
+-a---          12/12/2026  3:06 am         155588 meadow-backdrop.webp
+-a---          15/12/2026  3:01 pm         171176 meadow-clean-v8-1280.avif
+-a---          15/12/2026  3:01 pm         175244 meadow-clean-v8-1280.webp
+-a---          15/12/2026  3:01 pm         323274 meadow-clean-v8-1920.avif
+-a---          15/12/2026  3:01 pm         321508 meadow-clean-v8-1920.webp
+-a---          15/12/2026  3:01 pm         507161 meadow-clean-v8-2560.avif
+-a---          15/12/2026  3:01 pm         490564 meadow-clean-v8-2560.webp
+-a---          15/12/2026  3:01 pm         840599 meadow-clean-v8-3840.avif
+-a---          15/12/2026  3:01 pm         812766 meadow-clean-v8-3840.webp
+-a---          15/12/2026  3:01 pm          78206 meadow-clean-v8-768.avif
+-a---          15/12/2026  3:01 pm          79170 meadow-clean-v8-768.webp
+-a---          15/12/2026  3:01 pm         290833 meadow-clean-v8-portrait-1170.avif
+-a---          15/12/2026  3:01 pm         288674 meadow-clean-v8-portrait-1170.webp
+-a---          15/12/2026  3:01 pm         362395 meadow-clean-v8-portrait-1560.avif
+-a---          15/12/2026  3:01 pm         399914 meadow-clean-v8-portrait-1560.webp
+-a---          15/12/2026  3:01 pm         183340 meadow-clean-v8-portrait-780.avif
+-a---          15/12/2026  3:01 pm         180662 meadow-clean-v8-portrait-780.webp
+-a---          15/12/2026 10:13 am         289425 meadow-portrait-1170.avif
+-a---          15/12/2026 10:13 am         288698 meadow-portrait-1170.webp
+-a---          15/12/2026 10:13 am         360367 meadow-portrait-1560.avif
+-a---          15/12/2026 10:13 am         399980 meadow-portrait-1560.webp
+-a---          15/12/2026 10:13 am         183020 meadow-portrait-780.avif
+-a---          15/12/2026 10:13 am         180946 meadow-portrait-780.webp
+-a---          15/12/2026 10:33 am         348027 meadow-sway-map.png
+-a---          12/12/2026  5:10 am         120541 underground-1280.avif
+-a---          12/12/2026  5:10 am         192498 underground-1280.webp
+-a---          12/12/2026  5:10 am         329382 underground-1920.avif
+-a---          12/12/2026  5:10 am         465464 underground-1920.webp
+-a---          12/12/2026  5:10 am         569717 underground-2560.avif
+-a---          12/12/2026  5:10 am         820786 underground-2560.webp
+-a---          12/12/2026  5:10 am         964489 underground-3840.avif
+-a---          12/12/2026  5:09 am        1464908 underground-3840.webp
+-a---          12/12/2026  5:10 am          44172 underground-768.avif
+-a---          12/12/2026  5:10 am          69946 underground-768.webp
+-a---          12/12/2026  6:35 am         784529 underground-tall-1280.avif
+-a---          12/12/2026  6:35 am         816554 underground-tall-1280.webp
+-a---          12/12/2026  6:35 am        1335210 underground-tall-1664.avif
+-a---          12/12/2026  6:35 am        1387166 underground-tall-1664.webp
+-a---          12/12/2026  6:35 am         291841 underground-tall-768.avif
+-a---          12/12/2026  6:35 am         306282 underground-tall-768.webp
+
+    Directory: C:\Users\shana\OneDrive\Documents\Modern portfolio\public\assets\butterflies
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          15/12/2026 10:14 am           3194 bf-extra-i-left.webp
+-a---          15/12/2026 10:14 am           3150 bf-extra-i-right.webp
+-a---          15/12/2026 10:14 am           5830 bf-extra-i.webp
+-a---          15/12/2026 10:15 am           2828 bf-large-g-left.webp
+-a---          15/12/2026 10:15 am           4098 bf-large-g-right.webp
+-a---          15/12/2026 10:14 am           6396 bf-large-g.webp
+-a---          15/12/2026 10:15 am           5834 bf-low-h-left.webp
+-a---          15/12/2026 10:15 am           6420 bf-low-h-right.webp
+-a---          15/12/2026 10:15 am          11130 bf-low-h.webp
+-a---          15/12/2026 10:15 am           3328 bf-mid-e-left.webp
+-a---          15/12/2026 10:15 am           3294 bf-mid-e-right.webp
+-a---          15/12/2026 10:15 am           6010 bf-mid-e.webp
+-a---          15/12/2026 10:15 am           4412 bf-sky-a-left.webp
+-a---          15/12/2026 10:15 am           4540 bf-sky-a-right.webp
+-a---          15/12/2026 10:15 am           8248 bf-sky-a.webp
+-a---          15/12/2026 10:15 am           3854 bf-sky-b-left.webp
+-a---          15/12/2026 10:15 am           4496 bf-sky-b-right.webp
+-a---          15/12/2026 10:15 am           7768 bf-sky-b.webp
+-a---          15/12/2026 10:15 am           6414 bf-sky-c-left.webp
+-a---          15/12/2026 10:15 am           5860 bf-sky-c-right.webp
+-a---          15/12/2026 10:15 am          10948 bf-sky-c.webp
+-a---          15/12/2026 10:15 am           4474 bf-sky-d-left.webp
+-a---          15/12/2026 10:15 am           3762 bf-sky-d-right.webp
+-a---          15/12/2026 10:15 am           7446 bf-sky-d.webp
+
+    Directory: C:\Users\shana\OneDrive\Documents\Modern portfolio\public\assets\hands
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          12/12/2026  4:04 am                halftone
+d----          12/12/2026  4:04 am                photoreal
+
+    Directory: C:\Users\shana\OneDrive\Documents\Modern portfolio\public\assets\hands\halftone
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          12/12/2026  4:06 am           7082 human-index.webp
+-a---          12/12/2026  4:06 am           6884 human-middle.webp
+-a---          12/12/2026  4:06 am          31826 human-palm.webp
+-a---          12/12/2026  4:06 am           4774 human-pinky.webp
+-a---          12/12/2026  4:06 am           7228 human-ring.webp
+-a---          12/12/2026  4:06 am          10458 human-thumb.webp
+-a---          12/12/2026  4:06 am           9642 robot-index.webp
+-a---          12/12/2026  4:06 am          12192 robot-middle.webp
+-a---          12/12/2026  4:06 am          37288 robot-palm.webp
+-a---          12/12/2026  4:06 am           5538 robot-pinky.webp
+-a---          12/12/2026  4:06 am           9172 robot-ring.webp
+-a---          12/12/2026  4:06 am          12362 robot-thumb.webp
+
+    Directory: C:\Users\shana\OneDrive\Documents\Modern portfolio\public\assets\hands\photoreal
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          12/12/2026  4:06 am           7980 human-index.webp
+-a---          12/12/2026  4:06 am           6854 human-middle.webp
+-a---          12/12/2026  4:05 am          33870 human-palm.webp
+-a---          12/12/2026  4:06 am           4576 human-pinky.webp
+-a---          12/12/2026  4:06 am           6842 human-ring.webp
+-a---          12/12/2026  4:06 am           9280 human-thumb.webp
+-a---          12/12/2026  4:06 am          13698 robot-index.webp
+-a---          12/12/2026  4:06 am          13590 robot-middle.webp
+-a---          12/12/2026  4:06 am          51128 robot-palm.webp
+-a---          12/12/2026  4:06 am           5924 robot-pinky.webp
+-a---          12/12/2026  4:06 am           9816 robot-ring.webp
+-a---          12/12/2026  4:06 am          13260 robot-thumb.webp
+
+

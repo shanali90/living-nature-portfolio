@@ -1,0 +1,195 @@
+/* ==========================================================================
+   Underground scene (soil -> strata -> rock -> water) + hero-to-soil fade.
+   Colors are matched so there is NO hard line anywhere:
+     hero bottom  = #1d1610  ->  scene top    = #1d1610   (soil)
+     scene bottom = #17252a  ->  about/footer = #17252a   (--color-water-deep)
+   ========================================================================== */
+
+/* Hero: the meadow dissolves into dark soil at its bottom edge. */
+.hero-soil-fade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: clamp(170px, 27vh, 300px);
+  z-index: 14;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(29, 22, 16, 0) 0%,
+    rgba(29, 22, 16, 0.16) 24%,
+    rgba(29, 22, 16, 0.48) 52%,
+    rgba(29, 22, 16, 0.84) 80%,
+    #1d1610 100%
+  );
+}
+
+.ugs {
+  position: relative;
+  isolation: isolate;
+  background: #1d1610;
+  color: var(--color-ink-light);
+}
+
+/* The pinned picture lives in a full-height column; the sticky child stays in view. */
+.ugs-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.ugs-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  --ugs-water: 0;
+}
+
+.ugs-pan {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+}
+
+.ugs-pan picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.ugs-pan img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* box already has the natural aspect, so nothing is stretched */
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Keeps white text and cards readable over bright rock and water. */
+.ugs-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(14, 10, 7, 0.34) 0%,
+    rgba(14, 12, 10, 0.2) 45%,
+    rgba(10, 20, 24, 0.42) 100%
+  );
+}
+
+/* Water shimmer: only visible when the bottom (water) of the image is on screen. */
+.ugs-water {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 40%;
+  overflow: hidden;
+  opacity: var(--ugs-water);
+}
+
+.ugs-caustic {
+  position: absolute;
+  inset: -20% -30%;
+  background:
+    radial-gradient(ellipse 45% 28% at 35% 52%, rgba(138, 224, 232, 0.24) 0%, transparent 65%),
+    radial-gradient(ellipse 40% 26% at 72% 48%, rgba(164, 236, 240, 0.2) 0%, transparent 65%);
+  mix-blend-mode: screen;
+  opacity: 0.55;
+  animation: ugs-caustic 12s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.ugs-sparkle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #d8f8ff;
+  box-shadow: 0 0 8px rgba(186, 245, 255, 0.85);
+  opacity: 0;
+  will-change: transform, opacity;
+}
+.ugs-sparkle--1 { left: 28%; top: 48%; animation: ugs-twinkle 4.4s ease-in-out infinite; }
+.ugs-sparkle--2 { left: 54%; top: 62%; animation: ugs-twinkle 5.6s ease-in-out infinite -2.1s; }
+.ugs-sparkle--3 { left: 74%; top: 44%; animation: ugs-twinkle 4.9s ease-in-out infinite -1.2s; }
+
+@keyframes ugs-caustic {
+  from { transform: translate3d(-4%, -2%, 0); }
+  to   { transform: translate3d(5%, 2%, 0); }
+}
+@keyframes ugs-twinkle {
+  0%, 100% { opacity: 0; transform: scale(0.6); }
+  50%      { opacity: 0.72; transform: scale(1.1); }
+}
+
+/* Soft blends at both ends of the scene. */
+.ugs-top-fade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: clamp(220px, 32vh, 340px);
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    #1d1610 0%,
+    rgba(29, 22, 16, 0.9) 18%,
+    rgba(29, 22, 16, 0.62) 42%,
+    rgba(29, 22, 16, 0.28) 68%,
+    rgba(29, 22, 16, 0) 100%
+  );
+}
+
+.ugs-bottom-fade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: clamp(260px, 34vh, 420px);
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(23, 37, 42, 0) 0%,
+    rgba(23, 37, 42, 0.55) 45%,
+    #17252a 100%
+  );
+}
+
+/* Content (heading + cards) sits above the pinned picture. */
+.ugs-content {
+  position: relative;
+  z-index: 2;
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: clamp(96px, 14vh, 168px) clamp(16px, 5vw, 48px) clamp(200px, 26vh, 320px);
+}
+
+.ugs-content .projects-section {
+  padding: 0;
+  scroll-margin-top: 96px;
+}
+
+.ugs-content .underground-header {
+  margin-bottom: clamp(32px, 5vw, 56px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ugs-caustic,
+  .ugs-sparkle {
+    animation: none;
+  }
+  .ugs-sparkle {
+    opacity: 0;
+  }
+}
