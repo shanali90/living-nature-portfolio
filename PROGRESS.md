@@ -34,3 +34,9 @@
 - Left: complete those effects/proof as needed.
 - Assumptions: use current vertical-gradient/color segmentation method because depth model unavailable.
 - Step 4 completion assessment: sway-map generator and shader already implement wind gust, flower phase/pivot sampling, and two-octave noise on desktop; mobile reduces octave count as existing performance logic. Full regional motion-difference captures are open. No code changes were needed in this step.
+
+## Step 5 — Hand placement
+- Done: current hand placement uses responsive desktop/tablet/mobile sizing and calculates fingertip gap from anchors; current backdrop object-position is 60% desktop and shader anchor 58% mobile.
+- In progress: no screenshot measurement confirms 62–68% crest, no-overlap constraints, equal visual mass, or arm-end 15vw overscan at all viewports.
+- Left: visual screenshot verification and adjust placement if needed.
+- Assumptions: existing calculated placements are baseline; no coordinate edits without visual evidence.
