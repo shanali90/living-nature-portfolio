@@ -7,3 +7,4 @@ audit-report*/
 .codex/
 tsconfig.tsbuildinfo
 my-assets/
+test-results/

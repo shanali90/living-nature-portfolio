@@ -1488,12 +1488,20 @@ button {
     animation: none !important;
   }
 
-  .hero-font-layer,
   .ref-card,
   .ref-card-surface,
   .ref-card-pill-btn {
     transition: none !important;
     transform: none !important;
     opacity: 1 !important;
+  }
+
+  .hero-font-layer {
+    transition: none !important;
+  }
+
+  .hero-font-layer:not([data-active='true']) {
+    opacity: 0 !important;
+    visibility: hidden !important;
   }
 }

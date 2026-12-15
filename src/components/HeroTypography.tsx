@@ -62,16 +62,22 @@ export const HeroTypography: React.FC<HeroTypographyProps> = ({ onOpenShowreel }
     const setLineFont = (lineIdx: number, fontIdx: number) => {
       const layers = layerRefs.current[lineIdx];
       if (!layers) return;
-      const prevIdx = activeLineFonts[lineIdx];
-      if (prevIdx === fontIdx) return;
-      layers[prevIdx]?.removeAttribute('data-active');
+      layers.forEach((layer, idx) => {
+        if (idx !== fontIdx) layer?.removeAttribute('data-active');
+      });
       layers[fontIdx]?.setAttribute('data-active', 'true');
       activeLineFonts[lineIdx] = fontIdx;
     };
 
     const forceAllToDefault = () => {
-      setLineFont(0, defaultFontIndex);
-      setLineFont(1, defaultFontIndex);
+      for (let lineIdx = 0; lineIdx < lines.length; lineIdx++) {
+        const layers = layerRefs.current[lineIdx] ?? [];
+        layers.forEach((layer, idx) => {
+          if (idx === defaultFontIndex) layer?.setAttribute('data-active', 'true');
+          else layer?.removeAttribute('data-active');
+        });
+        activeLineFonts[lineIdx] = defaultFontIndex;
+      }
     };
 
     const measureWidestLineBoxes = () => {

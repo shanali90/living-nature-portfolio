@@ -15,3 +15,10 @@
 - In progress: visual inspection of 300% composite crops not completed.
 - Left: steps 3–9.
 - Assumptions: existing matte/decontamination routine is acceptable based on measured edge test; exact visual exclusions for real hand shadows remain implicit.
+
+## Intervening visual fixes / Step 3 continuation
+- Done: fixed headline layer visibility in reduced-motion styling and hardened font-layer switching/reset so exactly one Playfair Display layer per line remains active at rest. Added automated Playwright coverage at 1440, 768 and 390 widths, including idle load and after hover/settle; all three tests pass.
+- Done: manually viewed the 300% hand composite generated earlier. Human/robot edge crops are available in ignored `audit-report-3/crops/hands/`; no further edge repaint applied because current cutout edges were already passing measured luminance checks. The specific left flower region was not cropped or visually verified.
+- In progress: step 3 butterfly state-machine rebuild.
+- Left: complete steps 3–9; step 0 README screenshot and visual crop proofs remain open.
+- Assumptions: do not re-run the hands extraction after user reports jagged contour without a precise original-source crop mapping; treat it as open until that contour is directly proven.
