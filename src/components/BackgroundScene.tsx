@@ -882,7 +882,7 @@ export const BackgroundScene: React.FC<BackgroundSceneProps> = ({ pointerRef }) 
     const ric = (window as unknown as { requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number })
       .requestIdleCallback;
     const startAfterFirstPaint = () => {
-      if (window.matchMedia('(max-width: 640px)').matches) {
+      if (window.matchMedia('(max-width: 1024px)').matches) {
         fallbackTimer = window.setTimeout(initWebGL, 6000);
       } else {
         initWebGL();

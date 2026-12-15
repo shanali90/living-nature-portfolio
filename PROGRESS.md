@@ -138,3 +138,13 @@
 - Evidence: `audit-report-4/webgl-handoff-static.png` shows the fallback with canvas opacity 0; `webgl-handoff-active.png` shows mesh rendering with the fallback hidden. State log is `webgl-handoff.json`.
 - Mobile Lighthouse (production preview) final: performance 93, LCP 2,417ms, TBT 236ms. All pass the requested thresholds. `npm run build`, `npx tsc --noEmit`, and Playwright 11/11 pass.
 - Assumption: the delayed mobile mesh handoff is acceptable because static hands, butterflies, CSS cloud movement and ambient seeds remain visible and moving; user interaction does not wait for WebGL.
+
+## Final closure — 2026-12-15
+
+- Steps 3, 4, 5, 6, 7, and 8 are complete. Step 7 was already completed and pushed in `e1a7bcd`; steps 3, 4, 5, 6 and 8 have their commits on `master` and were pushed.
+- Step 9 is complete: fresh full-page screenshots, Lighthouse reports at 1440×900, 768×1024 and 390×844, clean 300% hand and flower crops, butterfly state/position logs, joint-angle samples, and meadow frame-diff numbers are in `audit-report-4/`. `docs/hero.png` and README were updated.
+- Final verification: `npm run build` and `npx tsc --noEmit` pass. Playwright passes 11/11. Lighthouse final results are 79/89/95; LCP is 919/2411/2738ms and TBT is 446/340/6ms for desktop/tablet/mobile. The mobile and tablet thresholds pass; desktop TBT is 46ms above the mobile-target threshold.
+- Open owner inputs: authentic project artwork/demo links, resume, email and LinkedIn. Wheat Disease Project and SaveIt copy needs owner review. The tiny dark forearm-edge detail matches natural hairs visible in the preserved original; no animated sprite pixel was found in that sampled crop.
+- Assumptions: the mobile static-to-WebGL handoff delay is 6 seconds after idle for widths up to 1024px; the background source image stays untouched and only generated derivatives are cleaned. Flower head sway uses the background shader map.
+- GitHub: https://github.com/shanali90/living-nature-portfolio
+- Step 8 follow-up: extended the same delayed mobile handoff to tablet widths up to 1024px; the final tablet Lighthouse run improved to 89 / 2,411ms LCP / 340ms TBT.
