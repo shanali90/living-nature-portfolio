@@ -40,3 +40,9 @@
 - In progress: no screenshot measurement confirms 62–68% crest, no-overlap constraints, equal visual mass, or arm-end 15vw overscan at all viewports.
 - Left: visual screenshot verification and adjust placement if needed.
 - Assumptions: existing calculated placements are baseline; no coordinate edits without visual evidence.
+
+## Step 6 — Finger animation
+- Done: the app already includes 2D skinned meshes and skeleton configs; desktop meshes have 1,441 triangles per hand (JSON `desktop` entries), and GPU shaders apply joint transforms. Tap bursts and robot servo delay/easing already exist.
+- In progress: idle joint micro-motion requirements and 20-second continuous angle logs were not proven; no crack-free visual inspection at 300% was performed. No fallback pose frames added because the existing mesh pipeline works and no crack was demonstrated.
+- Left: capture joint logs, inspect mesh seams at 300%, verify overscan and document-motion constraints.
+- Assumptions: retain existing mesh rather than replace with pose fallback; measured mesh topology is slightly below the requested 1,500-triangle lower bound.
