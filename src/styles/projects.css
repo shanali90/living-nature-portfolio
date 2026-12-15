@@ -4,4 +4,8 @@
 @media(prefers-reduced-motion:reduce){.project-modal-backdrop,.project-modal{animation:none}}
 .project-placeholder-icon{position:absolute;left:50%;top:45%;width:48px;height:48px;transform:translate(-50%,-50%);z-index:1;fill:none;stroke:rgba(240,242,238,.48);stroke-width:1.5}
 .project-thumb{justify-content:flex-start;gap:12px}.project-thumb h3{margin:0}
+.project-thumb-crop{position:absolute;inset:-8%;background-image:url('/assets/meadow-clean-v8-1920.webp');background-size:250% auto;background-position:var(--thumb-position,50% 50%);filter:brightness(.54) saturate(.72);transform:scale(1.04)}
+.project-thumb:after{background:rgba(10,27,32,.5)}
+.project-thumb .project-thumb-real{z-index:0}
+.project-thumb h3{z-index:2}
 .project-chip-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 24px}.project-chip-row span{border:1px solid rgba(255,255,255,.2);border-radius:99px;padding:7px 12px;background:rgba(255,255,255,.06);font-size:.82rem}
