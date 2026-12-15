@@ -6,11 +6,10 @@
     "scripts": {
         "dev": "vite",
         "build": "tsc -b && vite build",
+        "fetch:repos": "node scripts/fetch-github-repos.mjs",
         "preview": "vite preview",
         "lint": "eslint .",
-        "test:visual": "playwright test",
-        "prebuild": "node scripts/fetch-github-repos.mjs",
-        "predev": "node scripts/fetch-github-repos.mjs"
+        "test:visual": "playwright test"
     },
     "dependencies": {
         "react": "^19.1.0",
