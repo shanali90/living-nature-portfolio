@@ -1,4 +1,5 @@
 import React, { useEffect, useRef } from 'react';
+import { ProjectsSection } from './ProjectsSection';
 import { portfolioConfig, PortfolioCardItem } from '../config/portfolioConfig';
 import '../styles/archive.css';
 
@@ -402,6 +403,7 @@ export const PortfolioArchive: React.FC<PortfolioArchiveProps> = ({
 
       {/* Deep teal-gray slate continuation (seamless from groundwater) */}
       <div className="subterranean-slate">
+        <ProjectsSection />
         <section id="about" className="archive-section">
           <div className="about-layout">
             <div>

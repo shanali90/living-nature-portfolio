@@ -46,3 +46,9 @@
 - In progress: idle joint micro-motion requirements and 20-second continuous angle logs were not proven; no crack-free visual inspection at 300% was performed. No fallback pose frames added because the existing mesh pipeline works and no crack was demonstrated.
 - Left: capture joint logs, inspect mesh seams at 300%, verify overscan and document-motion constraints.
 - Assumptions: retain existing mesh rather than replace with pose fallback; measured mesh topology is slightly below the requested 1,500-triangle lower bound.
+
+## Step 7 — GitHub Projects
+- Done: added API fetch script and bundled JSON, runtime 1-hour session cache fallback, Projects nav/footer, and responsive project cards in the archive before About. API returned 15 public non-fork repositories (the task's estimated 12 was stale); all 15 are shown and AI-related entries rank first.
+- In progress: local custom thumbnails/overrides and butterfly perches on project content not implemented; no perch system exists.
+- Left: complete overrides/thumb precedence and connect anchors to future butterfly state machine.
+- Assumptions: show every public non-fork API result, including the newly created living-nature-portfolio repo; API descriptions may be blank and use language fallback.

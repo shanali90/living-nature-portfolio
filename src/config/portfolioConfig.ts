@@ -136,6 +136,7 @@ export const portfolioConfig: PortfolioConfig = {
   uiFont: 'Outfit',
   navigation: [
     { label: 'Work', href: '#work' },
+    { label: 'Projects', href: '#projects' },
     { label: 'About', href: '#about' },
     { label: 'Contact', href: '#contact' },
   ],
@@ -287,6 +288,7 @@ export const portfolioConfig: PortfolioConfig = {
       { label: 'Vimeo', href: '#work' },
       { label: 'Instagram', href: '#contact' },
       { label: 'Letterboxd', href: '#about' },
+      { label: 'GitHub', href: 'https://github.com/shanali90' },
     ],
   },
 };

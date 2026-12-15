@@ -8,7 +8,9 @@
         "build": "tsc -b && vite build",
         "preview": "vite preview",
         "lint": "eslint .",
-        "test:visual": "playwright test"
+        "test:visual": "playwright test",
+        "prebuild": "node scripts/fetch-github-repos.mjs",
+        "predev": "node scripts/fetch-github-repos.mjs"
     },
     "dependencies": {
         "react": "^19.1.0",
