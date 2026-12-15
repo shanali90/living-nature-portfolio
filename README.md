@@ -35,9 +35,10 @@ npm run build
 
 ## Responsive screenshots
 
-- [Desktop, 1440 × 900](audit-report-5/desktop-full.png)
-- [Tablet, 768 × 1024](audit-report-5/tablet-full.png)
-- [Mobile, 390 × 844](audit-report-5/mobile-full.png)
+- [Desktop, 1440 × 900](audit-report-4/final-1440x900.jpg)
+- [Tablet, 768 × 1024](audit-report-4/final-768x1024.jpg)
+- [Mobile, 390 × 844](audit-report-4/final-390x844.jpg)
+- [Audit report and Lighthouse results](audit-report-4/REPORT.md)
 - [Desktop featured-card crop at 2×](audit-report-5/featured-card-desktop.png)
 - [Mobile featured-card crop at 2×](audit-report-5/featured-card-mobile.png)
 

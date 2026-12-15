@@ -1,0 +1,1820 @@
+{
+  "1440x900": {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "canvasCount": 1,
+    "webglActive": true,
+    "handFallbacksHidden": true,
+    "butterflyCount": 6,
+    "headlineLayers": [
+      1,
+      1
+    ],
+    "currentBackdrop": "http://127.0.0.1:4173/assets/meadow-clean-v8-3840.avif",
+    "sceneTelemetry": {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 2.47,
+        "humanIndex2": 1.1,
+        "humanIndex3": 2.75,
+        "humanMiddle1": -0.56,
+        "robotIndex1": -3.21,
+        "robotIndex2": -6.2,
+        "robotIndex3": -2.93,
+        "robotWristY": 131.8,
+        "humanWristY": 259.5
+      },
+      "robotTip": {
+        "x": 474.18108552435217,
+        "y": 269.13967932868604
+      },
+      "humanIndexTip": {
+        "x": 988.4850468551078,
+        "y": 238.4339865864536
+      },
+      "gapDistPx": 515.2197630208761,
+      "frameMs": 7512.9
+    },
+    "butterflyStates": [
+      {
+        "t": 211,
+        "id": "bf-large-g",
+        "state": "FLY"
+      },
+      {
+        "t": 211,
+        "id": "bf-low-h",
+        "state": "FLY"
+      },
+      {
+        "t": 211,
+        "id": "bf-sky-a",
+        "state": "FLY"
+      },
+      {
+        "t": 211,
+        "id": "bf-sky-c",
+        "state": "FLY"
+      },
+      {
+        "t": 211,
+        "id": "bf-mid-e",
+        "state": "FLY"
+      },
+      {
+        "t": 211,
+        "id": "bf-sky-b",
+        "state": "FLY"
+      },
+      {
+        "t": 2213,
+        "id": "bf-low-h",
+        "state": "APPROACH",
+        "perch": "flower"
+      },
+      {
+        "t": 2213,
+        "id": "bf-sky-a",
+        "state": "APPROACH",
+        "perch": "headline"
+      },
+      {
+        "t": 2513,
+        "id": "bf-sky-c",
+        "state": "APPROACH",
+        "perch": "flower"
+      },
+      {
+        "t": 2896,
+        "id": "bf-large-g",
+        "state": "APPROACH",
+        "perch": "headline"
+      },
+      {
+        "t": 2896,
+        "id": "bf-sky-b",
+        "state": "APPROACH",
+        "perch": "flower"
+      },
+      {
+        "t": 3379,
+        "id": "bf-mid-e",
+        "state": "APPROACH",
+        "perch": "headline"
+      },
+      {
+        "t": 4746,
+        "id": "bf-low-h",
+        "state": "LAND",
+        "perch": "flower"
+      },
+      {
+        "t": 4746,
+        "id": "bf-sky-a",
+        "state": "LAND",
+        "perch": "headline"
+      },
+      {
+        "t": 4946,
+        "id": "bf-sky-c",
+        "state": "LAND",
+        "perch": "flower"
+      },
+      {
+        "t": 5296,
+        "id": "bf-low-h",
+        "state": "REST",
+        "perch": "flower"
+      },
+      {
+        "t": 5296,
+        "id": "bf-sky-a",
+        "state": "REST",
+        "perch": "headline"
+      },
+      {
+        "t": 5396,
+        "id": "bf-large-g",
+        "state": "LAND",
+        "perch": "headline"
+      },
+      {
+        "t": 5396,
+        "id": "bf-sky-b",
+        "state": "LAND",
+        "perch": "flower"
+      },
+      {
+        "t": 5479,
+        "id": "bf-sky-c",
+        "state": "REST",
+        "perch": "flower"
+      },
+      {
+        "t": 6496,
+        "id": "bf-large-g",
+        "state": "REST",
+        "perch": "headline"
+      },
+      {
+        "t": 6496,
+        "id": "bf-mid-e",
+        "state": "LAND",
+        "perch": "headline"
+      },
+      {
+        "t": 6496,
+        "id": "bf-sky-b",
+        "state": "REST",
+        "perch": "flower"
+      },
+      {
+        "t": 7513,
+        "id": "bf-mid-e",
+        "state": "REST",
+        "perch": "headline"
+      }
+    ],
+    "butterflyPositions": [
+      {
+        "t": 2213,
+        "id": "bf-large-g",
+        "state": "FLY",
+        "x": 210,
+        "y": 213
+      },
+      {
+        "t": 2213,
+        "id": "bf-low-h",
+        "state": "APPROACH",
+        "x": 412,
+        "y": 332
+      },
+      {
+        "t": 2213,
+        "id": "bf-sky-a",
+        "state": "APPROACH",
+        "x": 597,
+        "y": 447
+      },
+      {
+        "t": 2213,
+        "id": "bf-sky-c",
+        "state": "FLY",
+        "x": 812,
+        "y": 206
+      },
+      {
+        "t": 2213,
+        "id": "bf-mid-e",
+        "state": "FLY",
+        "x": 1014,
+        "y": 324
+      },
+      {
+        "t": 2213,
+        "id": "bf-sky-b",
+        "state": "FLY",
+        "x": 1224,
+        "y": 453
+      },
+      {
+        "t": 3379,
+        "id": "bf-large-g",
+        "state": "APPROACH",
+        "x": 451,
+        "y": 248
+      },
+      {
+        "t": 3379,
+        "id": "bf-low-h",
+        "state": "APPROACH",
+        "x": 208,
+        "y": 549
+      },
+      {
+        "t": 3379,
+        "id": "bf-sky-a",
+        "state": "APPROACH",
+        "x": 675,
+        "y": 349
+      },
+      {
+        "t": 3379,
+        "id": "bf-sky-c",
+        "state": "APPROACH",
+        "x": 1036,
+        "y": 433
+      },
+      {
+        "t": 3379,
+        "id": "bf-mid-e",
+        "state": "APPROACH",
+        "x": 1028,
+        "y": 299
+      },
+      {
+        "t": 3379,
+        "id": "bf-sky-b",
+        "state": "APPROACH",
+        "x": 922,
+        "y": 511
+      },
+      {
+        "t": 4396,
+        "id": "bf-large-g",
+        "state": "APPROACH",
+        "x": 557,
+        "y": 265
+      },
+      {
+        "t": 4396,
+        "id": "bf-low-h",
+        "state": "APPROACH",
+        "x": 161,
+        "y": 598
+      },
+      {
+        "t": 4396,
+        "id": "bf-sky-a",
+        "state": "APPROACH",
+        "x": 693,
+        "y": 326
+      },
+      {
+        "t": 4396,
+        "id": "bf-sky-c",
+        "state": "APPROACH",
+        "x": 1114,
+        "y": 514
+      },
+      {
+        "t": 4396,
+        "id": "bf-mid-e",
+        "state": "APPROACH",
+        "x": 907,
+        "y": 296
+      },
+      {
+        "t": 4396,
+        "id": "bf-sky-b",
+        "state": "APPROACH",
+        "x": 779,
+        "y": 537
+      },
+      {
+        "t": 5463,
+        "id": "bf-large-g",
+        "state": "LAND",
+        "x": 720,
+        "y": 292
+      },
+      {
+        "t": 5463,
+        "id": "bf-low-h",
+        "state": "REST",
+        "x": 93,
+        "y": 640
+      },
+      {
+        "t": 5463,
+        "id": "bf-sky-a",
+        "state": "REST",
+        "x": 720,
+        "y": 292
+      },
+      {
+        "t": 5463,
+        "id": "bf-sky-c",
+        "state": "LAND",
+        "x": 1233,
+        "y": 640
+      },
+      {
+        "t": 5463,
+        "id": "bf-mid-e",
+        "state": "APPROACH",
+        "x": 783,
+        "y": 293
+      },
+      {
+        "t": 5463,
+        "id": "bf-sky-b",
+        "state": "LAND",
+        "x": 560,
+        "y": 576
+      },
+      {
+        "t": 6496,
+        "id": "bf-large-g",
+        "state": "REST",
+        "x": 720,
+        "y": 292
+      },
+      {
+        "t": 6496,
+        "id": "bf-low-h",
+        "state": "REST",
+        "x": 95,
+        "y": 616
+      },
+      {
+        "t": 6496,
+        "id": "bf-sky-a",
+        "state": "REST",
+        "x": 720,
+        "y": 292
+      },
+      {
+        "t": 6496,
+        "id": "bf-sky-c",
+        "state": "REST",
+        "x": 1067,
+        "y": 621
+      },
+      {
+        "t": 6496,
+        "id": "bf-mid-e",
+        "state": "LAND",
+        "x": 720,
+        "y": 292
+      },
+      {
+        "t": 6496,
+        "id": "bf-sky-b",
+        "state": "REST",
+        "x": 560,
+        "y": 576
+      },
+      {
+        "t": 7513,
+        "id": "bf-large-g",
+        "state": "REST",
+        "x": 720,
+        "y": 292
+      },
+      {
+        "t": 7513,
+        "id": "bf-low-h",
+        "state": "REST",
+        "x": 97,
+        "y": 605
+      },
+      {
+        "t": 7513,
+        "id": "bf-sky-a",
+        "state": "REST",
+        "x": 720,
+        "y": 292
+      },
+      {
+        "t": 7513,
+        "id": "bf-sky-c",
+        "state": "REST",
+        "x": 958,
+        "y": 609
+      },
+      {
+        "t": 7513,
+        "id": "bf-mid-e",
+        "state": "REST",
+        "x": 720,
+        "y": 292
+      },
+      {
+        "t": 7513,
+        "id": "bf-sky-b",
+        "state": "REST",
+        "x": 509,
+        "y": 569
+      }
+    ],
+    "errors": []
+  },
+  "768x1024": {
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "canvasCount": 1,
+    "webglActive": true,
+    "handFallbacksHidden": true,
+    "butterflyCount": 6,
+    "headlineLayers": [
+      1,
+      1
+    ],
+    "currentBackdrop": "http://127.0.0.1:4173/assets/meadow-clean-v8-portrait-1560.avif",
+    "sceneTelemetry": {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.69,
+        "humanIndex2": 0.63,
+        "humanIndex3": 1.02,
+        "humanMiddle1": -2.1,
+        "robotIndex1": -1.69,
+        "robotIndex2": 0.63,
+        "robotIndex3": 1.02,
+        "robotWristY": 224.7,
+        "humanWristY": 260
+      },
+      "robotTip": {
+        "x": 255.00479587934865,
+        "y": 308.46816182607006
+      },
+      "humanIndexTip": {
+        "x": 523.4051206415429,
+        "y": 257.8651937171017
+      },
+      "gapDistPx": 273.12889761775233,
+      "frameMs": 11841.2
+    },
+    "butterflyStates": [
+      {
+        "t": 183,
+        "id": "bf-large-g",
+        "state": "FLY"
+      },
+      {
+        "t": 183,
+        "id": "bf-low-h",
+        "state": "FLY"
+      },
+      {
+        "t": 183,
+        "id": "bf-sky-a",
+        "state": "FLY"
+      },
+      {
+        "t": 183,
+        "id": "bf-sky-c",
+        "state": "FLY"
+      },
+      {
+        "t": 183,
+        "id": "bf-mid-e",
+        "state": "FLY"
+      },
+      {
+        "t": 183,
+        "id": "bf-sky-b",
+        "state": "FLY"
+      },
+      {
+        "t": 2091,
+        "id": "bf-sky-c",
+        "state": "APPROACH",
+        "perch": "flower"
+      },
+      {
+        "t": 2291,
+        "id": "bf-sky-b",
+        "state": "APPROACH",
+        "perch": "headline"
+      },
+      {
+        "t": 2391,
+        "id": "bf-low-h",
+        "state": "APPROACH",
+        "perch": "flower"
+      },
+      {
+        "t": 2624,
+        "id": "bf-large-g",
+        "state": "APPROACH",
+        "perch": "headline"
+      },
+      {
+        "t": 2941,
+        "id": "bf-mid-e",
+        "state": "APPROACH",
+        "perch": "flower"
+      },
+      {
+        "t": 3141,
+        "id": "bf-sky-a",
+        "state": "APPROACH",
+        "perch": "headline"
+      },
+      {
+        "t": 3574,
+        "id": "bf-sky-c",
+        "state": "LAND",
+        "perch": "flower"
+      },
+      {
+        "t": 3824,
+        "id": "bf-sky-b",
+        "state": "LAND",
+        "perch": "headline"
+      },
+      {
+        "t": 4108,
+        "id": "bf-large-g",
+        "state": "LAND",
+        "perch": "headline"
+      },
+      {
+        "t": 4108,
+        "id": "bf-sky-c",
+        "state": "REST",
+        "perch": "flower"
+      },
+      {
+        "t": 4225,
+        "id": "bf-low-h",
+        "state": "LAND",
+        "perch": "flower"
+      },
+      {
+        "t": 4225,
+        "id": "bf-sky-a",
+        "state": "LAND",
+        "perch": "headline"
+      },
+      {
+        "t": 4358,
+        "id": "bf-sky-b",
+        "state": "REST",
+        "perch": "headline"
+      },
+      {
+        "t": 4508,
+        "id": "bf-mid-e",
+        "state": "LAND",
+        "perch": "flower"
+      },
+      {
+        "t": 4642,
+        "id": "bf-large-g",
+        "state": "REST",
+        "perch": "headline"
+      },
+      {
+        "t": 4758,
+        "id": "bf-low-h",
+        "state": "REST",
+        "perch": "flower"
+      },
+      {
+        "t": 4758,
+        "id": "bf-sky-a",
+        "state": "REST",
+        "perch": "headline"
+      },
+      {
+        "t": 5041,
+        "id": "bf-mid-e",
+        "state": "REST",
+        "perch": "flower"
+      },
+      {
+        "t": 7291,
+        "id": "bf-sky-c",
+        "state": "TAKEOFF",
+        "perch": "flower"
+      },
+      {
+        "t": 7758,
+        "id": "bf-sky-c",
+        "state": "FLY",
+        "perch": "flower"
+      },
+      {
+        "t": 8191,
+        "id": "bf-large-g",
+        "state": "TAKEOFF",
+        "perch": "headline"
+      },
+      {
+        "t": 8191,
+        "id": "bf-large-g",
+        "state": "FLY",
+        "perch": "headline"
+      },
+      {
+        "t": 8191,
+        "id": "bf-low-h",
+        "state": "TAKEOFF",
+        "perch": "flower"
+      },
+      {
+        "t": 8191,
+        "id": "bf-low-h",
+        "state": "FLY",
+        "perch": "flower"
+      },
+      {
+        "t": 8191,
+        "id": "bf-sky-a",
+        "state": "TAKEOFF",
+        "perch": "headline"
+      },
+      {
+        "t": 8191,
+        "id": "bf-sky-a",
+        "state": "FLY",
+        "perch": "headline"
+      },
+      {
+        "t": 8191,
+        "id": "bf-mid-e",
+        "state": "TAKEOFF",
+        "perch": "flower"
+      },
+      {
+        "t": 8191,
+        "id": "bf-mid-e",
+        "state": "FLY",
+        "perch": "flower"
+      },
+      {
+        "t": 8191,
+        "id": "bf-sky-b",
+        "state": "TAKEOFF",
+        "perch": "headline"
+      },
+      {
+        "t": 8191,
+        "id": "bf-sky-b",
+        "state": "FLY",
+        "perch": "headline"
+      },
+      {
+        "t": 10025,
+        "id": "bf-sky-c",
+        "state": "APPROACH",
+        "perch": "flower"
+      },
+      {
+        "t": 10675,
+        "id": "bf-low-h",
+        "state": "APPROACH",
+        "perch": "hand"
+      },
+      {
+        "t": 10808,
+        "id": "bf-sky-b",
+        "state": "APPROACH",
+        "perch": "headline"
+      },
+      {
+        "t": 11841,
+        "id": "bf-sky-a",
+        "state": "APPROACH",
+        "perch": "flower"
+      },
+      {
+        "t": 11841,
+        "id": "bf-mid-e",
+        "state": "APPROACH",
+        "perch": "hand"
+      }
+    ],
+    "butterflyPositions": [
+      {
+        "t": 1008,
+        "id": "bf-large-g",
+        "state": "FLY",
+        "x": 106,
+        "y": 214
+      },
+      {
+        "t": 1008,
+        "id": "bf-low-h",
+        "state": "FLY",
+        "x": 190,
+        "y": 329
+      },
+      {
+        "t": 1008,
+        "id": "bf-sky-a",
+        "state": "FLY",
+        "x": 292,
+        "y": 416
+      },
+      {
+        "t": 1008,
+        "id": "bf-sky-c",
+        "state": "FLY",
+        "x": 402,
+        "y": 270
+      },
+      {
+        "t": 1008,
+        "id": "bf-mid-e",
+        "state": "FLY",
+        "x": 526,
+        "y": 348
+      },
+      {
+        "t": 1008,
+        "id": "bf-sky-b",
+        "state": "FLY",
+        "x": 685,
+        "y": 516
+      },
+      {
+        "t": 2024,
+        "id": "bf-large-g",
+        "state": "FLY",
+        "x": 118,
+        "y": 171
+      },
+      {
+        "t": 2024,
+        "id": "bf-low-h",
+        "state": "FLY",
+        "x": 167,
+        "y": 296
+      },
+      {
+        "t": 2024,
+        "id": "bf-sky-a",
+        "state": "FLY",
+        "x": 272,
+        "y": 374
+      },
+      {
+        "t": 2024,
+        "id": "bf-sky-c",
+        "state": "FLY",
+        "x": 376,
+        "y": 302
+      },
+      {
+        "t": 2024,
+        "id": "bf-mid-e",
+        "state": "FLY",
+        "x": 525,
+        "y": 305
+      },
+      {
+        "t": 2024,
+        "id": "bf-sky-b",
+        "state": "FLY",
+        "x": 737,
+        "y": 520
+      },
+      {
+        "t": 3024,
+        "id": "bf-large-g",
+        "state": "APPROACH",
+        "x": 298,
+        "y": 267
+      },
+      {
+        "t": 3024,
+        "id": "bf-low-h",
+        "state": "APPROACH",
+        "x": 469,
+        "y": 862
+      },
+      {
+        "t": 3024,
+        "id": "bf-sky-a",
+        "state": "FLY",
+        "x": 261,
+        "y": 332
+      },
+      {
+        "t": 3024,
+        "id": "bf-sky-c",
+        "state": "APPROACH",
+        "x": 241,
+        "y": 585
+      },
+      {
+        "t": 3024,
+        "id": "bf-mid-e",
+        "state": "APPROACH",
+        "x": 497,
+        "y": 253
+      },
+      {
+        "t": 3024,
+        "id": "bf-sky-b",
+        "state": "APPROACH",
+        "x": 442,
+        "y": 386
+      },
+      {
+        "t": 4025,
+        "id": "bf-large-g",
+        "state": "APPROACH",
+        "x": 377,
+        "y": 353
+      },
+      {
+        "t": 4025,
+        "id": "bf-low-h",
+        "state": "APPROACH",
+        "x": 542,
+        "y": 1000
+      },
+      {
+        "t": 4025,
+        "id": "bf-sky-a",
+        "state": "APPROACH",
+        "x": 370,
+        "y": 356
+      },
+      {
+        "t": 4025,
+        "id": "bf-sky-c",
+        "state": "LAND",
+        "x": 226,
+        "y": 615
+      },
+      {
+        "t": 4025,
+        "id": "bf-mid-e",
+        "state": "APPROACH",
+        "x": 270,
+        "y": 467
+      },
+      {
+        "t": 4025,
+        "id": "bf-sky-b",
+        "state": "LAND",
+        "x": 384,
+        "y": 360
+      },
+      {
+        "t": 5041,
+        "id": "bf-large-g",
+        "state": "REST",
+        "x": 384,
+        "y": 360
+      },
+      {
+        "t": 5041,
+        "id": "bf-low-h",
+        "state": "REST",
+        "x": 322,
+        "y": 793
+      },
+      {
+        "t": 5041,
+        "id": "bf-sky-a",
+        "state": "REST",
+        "x": 384,
+        "y": 360
+      },
+      {
+        "t": 5041,
+        "id": "bf-sky-c",
+        "state": "REST",
+        "x": 105,
+        "y": 573
+      },
+      {
+        "t": 5041,
+        "id": "bf-mid-e",
+        "state": "REST",
+        "x": 249,
+        "y": 486
+      },
+      {
+        "t": 5041,
+        "id": "bf-sky-b",
+        "state": "REST",
+        "x": 384,
+        "y": 360
+      },
+      {
+        "t": 6058,
+        "id": "bf-large-g",
+        "state": "REST",
+        "x": 384,
+        "y": 360
+      },
+      {
+        "t": 6058,
+        "id": "bf-low-h",
+        "state": "REST",
+        "x": 110,
+        "y": 584
+      },
+      {
+        "t": 6058,
+        "id": "bf-sky-a",
+        "state": "REST",
+        "x": 384,
+        "y": 360
+      },
+      {
+        "t": 6058,
+        "id": "bf-sky-c",
+        "state": "REST",
+        "x": 92,
+        "y": 565
+      },
+      {
+        "t": 6058,
+        "id": "bf-mid-e",
+        "state": "REST",
+        "x": 104,
+        "y": 557
+      },
+      {
+        "t": 6058,
+        "id": "bf-sky-b",
+        "state": "REST",
+        "x": 384,
+        "y": 360
+      },
+      {
+        "t": 7058,
+        "id": "bf-large-g",
+        "state": "REST",
+        "x": 384,
+        "y": 360
+      },
+      {
+        "t": 7058,
+        "id": "bf-low-h",
+        "state": "REST",
+        "x": 93,
+        "y": 567
+      },
+      {
+        "t": 7058,
+        "id": "bf-sky-a",
+        "state": "REST",
+        "x": 384,
+        "y": 360
+      },
+      {
+        "t": 7058,
+        "id": "bf-sky-c",
+        "state": "REST",
+        "x": 90,
+        "y": 565
+      },
+      {
+        "t": 7058,
+        "id": "bf-mid-e",
+        "state": "REST",
+        "x": 92,
+        "y": 564
+      },
+      {
+        "t": 7058,
+        "id": "bf-sky-b",
+        "state": "REST",
+        "x": 384,
+        "y": 360
+      },
+      {
+        "t": 8075,
+        "id": "bf-large-g",
+        "state": "REST",
+        "x": 384,
+        "y": 360
+      },
+      {
+        "t": 8075,
+        "id": "bf-low-h",
+        "state": "REST",
+        "x": 90,
+        "y": 568
+      },
+      {
+        "t": 8075,
+        "id": "bf-sky-a",
+        "state": "REST",
+        "x": 384,
+        "y": 360
+      },
+      {
+        "t": 8075,
+        "id": "bf-sky-c",
+        "state": "FLY",
+        "x": 76,
+        "y": -127
+      },
+      {
+        "t": 8075,
+        "id": "bf-mid-e",
+        "state": "REST",
+        "x": 90,
+        "y": 568
+      },
+      {
+        "t": 8075,
+        "id": "bf-sky-b",
+        "state": "REST",
+        "x": 384,
+        "y": 360
+      },
+      {
+        "t": 9075,
+        "id": "bf-large-g",
+        "state": "FLY",
+        "x": 449,
+        "y": 264
+      },
+      {
+        "t": 9075,
+        "id": "bf-low-h",
+        "state": "FLY",
+        "x": 121,
+        "y": 588
+      },
+      {
+        "t": 9075,
+        "id": "bf-sky-a",
+        "state": "FLY",
+        "x": 416,
+        "y": 231
+      },
+      {
+        "t": 9075,
+        "id": "bf-sky-c",
+        "state": "FLY",
+        "x": 59,
+        "y": -123
+      },
+      {
+        "t": 9075,
+        "id": "bf-mid-e",
+        "state": "FLY",
+        "x": 84,
+        "y": 612
+      },
+      {
+        "t": 9075,
+        "id": "bf-sky-b",
+        "state": "FLY",
+        "x": 357,
+        "y": 395
+      },
+      {
+        "t": 10092,
+        "id": "bf-large-g",
+        "state": "FLY",
+        "x": 484,
+        "y": 239
+      },
+      {
+        "t": 10092,
+        "id": "bf-low-h",
+        "state": "FLY",
+        "x": 179,
+        "y": 632
+      },
+      {
+        "t": 10092,
+        "id": "bf-sky-a",
+        "state": "FLY",
+        "x": 423,
+        "y": 101
+      },
+      {
+        "t": 10092,
+        "id": "bf-sky-c",
+        "state": "APPROACH",
+        "x": 107,
+        "y": 39
+      },
+      {
+        "t": 10092,
+        "id": "bf-mid-e",
+        "state": "FLY",
+        "x": 46,
+        "y": 759
+      },
+      {
+        "t": 10092,
+        "id": "bf-sky-b",
+        "state": "FLY",
+        "x": 343,
+        "y": 433
+      },
+      {
+        "t": 11841,
+        "id": "bf-large-g",
+        "state": "FLY",
+        "x": 511,
+        "y": 225
+      },
+      {
+        "t": 11841,
+        "id": "bf-low-h",
+        "state": "APPROACH",
+        "x": 240,
+        "y": 518
+      },
+      {
+        "t": 11841,
+        "id": "bf-sky-a",
+        "state": "APPROACH",
+        "x": 423,
+        "y": 75
+      },
+      {
+        "t": 11841,
+        "id": "bf-sky-c",
+        "state": "APPROACH",
+        "x": 394,
+        "y": 775
+      },
+      {
+        "t": 11841,
+        "id": "bf-mid-e",
+        "state": "APPROACH",
+        "x": 22,
+        "y": 843
+      },
+      {
+        "t": 11841,
+        "id": "bf-sky-b",
+        "state": "APPROACH",
+        "x": 350,
+        "y": 445
+      }
+    ],
+    "errors": []
+  },
+  "390x844": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "canvasCount": 1,
+    "webglActive": true,
+    "handFallbacksHidden": true,
+    "butterflyCount": 3,
+    "headlineLayers": [
+      1,
+      1
+    ],
+    "currentBackdrop": "http://127.0.0.1:4173/assets/meadow-clean-v8-portrait-780.avif",
+    "sceneTelemetry": {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.71,
+        "humanIndex2": 0.75,
+        "humanIndex3": 0.87,
+        "humanMiddle1": -2.03,
+        "robotIndex1": -1.71,
+        "robotIndex2": 0.75,
+        "robotIndex3": 0.87,
+        "robotWristY": 101.8,
+        "humanWristY": 123
+      },
+      "robotTip": {
+        "x": 186.63971122243936,
+        "y": 156.2068363504139
+      },
+      "humanIndexTip": {
+        "x": 198.77191563038633,
+        "y": 121.47699345118266
+      },
+      "gapDistPx": 36.78793785470301,
+      "frameMs": 11791.7
+    },
+    "butterflyStates": [
+      {
+        "t": 152,
+        "id": "bf-large-g",
+        "state": "FLY"
+      },
+      {
+        "t": 152,
+        "id": "bf-low-h",
+        "state": "FLY"
+      },
+      {
+        "t": 152,
+        "id": "bf-sky-a",
+        "state": "FLY"
+      },
+      {
+        "t": 152,
+        "id": "bf-sky-c",
+        "state": "FLY"
+      },
+      {
+        "t": 152,
+        "id": "bf-mid-e",
+        "state": "FLY"
+      },
+      {
+        "t": 152,
+        "id": "bf-sky-b",
+        "state": "FLY"
+      },
+      {
+        "t": 2025,
+        "id": "bf-large-g",
+        "state": "APPROACH",
+        "perch": "flower"
+      },
+      {
+        "t": 2909,
+        "id": "bf-low-h",
+        "state": "APPROACH",
+        "perch": "headline"
+      },
+      {
+        "t": 3475,
+        "id": "bf-sky-a",
+        "state": "APPROACH",
+        "perch": "flower"
+      },
+      {
+        "t": 3609,
+        "id": "bf-large-g",
+        "state": "LAND",
+        "perch": "flower"
+      },
+      {
+        "t": 3942,
+        "id": "bf-low-h",
+        "state": "LAND",
+        "perch": "headline"
+      },
+      {
+        "t": 4142,
+        "id": "bf-large-g",
+        "state": "REST",
+        "perch": "flower"
+      },
+      {
+        "t": 4475,
+        "id": "bf-low-h",
+        "state": "REST",
+        "perch": "headline"
+      },
+      {
+        "t": 4992,
+        "id": "bf-sky-a",
+        "state": "LAND",
+        "perch": "flower"
+      },
+      {
+        "t": 5526,
+        "id": "bf-sky-a",
+        "state": "REST",
+        "perch": "flower"
+      },
+      {
+        "t": 7908,
+        "id": "bf-large-g",
+        "state": "TAKEOFF",
+        "perch": "flower"
+      },
+      {
+        "t": 8092,
+        "id": "bf-low-h",
+        "state": "TAKEOFF",
+        "perch": "headline"
+      },
+      {
+        "t": 8092,
+        "id": "bf-low-h",
+        "state": "FLY",
+        "perch": "headline"
+      },
+      {
+        "t": 8092,
+        "id": "bf-sky-a",
+        "state": "TAKEOFF",
+        "perch": "flower"
+      },
+      {
+        "t": 8092,
+        "id": "bf-sky-a",
+        "state": "FLY",
+        "perch": "flower"
+      },
+      {
+        "t": 8375,
+        "id": "bf-large-g",
+        "state": "FLY",
+        "perch": "flower"
+      },
+      {
+        "t": 10242,
+        "id": "bf-low-h",
+        "state": "APPROACH",
+        "perch": "hand"
+      },
+      {
+        "t": 11792,
+        "id": "bf-sky-a",
+        "state": "APPROACH",
+        "perch": "headline"
+      }
+    ],
+    "butterflyPositions": [
+      {
+        "t": 1009,
+        "id": "bf-large-g",
+        "state": "FLY",
+        "x": 46,
+        "y": 120
+      },
+      {
+        "t": 1009,
+        "id": "bf-low-h",
+        "state": "FLY",
+        "x": 153,
+        "y": 309
+      },
+      {
+        "t": 1009,
+        "id": "bf-sky-a",
+        "state": "FLY",
+        "x": 120,
+        "y": 423
+      },
+      {
+        "t": 1009,
+        "id": "bf-sky-c",
+        "state": "FLY",
+        "x": 218,
+        "y": 203
+      },
+      {
+        "t": 1009,
+        "id": "bf-mid-e",
+        "state": "FLY",
+        "x": 273,
+        "y": 312
+      },
+      {
+        "t": 1009,
+        "id": "bf-sky-b",
+        "state": "FLY",
+        "x": 328,
+        "y": 422
+      },
+      {
+        "t": 2025,
+        "id": "bf-large-g",
+        "state": "APPROACH",
+        "x": 108,
+        "y": 66
+      },
+      {
+        "t": 2025,
+        "id": "bf-low-h",
+        "state": "FLY",
+        "x": 242,
+        "y": 290
+      },
+      {
+        "t": 2025,
+        "id": "bf-sky-a",
+        "state": "FLY",
+        "x": 58,
+        "y": 387
+      },
+      {
+        "t": 2025,
+        "id": "bf-sky-c",
+        "state": "FLY",
+        "x": 218,
+        "y": 203
+      },
+      {
+        "t": 2025,
+        "id": "bf-mid-e",
+        "state": "FLY",
+        "x": 273,
+        "y": 312
+      },
+      {
+        "t": 2025,
+        "id": "bf-sky-b",
+        "state": "FLY",
+        "x": 328,
+        "y": 422
+      },
+      {
+        "t": 3025,
+        "id": "bf-large-g",
+        "state": "APPROACH",
+        "x": 114,
+        "y": 468
+      },
+      {
+        "t": 3025,
+        "id": "bf-low-h",
+        "state": "APPROACH",
+        "x": 278,
+        "y": 269
+      },
+      {
+        "t": 3025,
+        "id": "bf-sky-a",
+        "state": "FLY",
+        "x": 96,
+        "y": 295
+      },
+      {
+        "t": 3025,
+        "id": "bf-sky-c",
+        "state": "FLY",
+        "x": 218,
+        "y": 203
+      },
+      {
+        "t": 3025,
+        "id": "bf-mid-e",
+        "state": "FLY",
+        "x": 273,
+        "y": 312
+      },
+      {
+        "t": 3025,
+        "id": "bf-sky-b",
+        "state": "FLY",
+        "x": 328,
+        "y": 422
+      },
+      {
+        "t": 4042,
+        "id": "bf-large-g",
+        "state": "LAND",
+        "x": 115,
+        "y": 503
+      },
+      {
+        "t": 4042,
+        "id": "bf-low-h",
+        "state": "LAND",
+        "x": 195,
+        "y": 261
+      },
+      {
+        "t": 4042,
+        "id": "bf-sky-a",
+        "state": "APPROACH",
+        "x": 128,
+        "y": 543
+      },
+      {
+        "t": 4042,
+        "id": "bf-sky-c",
+        "state": "FLY",
+        "x": 218,
+        "y": 203
+      },
+      {
+        "t": 4042,
+        "id": "bf-mid-e",
+        "state": "FLY",
+        "x": 273,
+        "y": 312
+      },
+      {
+        "t": 4042,
+        "id": "bf-sky-b",
+        "state": "FLY",
+        "x": 328,
+        "y": 422
+      },
+      {
+        "t": 5042,
+        "id": "bf-large-g",
+        "state": "REST",
+        "x": 54,
+        "y": 485
+      },
+      {
+        "t": 5042,
+        "id": "bf-low-h",
+        "state": "REST",
+        "x": 195,
+        "y": 261
+      },
+      {
+        "t": 5042,
+        "id": "bf-sky-a",
+        "state": "LAND",
+        "x": 121,
+        "y": 636
+      },
+      {
+        "t": 5042,
+        "id": "bf-sky-c",
+        "state": "FLY",
+        "x": 218,
+        "y": 203
+      },
+      {
+        "t": 5042,
+        "id": "bf-mid-e",
+        "state": "FLY",
+        "x": 273,
+        "y": 312
+      },
+      {
+        "t": 5042,
+        "id": "bf-sky-b",
+        "state": "FLY",
+        "x": 328,
+        "y": 422
+      },
+      {
+        "t": 6042,
+        "id": "bf-large-g",
+        "state": "REST",
+        "x": 47,
+        "y": 479
+      },
+      {
+        "t": 6042,
+        "id": "bf-low-h",
+        "state": "REST",
+        "x": 195,
+        "y": 261
+      },
+      {
+        "t": 6042,
+        "id": "bf-sky-a",
+        "state": "REST",
+        "x": 68,
+        "y": 523
+      },
+      {
+        "t": 6042,
+        "id": "bf-sky-c",
+        "state": "FLY",
+        "x": 218,
+        "y": 203
+      },
+      {
+        "t": 6042,
+        "id": "bf-mid-e",
+        "state": "FLY",
+        "x": 273,
+        "y": 312
+      },
+      {
+        "t": 6042,
+        "id": "bf-sky-b",
+        "state": "FLY",
+        "x": 328,
+        "y": 422
+      },
+      {
+        "t": 7059,
+        "id": "bf-large-g",
+        "state": "REST",
+        "x": 46,
+        "y": 479
+      },
+      {
+        "t": 7059,
+        "id": "bf-low-h",
+        "state": "REST",
+        "x": 195,
+        "y": 261
+      },
+      {
+        "t": 7059,
+        "id": "bf-sky-a",
+        "state": "REST",
+        "x": 48,
+        "y": 483
+      },
+      {
+        "t": 7059,
+        "id": "bf-sky-c",
+        "state": "FLY",
+        "x": 218,
+        "y": 203
+      },
+      {
+        "t": 7059,
+        "id": "bf-mid-e",
+        "state": "FLY",
+        "x": 273,
+        "y": 312
+      },
+      {
+        "t": 7059,
+        "id": "bf-sky-b",
+        "state": "FLY",
+        "x": 328,
+        "y": 422
+      },
+      {
+        "t": 8059,
+        "id": "bf-large-g",
+        "state": "TAKEOFF",
+        "x": 50,
+        "y": 401
+      },
+      {
+        "t": 8059,
+        "id": "bf-low-h",
+        "state": "REST",
+        "x": 195,
+        "y": 261
+      },
+      {
+        "t": 8059,
+        "id": "bf-sky-a",
+        "state": "REST",
+        "x": 46,
+        "y": 482
+      },
+      {
+        "t": 8059,
+        "id": "bf-sky-c",
+        "state": "FLY",
+        "x": 218,
+        "y": 203
+      },
+      {
+        "t": 8059,
+        "id": "bf-mid-e",
+        "state": "FLY",
+        "x": 273,
+        "y": 312
+      },
+      {
+        "t": 8059,
+        "id": "bf-sky-b",
+        "state": "FLY",
+        "x": 328,
+        "y": 422
+      },
+      {
+        "t": 9059,
+        "id": "bf-large-g",
+        "state": "FLY",
+        "x": 35,
+        "y": -208
+      },
+      {
+        "t": 9059,
+        "id": "bf-low-h",
+        "state": "FLY",
+        "x": 298,
+        "y": 280
+      },
+      {
+        "t": 9059,
+        "id": "bf-sky-a",
+        "state": "FLY",
+        "x": 35,
+        "y": 437
+      },
+      {
+        "t": 9059,
+        "id": "bf-sky-c",
+        "state": "FLY",
+        "x": 218,
+        "y": 203
+      },
+      {
+        "t": 9059,
+        "id": "bf-mid-e",
+        "state": "FLY",
+        "x": 273,
+        "y": 312
+      },
+      {
+        "t": 9059,
+        "id": "bf-sky-b",
+        "state": "FLY",
+        "x": 328,
+        "y": 422
+      },
+      {
+        "t": 10075,
+        "id": "bf-large-g",
+        "state": "FLY",
+        "x": 128,
+        "y": -216
+      },
+      {
+        "t": 10075,
+        "id": "bf-low-h",
+        "state": "FLY",
+        "x": 341,
+        "y": 276
+      },
+      {
+        "t": 10075,
+        "id": "bf-sky-a",
+        "state": "FLY",
+        "x": 37,
+        "y": 397
+      },
+      {
+        "t": 10075,
+        "id": "bf-sky-c",
+        "state": "FLY",
+        "x": 218,
+        "y": 203
+      },
+      {
+        "t": 10075,
+        "id": "bf-mid-e",
+        "state": "FLY",
+        "x": 273,
+        "y": 312
+      },
+      {
+        "t": 10075,
+        "id": "bf-sky-b",
+        "state": "FLY",
+        "x": 328,
+        "y": 422
+      },
+      {
+        "t": 11792,
+        "id": "bf-large-g",
+        "state": "FLY",
+        "x": 203,
+        "y": 37
+      },
+      {
+        "t": 11792,
+        "id": "bf-low-h",
+        "state": "APPROACH",
+        "x": 237,
+        "y": 172
+      },
+      {
+        "t": 11792,
+        "id": "bf-sky-a",
+        "state": "APPROACH",
+        "x": 48,
+        "y": 358
+      },
+      {
+        "t": 11792,
+        "id": "bf-sky-c",
+        "state": "FLY",
+        "x": 218,
+        "y": 203
+      },
+      {
+        "t": 11792,
+        "id": "bf-mid-e",
+        "state": "FLY",
+        "x": 273,
+        "y": 312
+      },
+      {
+        "t": 11792,
+        "id": "bf-sky-b",
+        "state": "FLY",
+        "x": 328,
+        "y": 422
+      }
+    ],
+    "errors": []
+  }
+}

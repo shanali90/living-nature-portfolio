@@ -1,0 +1,11 @@
+{
+  "staticState": {
+    "fallbackVisible": true,
+    "canvasOpacity": "0"
+  },
+  "activeState": {
+    "fallbackHidden": true,
+    "canvasOpacity": "1",
+    "source": "http://127.0.0.1:4173/assets/meadow-clean-v8-portrait-780.avif"
+  }
+}

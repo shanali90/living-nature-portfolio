@@ -1,0 +1,2644 @@
+{
+  "samples": [
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.82,
+        "humanIndex2": -0.85,
+        "humanIndex3": 0.87,
+        "humanMiddle1": -0.88,
+        "robotIndex1": 0.82,
+        "robotIndex2": -0.85,
+        "robotIndex3": 0.87,
+        "robotWristY": 128.2,
+        "humanWristY": 257.5
+      },
+      "robotTip": {
+        "x": 466.8637761231443,
+        "y": 289.5647961048299
+      },
+      "humanIndexTip": {
+        "x": 993.7965516753957,
+        "y": 248.0600181826464
+      },
+      "gapDistPx": 528.564846108374,
+      "frameMs": 8062.7
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.8,
+        "humanIndex2": -0.77,
+        "humanIndex3": 0.72,
+        "humanMiddle1": -0.65,
+        "robotIndex1": 0.8,
+        "robotIndex2": -0.77,
+        "robotIndex3": 0.72,
+        "robotWristY": 127.7,
+        "humanWristY": 257.3
+      },
+      "robotTip": {
+        "x": 465.2734213146553,
+        "y": 288.9810692719775
+      },
+      "humanIndexTip": {
+        "x": 995.372382170573,
+        "y": 247.95545618394624
+      },
+      "gapDistPx": 531.6841254257763,
+      "frameMs": 8262.6
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.78,
+        "humanIndex2": -0.7,
+        "humanIndex3": 0.59,
+        "humanMiddle1": -0.44,
+        "robotIndex1": 0.78,
+        "robotIndex2": -0.7,
+        "robotIndex3": 0.59,
+        "robotWristY": 127.2,
+        "humanWristY": 257.2
+      },
+      "robotTip": {
+        "x": 463.7256766441993,
+        "y": 288.4377223100548
+      },
+      "humanIndexTip": {
+        "x": 996.9071117524372,
+        "y": 247.8967737375928
+      },
+      "gapDistPx": 534.7204982560844,
+      "frameMs": 8462.7
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.76,
+        "humanIndex2": -0.63,
+        "humanIndex3": 0.46,
+        "humanMiddle1": -0.26,
+        "robotIndex1": 0.76,
+        "robotIndex2": -0.63,
+        "robotIndex3": 0.46,
+        "robotWristY": 126.8,
+        "humanWristY": 257.2
+      },
+      "robotTip": {
+        "x": 462.2558749110452,
+        "y": 287.94199687482626
+      },
+      "humanIndexTip": {
+        "x": 998.3654436468805,
+        "y": 247.88488985760978
+      },
+      "gapDistPx": 537.6039820469264,
+      "frameMs": 8662.7
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.74,
+        "humanIndex2": -0.56,
+        "humanIndex3": 0.34,
+        "humanMiddle1": -0.1,
+        "robotIndex1": 0.74,
+        "robotIndex2": -0.56,
+        "robotIndex3": 0.34,
+        "robotWristY": 126.4,
+        "humanWristY": 257.2
+      },
+      "robotTip": {
+        "x": 460.89441247555345,
+        "y": 287.4902759163614
+      },
+      "humanIndexTip": {
+        "x": 999.7146298033716,
+        "y": 247.9312234877553
+      },
+      "gapDistPx": 540.2704371240819,
+      "frameMs": 8862.8
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.7,
+        "humanIndex2": -0.48,
+        "humanIndex3": 0.22,
+        "humanMiddle1": 0.05,
+        "robotIndex1": 0.7,
+        "robotIndex2": -0.48,
+        "robotIndex3": 0.22,
+        "robotWristY": 126,
+        "humanWristY": 257.2
+      },
+      "robotTip": {
+        "x": 459.67302043562825,
+        "y": 287.07276630647044
+      },
+      "humanIndexTip": {
+        "x": 1000.9188256057313,
+        "y": 248.0549244831784
+      },
+      "gapDistPx": 542.6503603562616,
+      "frameMs": 9062.7
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 2.54,
+        "humanIndex2": 2.07,
+        "humanIndex3": 1.96,
+        "humanMiddle1": 0.44,
+        "robotIndex1": 0.64,
+        "robotIndex2": -0.37,
+        "robotIndex3": 0.07,
+        "robotWristY": 125.7,
+        "humanWristY": 257.3
+      },
+      "robotTip": {
+        "x": 458.61702556338736,
+        "y": 286.674769045255
+      },
+      "humanIndexTip": {
+        "x": 1005.7769086433344,
+        "y": 234.79733418967763
+      },
+      "gapDistPx": 549.6136878747254,
+      "frameMs": 9262.6
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 4.28,
+        "humanIndex2": 4.56,
+        "humanIndex3": 3.59,
+        "humanMiddle1": 1.62,
+        "robotIndex1": -2.78,
+        "robotIndex2": -4.51,
+        "robotIndex3": -3.46,
+        "robotWristY": 125.5,
+        "humanWristY": 257.4
+      },
+      "robotTip": {
+        "x": 456.9400206967781,
+        "y": 266.52442062800367
+      },
+      "humanIndexTip": {
+        "x": 1011.3108386603602,
+        "y": 222.50871294017216
+      },
+      "gapDistPx": 556.1154433504538,
+      "frameMs": 9462.8
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1.03,
+        "humanIndex2": 0.74,
+        "humanIndex3": 0.23,
+        "humanMiddle1": 1.1,
+        "robotIndex1": -2.99,
+        "robotIndex2": -4.43,
+        "robotIndex3": -3.8,
+        "robotWristY": 125.3,
+        "humanWristY": 257.7
+      },
+      "robotTip": {
+        "x": 456.18634388886784,
+        "y": 265.58488642835766
+      },
+      "humanIndexTip": {
+        "x": 1004.4532919015396,
+        "y": 244.8028079200172
+      },
+      "gapDistPx": 548.6606793549693,
+      "frameMs": 9662.8
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.26,
+        "humanIndex2": 0.21,
+        "humanIndex3": -0.65,
+        "humanMiddle1": 0.98,
+        "robotIndex1": -0.24,
+        "robotIndex2": -0.43,
+        "robotIndex3": -1.15,
+        "robotWristY": 125.2,
+        "humanWristY": 257.9
+      },
+      "robotTip": {
+        "x": 456.7052938575185,
+        "y": 282.50494135323663
+      },
+      "humanIndexTip": {
+        "x": 1003.7343165200082,
+        "y": 249.72489838572972
+      },
+      "gapDistPx": 548.0102944763266,
+      "frameMs": 9862.7
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 2.69,
+        "humanIndex2": 3.89,
+        "humanIndex3": 1.69,
+        "humanMiddle1": 1.59,
+        "robotIndex1": 0.05,
+        "robotIndex2": 0.5,
+        "robotIndex3": -0.95,
+        "robotWristY": 125.1,
+        "humanWristY": 258.2
+      },
+      "robotTip": {
+        "x": 456.43983634179506,
+        "y": 285.0799400354391
+      },
+      "humanIndexTip": {
+        "x": 1009.3602908649127,
+        "y": 231.7673764093871
+      },
+      "gapDistPx": 555.4847058834589,
+      "frameMs": 10062.7
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 3.08,
+        "humanIndex2": 5.03,
+        "humanIndex3": 2.07,
+        "humanMiddle1": 2.45,
+        "robotIndex1": -3.71,
+        "robotIndex2": -3.7,
+        "robotIndex3": -4.71,
+        "robotWristY": 125.1,
+        "humanWristY": 258.6
+      },
+      "robotTip": {
+        "x": 455.37956723968466,
+        "y": 263.9743612684102
+      },
+      "humanIndexTip": {
+        "x": 1010.8618466731598,
+        "y": 228.1060129391924
+      },
+      "gapDistPx": 556.6391121511992,
+      "frameMs": 10262.7
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.23,
+        "humanIndex2": 1.44,
+        "humanIndex3": -1.14,
+        "humanMiddle1": 1.57,
+        "robotIndex1": -3.6,
+        "robotIndex2": -2.9,
+        "robotIndex3": -4.52,
+        "robotWristY": 125.2,
+        "humanWristY": 258.9
+      },
+      "robotTip": {
+        "x": 455.87528287682255,
+        "y": 265.9254259183997
+      },
+      "humanIndexTip": {
+        "x": 1003.7834149544842,
+        "y": 250.35966602369223
+      },
+      "gapDistPx": 548.12919469586,
+      "frameMs": 10462.7
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.79,
+        "humanIndex2": 1.36,
+        "humanIndex3": -1.49,
+        "humanMiddle1": 1.1,
+        "robotIndex1": -0.97,
+        "robotIndex2": 1.12,
+        "robotIndex3": -1.67,
+        "robotWristY": 125.4,
+        "humanWristY": 259.4
+      },
+      "robotTip": {
+        "x": 457.2255828379751,
+        "y": 282.972778477833
+      },
+      "humanIndexTip": {
+        "x": 1002.7282343945848,
+        "y": 253.27141756324613
+      },
+      "gapDistPx": 546.3106384608215,
+      "frameMs": 10662.8
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 2.23,
+        "humanIndex2": 5.8,
+        "humanIndex3": 1.9,
+        "humanMiddle1": 1.29,
+        "robotIndex1": -1.58,
+        "robotIndex2": 0.9,
+        "robotIndex3": -1.91,
+        "robotWristY": 125.6,
+        "humanWristY": 259.8
+      },
+      "robotTip": {
+        "x": 457.9337146899639,
+        "y": 280.8891035857351
+      },
+      "humanIndexTip": {
+        "x": 1008.966436520251,
+        "y": 230.84974300639067
+      },
+      "gapDistPx": 553.3000977181227,
+      "frameMs": 10862.8
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1.43,
+        "humanIndex2": 5.19,
+        "humanIndex3": 1.62,
+        "humanMiddle1": 1.12,
+        "robotIndex1": -4.89,
+        "robotIndex2": -2.93,
+        "robotIndex3": -4.7,
+        "robotWristY": 125.9,
+        "humanWristY": 260.3
+      },
+      "robotTip": {
+        "x": 457.5382207228507,
+        "y": 262.7973352043805
+      },
+      "humanIndexTip": {
+        "x": 1006.5688972361879,
+        "y": 235.49889059123984
+      },
+      "gapDistPx": 549.7089128174924,
+      "frameMs": 11062.7
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.5,
+        "humanIndex2": 1.65,
+        "humanIndex3": -0.68,
+        "humanMiddle1": -0.43,
+        "robotIndex1": -4.22,
+        "robotIndex2": -1.86,
+        "robotIndex3": -3.4,
+        "robotWristY": 126.2,
+        "humanWristY": 260.8
+      },
+      "robotTip": {
+        "x": 459.2327393845837,
+        "y": 267.9692673712572
+      },
+      "humanIndexTip": {
+        "x": 999.833814874623,
+        "y": 255.69186452213955
+      },
+      "gapDistPx": 540.7404714294158,
+      "frameMs": 11262.7
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.7,
+        "humanIndex2": 1.37,
+        "humanIndex3": -0.19,
+        "humanMiddle1": -1.23,
+        "robotIndex1": -1.72,
+        "robotIndex2": 1.35,
+        "robotIndex3": -0.2,
+        "robotWristY": 126.6,
+        "humanWristY": 261.3
+      },
+      "robotTip": {
+        "x": 461.1483336326806,
+        "y": 283.8009197508874
+      },
+      "humanIndexTip": {
+        "x": 998.4245995396151,
+        "y": 256.9711331382812
+      },
+      "gapDistPx": 537.9457438781136,
+      "frameMs": 11462.8
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.74,
+        "humanIndex2": 1.03,
+        "humanIndex3": 0.45,
+        "humanMiddle1": -1.79,
+        "robotIndex1": -1.74,
+        "robotIndex2": 1.03,
+        "robotIndex3": 0.45,
+        "robotWristY": 127,
+        "humanWristY": 261.9
+      },
+      "robotTip": {
+        "x": 462.52475692226585,
+        "y": 284.1855638868482
+      },
+      "humanIndexTip": {
+        "x": 997.0074004083563,
+        "y": 257.705218743561
+      },
+      "gapDistPx": 535.138210994867,
+      "frameMs": 11662.9
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.68,
+        "humanIndex2": 0.57,
+        "humanIndex3": 1.09,
+        "humanMiddle1": -2.12,
+        "robotIndex1": -1.68,
+        "robotIndex2": 0.57,
+        "robotIndex3": 1.09,
+        "robotWristY": 127.5,
+        "humanWristY": 262.4
+      },
+      "robotTip": {
+        "x": 464.00690853599997,
+        "y": 284.59420029543514
+      },
+      "humanIndexTip": {
+        "x": 995.5113947791693,
+        "y": 258.3329237206044
+      },
+      "gapDistPx": 532.1528667065086,
+      "frameMs": 11863.2
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.5,
+        "humanIndex2": 0.02,
+        "humanIndex3": 1.65,
+        "humanMiddle1": -2.16,
+        "robotIndex1": -1.5,
+        "robotIndex2": 0.02,
+        "robotIndex3": 1.65,
+        "robotWristY": 128,
+        "humanWristY": 263
+      },
+      "robotTip": {
+        "x": 465.55775209536637,
+        "y": 285.1287983336438
+      },
+      "humanIndexTip": {
+        "x": 993.9727136151743,
+        "y": 258.8424315887122
+      },
+      "gapDistPx": 529.0683742529212,
+      "frameMs": 12063.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.21,
+        "humanIndex2": -0.57,
+        "humanIndex3": 2.05,
+        "humanMiddle1": -1.87,
+        "robotIndex1": -1.21,
+        "robotIndex2": -0.57,
+        "robotIndex3": 2.05,
+        "robotWristY": 128.6,
+        "humanWristY": 263.5
+      },
+      "robotTip": {
+        "x": 467.14659665338985,
+        "y": 285.78820991243515
+      },
+      "humanIndexTip": {
+        "x": 992.4227512598527,
+        "y": 259.2232001701924
+      },
+      "gapDistPx": 525.9474672823875,
+      "frameMs": 12262.8
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.83,
+        "humanIndex2": -1.15,
+        "humanIndex3": 2.24,
+        "humanMiddle1": -1.29,
+        "robotIndex1": -0.83,
+        "robotIndex2": -1.15,
+        "robotIndex3": 2.24,
+        "robotWristY": 129.2,
+        "humanWristY": 264.1
+      },
+      "robotTip": {
+        "x": 468.74525169172546,
+        "y": 286.5766947006128
+      },
+      "humanIndexTip": {
+        "x": 990.8914998783107,
+        "y": 259.46144683144564
+      },
+      "gapDistPx": 522.8498265872654,
+      "frameMs": 12462.9
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.36,
+        "humanIndex2": -1.66,
+        "humanIndex3": 2.17,
+        "humanMiddle1": -0.49,
+        "robotIndex1": -0.36,
+        "robotIndex2": -1.66,
+        "robotIndex3": 2.17,
+        "robotWristY": 129.8,
+        "humanWristY": 264.6
+      },
+      "robotTip": {
+        "x": 470.31467297499626,
+        "y": 287.4973712938639
+      },
+      "humanIndexTip": {
+        "x": 989.4202806678426,
+        "y": 259.5386063125652
+      },
+      "gapDistPx": 519.8579849126478,
+      "frameMs": 12662.8
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.15,
+        "humanIndex2": -2.05,
+        "humanIndex3": 1.84,
+        "humanMiddle1": 0.41,
+        "robotIndex1": 0.15,
+        "robotIndex2": -2.05,
+        "robotIndex3": 1.84,
+        "robotWristY": 130.4,
+        "humanWristY": 265.1
+      },
+      "robotTip": {
+        "x": 471.82270371105574,
+        "y": 288.558666071257
+      },
+      "humanIndexTip": {
+        "x": 988.0441187033749,
+        "y": 259.43663675726975
+      },
+      "gapDistPx": 517.0422051322666,
+      "frameMs": 12862.9
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.68,
+        "humanIndex2": -2.26,
+        "humanIndex3": 1.28,
+        "humanMiddle1": 1.26,
+        "robotIndex1": 0.68,
+        "robotIndex2": -2.26,
+        "robotIndex3": 1.28,
+        "robotWristY": 131,
+        "humanWristY": 265.6
+      },
+      "robotTip": {
+        "x": 473.2315222872356,
+        "y": 289.7625209128316
+      },
+      "humanIndexTip": {
+        "x": 986.8027742357125,
+        "y": 259.1414838403603
+      },
+      "gapDistPx": 514.4833124012085,
+      "frameMs": 13062.8
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1.19,
+        "humanIndex2": -2.29,
+        "humanIndex3": 0.56,
+        "humanMiddle1": 1.93,
+        "robotIndex1": 1.19,
+        "robotIndex2": -2.29,
+        "robotIndex3": 0.56,
+        "robotWristY": 131.6,
+        "humanWristY": 266
+      },
+      "robotTip": {
+        "x": 474.5108849447025,
+        "y": 291.10760558997777
+      },
+      "humanIndexTip": {
+        "x": 985.7268103083809,
+        "y": 258.64810626953613
+      },
+      "gapDistPx": 512.2453918207325,
+      "frameMs": 13262.9
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1.64,
+        "humanIndex2": -2.11,
+        "humanIndex3": -0.25,
+        "humanMiddle1": 2.32,
+        "robotIndex1": 1.64,
+        "robotIndex2": -2.11,
+        "robotIndex3": -0.25,
+        "robotWristY": 132.2,
+        "humanWristY": 266.4
+      },
+      "robotTip": {
+        "x": 475.630972510989,
+        "y": 292.57704651678654
+      },
+      "humanIndexTip": {
+        "x": 984.8425218011065,
+        "y": 257.96777672466794
+      },
+      "gapDistPx": 510.3863276832417,
+      "frameMs": 13463.2
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 2,
+        "humanIndex2": -1.73,
+        "humanIndex3": -1.02,
+        "humanMiddle1": 2.36,
+        "robotIndex1": 2,
+        "robotIndex2": -1.73,
+        "robotIndex3": -1.02,
+        "robotWristY": 132.7,
+        "humanWristY": 266.8
+      },
+      "robotTip": {
+        "x": 476.56320304885435,
+        "y": 294.1281943547507
+      },
+      "humanIndexTip": {
+        "x": 984.168961762106,
+        "y": 257.1378717754932
+      },
+      "gapDistPx": 508.9517563024745,
+      "frameMs": 13662.8
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 2.24,
+        "humanIndex2": -1.19,
+        "humanIndex3": -1.68,
+        "humanMiddle1": 2.05,
+        "robotIndex1": 2.24,
+        "robotIndex2": -1.19,
+        "robotIndex3": -1.68,
+        "robotWristY": 133.3,
+        "humanWristY": 267.1
+      },
+      "robotTip": {
+        "x": 477.29523798022103,
+        "y": 295.71405792542805
+      },
+      "humanIndexTip": {
+        "x": 983.7062912764785,
+        "y": 256.2119758531603
+      },
+      "gapDistPx": 507.94937679720516,
+      "frameMs": 13863
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 2.34,
+        "humanIndex2": -0.54,
+        "humanIndex3": -2.14,
+        "humanMiddle1": 1.45,
+        "robotIndex1": 2.34,
+        "robotIndex2": -0.54,
+        "robotIndex3": -2.14,
+        "robotWristY": 133.8,
+        "humanWristY": 267.4
+      },
+      "robotTip": {
+        "x": 477.81046380022406,
+        "y": 297.2496426430122
+      },
+      "humanIndexTip": {
+        "x": 983.4508511373305,
+        "y": 255.27753930485136
+      },
+      "gapDistPx": 507.37940317384613,
+      "frameMs": 14062.9
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 2.29,
+        "humanIndex2": 0.16,
+        "humanIndex3": -2.35,
+        "humanMiddle1": 0.67,
+        "robotIndex1": 2.29,
+        "robotIndex2": 0.16,
+        "robotIndex3": -2.35,
+        "robotWristY": 134.3,
+        "humanWristY": 267.7
+      },
+      "robotTip": {
+        "x": 478.10325302506374,
+        "y": 298.6433197960489
+      },
+      "humanIndexTip": {
+        "x": 983.3860913342286,
+        "y": 254.43612908862667
+      },
+      "gapDistPx": 507.21299510167125,
+      "frameMs": 14262.9
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 2.09,
+        "humanIndex2": 0.85,
+        "humanIndex3": -2.28,
+        "humanMiddle1": -0.17,
+        "robotIndex1": 2.09,
+        "robotIndex2": 0.85,
+        "robotIndex3": -2.28,
+        "robotWristY": 134.7,
+        "humanWristY": 267.9
+      },
+      "robotTip": {
+        "x": 478.17159682674543,
+        "y": 299.7900781722743
+      },
+      "humanIndexTip": {
+        "x": 983.4891513771713,
+        "y": 253.8023508392713
+      },
+      "gapDistPx": 507.4058553092162,
+      "frameMs": 14462.8
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1.75,
+        "humanIndex2": 1.46,
+        "humanIndex3": -1.95,
+        "humanMiddle1": -0.94,
+        "robotIndex1": 1.75,
+        "robotIndex2": 1.46,
+        "robotIndex3": -1.95,
+        "robotWristY": 135.1,
+        "humanWristY": 268
+      },
+      "robotTip": {
+        "x": 478.01813687610814,
+        "y": 300.5910149791166
+      },
+      "humanIndexTip": {
+        "x": 983.7337847391129,
+        "y": 253.48646006400085
+      },
+      "gapDistPx": 507.90467175174695,
+      "frameMs": 14663.3
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1.29,
+        "humanIndex2": 1.93,
+        "humanIndex3": -1.41,
+        "humanMiddle1": -1.51,
+        "robotIndex1": 1.29,
+        "robotIndex2": 1.93,
+        "robotIndex3": -1.41,
+        "robotWristY": 135.4,
+        "humanWristY": 268.1
+      },
+      "robotTip": {
+        "x": 477.65263178258976,
+        "y": 300.95455277413134
+      },
+      "humanIndexTip": {
+        "x": 984.090237366339,
+        "y": 253.58316509850124
+      },
+      "gapDistPx": 508.6483035651608,
+      "frameMs": 14862.8
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.75,
+        "humanIndex2": 2.22,
+        "humanIndex3": -0.73,
+        "humanMiddle1": -1.83,
+        "robotIndex1": 0.75,
+        "robotIndex2": 2.22,
+        "robotIndex3": -0.73,
+        "robotWristY": 135.7,
+        "humanWristY": 268.1
+      },
+      "robotTip": {
+        "x": 477.0837722187795,
+        "y": 300.8265681655722
+      },
+      "humanIndexTip": {
+        "x": 984.5377516831442,
+        "y": 254.15240057394692
+      },
+      "gapDistPx": 509.5959371841489,
+      "frameMs": 15062.9
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.16,
+        "humanIndex2": 2.32,
+        "humanIndex3": -0.01,
+        "humanMiddle1": -1.87,
+        "robotIndex1": 0.16,
+        "robotIndex2": 2.32,
+        "robotIndex3": -0.01,
+        "robotWristY": 135.9,
+        "humanWristY": 268.1
+      },
+      "robotTip": {
+        "x": 476.32374023105893,
+        "y": 300.18508217355725
+      },
+      "humanIndexTip": {
+        "x": 985.0613200191334,
+        "y": 255.2106818013791
+      },
+      "gapDistPx": 510.72166762089154,
+      "frameMs": 15263.2
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.44,
+        "humanIndex2": 2.21,
+        "humanIndex3": 0.66,
+        "humanMiddle1": -1.66,
+        "robotIndex1": -0.44,
+        "robotIndex2": 2.21,
+        "robotIndex3": 0.66,
+        "robotWristY": 136,
+        "humanWristY": 268.1
+      },
+      "robotTip": {
+        "x": 475.3862114116527,
+        "y": 299.05793487672014
+      },
+      "humanIndexTip": {
+        "x": 985.6574860649125,
+        "y": 256.7178729190436
+      },
+      "gapDistPx": 512.0248573876491,
+      "frameMs": 15463.4
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1.24,
+        "humanIndex2": 4.8,
+        "humanIndex3": 3.47,
+        "humanMiddle1": -0.99,
+        "robotIndex1": -1.01,
+        "robotIndex2": 1.91,
+        "robotIndex3": 1.22,
+        "robotWristY": 136.1,
+        "humanWristY": 267.9
+      },
+      "robotTip": {
+        "x": 474.2853935739791,
+        "y": 297.52386105585606
+      },
+      "humanIndexTip": {
+        "x": 991.2110914620529,
+        "y": 242.68844333852132
+      },
+      "gapDistPx": 519.8260287570321,
+      "frameMs": 15663.2
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1,
+        "humanIndex2": 4.67,
+        "humanIndex3": 4.1,
+        "humanMiddle1": 0.2,
+        "robotIndex1": -4.64,
+        "robotIndex2": -2.58,
+        "robotIndex3": -1.54,
+        "robotWristY": 136.1,
+        "humanWristY": 267.7
+      },
+      "robotTip": {
+        "x": 472.40585929475674,
+        "y": 277.07032280422743
+      },
+      "humanIndexTip": {
+        "x": 992.4204181741487,
+        "y": 242.95816296797648
+      },
+      "gapDistPx": 521.132210571581,
+      "frameMs": 15863.2
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.89,
+        "humanIndex2": 0.9,
+        "humanIndex3": 1.77,
+        "humanMiddle1": -0.16,
+        "robotIndex1": -4.25,
+        "robotIndex2": -2.13,
+        "robotIndex3": -0.59,
+        "robotWristY": 136.1,
+        "humanWristY": 267.5
+      },
+      "robotTip": {
+        "x": 471.2313770552494,
+        "y": 279.72788151627697
+      },
+      "humanIndexTip": {
+        "x": 988.0167016093895,
+        "y": 262.7388241034454
+      },
+      "gapDistPx": 517.0645025007077,
+      "frameMs": 16062.9
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.44,
+        "humanIndex2": 1.21,
+        "humanIndex3": 2.44,
+        "humanMiddle1": 0.25,
+        "robotIndex1": -2.14,
+        "robotIndex2": 0.3,
+        "robotIndex3": 1.74,
+        "robotWristY": 135.9,
+        "humanWristY": 267.2
+      },
+      "robotTip": {
+        "x": 470.14402173735334,
+        "y": 291.80161513695884
+      },
+      "humanIndexTip": {
+        "x": 990.231749923673,
+        "y": 259.57110310150415
+      },
+      "gapDistPx": 521.0854545236076,
+      "frameMs": 16263.2
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1.22,
+        "humanIndex2": 4.19,
+        "humanIndex3": 5.02,
+        "humanMiddle1": 1.61,
+        "robotIndex1": -4.73,
+        "robotIndex2": -3.47,
+        "robotIndex3": -0.94,
+        "robotWristY": 135.8,
+        "humanWristY": 266.9
+      },
+      "robotTip": {
+        "x": 467.7199472574025,
+        "y": 275.428050392156
+      },
+      "humanIndexTip": {
+        "x": 997.2376036932375,
+        "y": 241.4366032143532
+      },
+      "gapDistPx": 530.6075451390984,
+      "frameMs": 16463.4
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.93,
+        "humanIndex2": -0.43,
+        "humanIndex3": 1.5,
+        "humanMiddle1": 1.09,
+        "robotIndex1": -5.38,
+        "robotIndex2": -4.87,
+        "robotIndex3": -1.96,
+        "robotWristY": 135.5,
+        "humanWristY": 266.5
+      },
+      "robotTip": {
+        "x": 465.4092897476511,
+        "y": 270.0470549021202
+      },
+      "humanIndexTip": {
+        "x": 992.0302208910217,
+        "y": 265.0203528346902
+      },
+      "gapDistPx": 526.6449210350228,
+      "frameMs": 16663.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -2.06,
+        "humanIndex2": -1.23,
+        "humanIndex3": 0.79,
+        "humanMiddle1": 0.89,
+        "robotIndex1": -2.26,
+        "robotIndex2": -1.49,
+        "robotIndex3": 0.59,
+        "robotWristY": 135.2,
+        "humanWristY": 266.1
+      },
+      "robotTip": {
+        "x": 465.3260892496631,
+        "y": 286.58622396091437
+      },
+      "humanIndexTip": {
+        "x": 993.0613783645948,
+        "y": 267.52250611675885
+      },
+      "gapDistPx": 528.0795022676625,
+      "frameMs": 16862.9
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.77,
+        "humanIndex2": -1.51,
+        "humanIndex3": 0.37,
+        "humanMiddle1": 0.89,
+        "robotIndex1": -1.77,
+        "robotIndex2": -1.51,
+        "robotIndex3": 0.37,
+        "robotWristY": 134.8,
+        "humanWristY": 265.7
+      },
+      "robotTip": {
+        "x": 463.79868497908905,
+        "y": 287.3561750979102
+      },
+      "humanIndexTip": {
+        "x": 994.6158683071928,
+        "y": 267.1074087139111
+      },
+      "gapDistPx": 531.2032517374639,
+      "frameMs": 17063
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.37,
+        "humanIndex2": -1.65,
+        "humanIndex3": -0.01,
+        "humanMiddle1": 0.85,
+        "robotIndex1": -1.37,
+        "robotIndex2": -1.65,
+        "robotIndex3": -0.01,
+        "robotWristY": 134.4,
+        "humanWristY": 265.2
+      },
+      "robotTip": {
+        "x": 462.32768002819824,
+        "y": 287.460777878948
+      },
+      "humanIndexTip": {
+        "x": 996.225105725027,
+        "y": 265.9679760294826
+      },
+      "gapDistPx": 534.32986225462,
+      "frameMs": 17263.4
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.92,
+        "humanIndex2": -1.64,
+        "humanIndex3": -0.32,
+        "humanMiddle1": 0.79,
+        "robotIndex1": -0.92,
+        "robotIndex2": -1.64,
+        "robotIndex3": -0.32,
+        "robotWristY": 134,
+        "humanWristY": 264.7
+      },
+      "robotTip": {
+        "x": 460.9744470283052,
+        "y": 288.0186212233633
+      },
+      "humanIndexTip": {
+        "x": 997.8389395211551,
+        "y": 264.1968179565626
+      },
+      "gapDistPx": 537.3927442853015,
+      "frameMs": 17463.3
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.43,
+        "humanIndex2": -1.5,
+        "humanIndex3": -0.54,
+        "humanMiddle1": 0.74,
+        "robotIndex1": -0.43,
+        "robotIndex2": -1.5,
+        "robotIndex3": -0.54,
+        "robotWristY": 133.5,
+        "humanWristY": 264.2
+      },
+      "robotTip": {
+        "x": 459.7553435070106,
+        "y": 288.92074641134604
+      },
+      "humanIndexTip": {
+        "x": 999.4141771851123,
+        "y": 261.93931498121765
+      },
+      "gapDistPx": 540.3329107215549,
+      "frameMs": 17663.3
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.05,
+        "humanIndex2": -1.27,
+        "humanIndex3": -0.68,
+        "humanMiddle1": 0.68,
+        "robotIndex1": 0.05,
+        "robotIndex2": -1.27,
+        "robotIndex3": -0.68,
+        "robotWristY": 132.9,
+        "humanWristY": 263.7
+      },
+      "robotTip": {
+        "x": 458.6899158175392,
+        "y": 290.0213731830026
+      },
+      "humanIndexTip": {
+        "x": 1000.8947228287939,
+        "y": 259.39141726953835
+      },
+      "gapDistPx": 543.0692837432188,
+      "frameMs": 17863
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.5,
+        "humanIndex2": -0.98,
+        "humanIndex3": -0.75,
+        "humanMiddle1": 0.61,
+        "robotIndex1": 0.5,
+        "robotIndex2": -0.98,
+        "robotIndex3": -0.75,
+        "robotWristY": 132.4,
+        "humanWristY": 263.1
+      },
+      "robotTip": {
+        "x": 457.79075318151644,
+        "y": 291.1676312215409
+      },
+      "humanIndexTip": {
+        "x": 1002.2299752053068,
+        "y": 256.74770789165524
+      },
+      "gapDistPx": 545.5261658251649,
+      "frameMs": 18063.5
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.89,
+        "humanIndex2": -0.66,
+        "humanIndex3": -0.78,
+        "humanMiddle1": 0.48,
+        "robotIndex1": 0.89,
+        "robotIndex2": -0.66,
+        "robotIndex3": -0.78,
+        "robotWristY": 131.8,
+        "humanWristY": 262.6
+      },
+      "robotTip": {
+        "x": 457.08485426312495,
+        "y": 292.1977109311358
+      },
+      "humanIndexTip": {
+        "x": 1003.3494164123399,
+        "y": 254.22825574529884
+      },
+      "gapDistPx": 547.5825521208495,
+      "frameMs": 18263.3
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1.19,
+        "humanIndex2": -0.35,
+        "humanIndex3": -0.79,
+        "humanMiddle1": 0.27,
+        "robotIndex1": 1.19,
+        "robotIndex2": -0.35,
+        "robotIndex3": -0.79,
+        "robotWristY": 131.2,
+        "humanWristY": 262
+      },
+      "robotTip": {
+        "x": 456.5902936356467,
+        "y": 292.9883846909773
+      },
+      "humanIndexTip": {
+        "x": 1004.2015465879812,
+        "y": 251.99111702753595
+      },
+      "gapDistPx": 549.1437519592604,
+      "frameMs": 18463.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1.4,
+        "humanIndex2": -0.07,
+        "humanIndex3": -0.8,
+        "humanMiddle1": -0.04,
+        "robotIndex1": 1.4,
+        "robotIndex2": -0.07,
+        "robotIndex3": -0.8,
+        "robotWristY": 130.6,
+        "humanWristY": 261.5
+      },
+      "robotTip": {
+        "x": 456.3265586352708,
+        "y": 293.45351813088337
+      },
+      "humanIndexTip": {
+        "x": 1004.7416822664555,
+        "y": 250.1521742666381
+      },
+      "gapDistPx": 550.1219448521003,
+      "frameMs": 18663
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1.51,
+        "humanIndex2": 0.17,
+        "humanIndex3": -0.81,
+        "humanMiddle1": -0.43,
+        "robotIndex1": 1.51,
+        "robotIndex2": 0.17,
+        "robotIndex3": -0.81,
+        "robotWristY": 130,
+        "humanWristY": 261
+      },
+      "robotTip": {
+        "x": 456.30754288472883,
+        "y": 293.556135418373
+      },
+      "humanIndexTip": {
+        "x": 1004.9431097786812,
+        "y": 248.76833304097312
+      },
+      "gapDistPx": 550.4606548181673,
+      "frameMs": 18863
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1.53,
+        "humanIndex2": 0.35,
+        "humanIndex3": -0.81,
+        "humanMiddle1": -0.86,
+        "robotIndex1": 1.53,
+        "robotIndex2": 0.35,
+        "robotIndex3": -0.81,
+        "robotWristY": 129.4,
+        "humanWristY": 260.5
+      },
+      "robotTip": {
+        "x": 456.53865028932927,
+        "y": 293.30980237461347
+      },
+      "humanIndexTip": {
+        "x": 1004.8012443087664,
+        "y": 247.8340022849657
+      },
+      "gapDistPx": 550.1453629675666,
+      "frameMs": 19063.4
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1.45,
+        "humanIndex2": 0.48,
+        "humanIndex3": -0.79,
+        "humanMiddle1": -1.26,
+        "robotIndex1": 1.45,
+        "robotIndex2": 0.48,
+        "robotIndex3": -0.79,
+        "robotWristY": 128.8,
+        "humanWristY": 260
+      },
+      "robotTip": {
+        "x": 457.01267747847857,
+        "y": 292.7760794892607
+      },
+      "humanIndexTip": {
+        "x": 1004.3361246368311,
+        "y": 247.29455064062438
+      },
+      "gapDistPx": 549.2099100305013,
+      "frameMs": 19263.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1.31,
+        "humanIndex2": 0.57,
+        "humanIndex3": -0.72,
+        "humanMiddle1": -1.57,
+        "robotIndex1": 1.31,
+        "robotIndex2": 0.57,
+        "robotIndex3": -0.72,
+        "robotWristY": 128.2,
+        "humanWristY": 259.5
+      },
+      "robotTip": {
+        "x": 457.71713369189183,
+        "y": 292.04441883688946
+      },
+      "humanIndexTip": {
+        "x": 1003.5824056298034,
+        "y": 247.04904282112346
+      },
+      "gapDistPx": 547.7166046146953,
+      "frameMs": 19463.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1.12,
+        "humanIndex2": 0.64,
+        "humanIndex3": -0.58,
+        "humanMiddle1": -1.7,
+        "robotIndex1": 1.12,
+        "robotIndex2": 0.64,
+        "robotIndex3": -0.58,
+        "robotWristY": 127.7,
+        "humanWristY": 259.1
+      },
+      "robotTip": {
+        "x": 458.63082118918237,
+        "y": 291.22127359224106
+      },
+      "humanIndexTip": {
+        "x": 1002.5871634360024,
+        "y": 246.98347259517834
+      },
+      "gapDistPx": 545.7522197001084,
+      "frameMs": 19663.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.9,
+        "humanIndex2": 0.69,
+        "humanIndex3": -0.35,
+        "humanMiddle1": -1.59,
+        "robotIndex1": 0.9,
+        "robotIndex2": 0.69,
+        "robotIndex3": -0.35,
+        "robotWristY": 127.2,
+        "humanWristY": 258.7
+      },
+      "robotTip": {
+        "x": 459.72781433927923,
+        "y": 290.40898517042893
+      },
+      "humanIndexTip": {
+        "x": 1001.4015778915323,
+        "y": 246.98704445416786
+      },
+      "gapDistPx": 543.4113828918462,
+      "frameMs": 19862.9
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.66,
+        "humanIndex2": 0.75,
+        "humanIndex3": -0.03,
+        "humanMiddle1": -1.23,
+        "robotIndex1": 0.66,
+        "robotIndex2": 0.75,
+        "robotIndex3": -0.03,
+        "robotWristY": 126.8,
+        "humanWristY": 258.3
+      },
+      "robotTip": {
+        "x": 460.9834012601691,
+        "y": 289.685380528896
+      },
+      "humanIndexTip": {
+        "x": 1000.069573239184,
+        "y": 246.97397307404052
+      },
+      "gapDistPx": 540.7755219550555,
+      "frameMs": 20063
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.44,
+        "humanIndex2": 0.81,
+        "humanIndex3": 0.36,
+        "humanMiddle1": -0.65,
+        "robotIndex1": 0.44,
+        "robotIndex2": 0.81,
+        "robotIndex3": 0.36,
+        "robotWristY": 126.4,
+        "humanWristY": 258
+      },
+      "robotTip": {
+        "x": 462.3664250626354,
+        "y": 289.09712628360023
+      },
+      "humanIndexTip": {
+        "x": 998.6332601719838,
+        "y": 246.8990569932082
+      },
+      "gapDistPx": 537.924525830561,
+      "frameMs": 20263
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.23,
+        "humanIndex2": 0.87,
+        "humanIndex3": 0.8,
+        "humanMiddle1": 0.09,
+        "robotIndex1": 0.23,
+        "robotIndex2": 0.87,
+        "robotIndex3": 0.8,
+        "robotWristY": 126,
+        "humanWristY": 257.7
+      },
+      "robotTip": {
+        "x": 463.8488288401041,
+        "y": 288.6472352639087
+      },
+      "humanIndexTip": {
+        "x": 997.1207911544993,
+        "y": 246.76560960432346
+      },
+      "gapDistPx": 534.9140644613259,
+      "frameMs": 20463.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.05,
+        "humanIndex2": 0.92,
+        "humanIndex3": 1.21,
+        "humanMiddle1": 0.88,
+        "robotIndex1": 0.05,
+        "robotIndex2": 0.92,
+        "robotIndex3": 1.21,
+        "robotWristY": 125.7,
+        "humanWristY": 257.5
+      },
+      "robotTip": {
+        "x": 465.399332109275,
+        "y": 288.2992742174047
+      },
+      "humanIndexTip": {
+        "x": 995.5530764551438,
+        "y": 246.62466738985844
+      },
+      "gapDistPx": 531.7892115285673,
+      "frameMs": 20663
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.1,
+        "humanIndex2": 0.94,
+        "humanIndex3": 1.56,
+        "humanMiddle1": 1.59,
+        "robotIndex1": -0.1,
+        "robotIndex2": 0.94,
+        "robotIndex3": 1.56,
+        "robotWristY": 125.5,
+        "humanWristY": 257.3
+      },
+      "robotTip": {
+        "x": 466.9965173062241,
+        "y": 287.98251991476695
+      },
+      "humanIndexTip": {
+        "x": 993.9327944888844,
+        "y": 246.56431525646144
+      },
+      "gapDistPx": 528.5615459794996,
+      "frameMs": 20863.5
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.23,
+        "humanIndex2": 0.92,
+        "humanIndex3": 1.77,
+        "humanMiddle1": 2.1,
+        "robotIndex1": -0.23,
+        "robotIndex2": 0.92,
+        "robotIndex3": 1.77,
+        "robotWristY": 125.3,
+        "humanWristY": 257.2
+      },
+      "robotTip": {
+        "x": 468.6011945452092,
+        "y": 287.6120432353166
+      },
+      "humanIndexTip": {
+        "x": 992.2759540015137,
+        "y": 246.69332795824243
+      },
+      "gapDistPx": 525.2709728811832,
+      "frameMs": 21063.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.33,
+        "humanIndex2": 0.84,
+        "humanIndex3": 1.8,
+        "humanMiddle1": 2.33,
+        "robotIndex1": -0.33,
+        "robotIndex2": 0.84,
+        "robotIndex3": 1.8,
+        "robotWristY": 125.2,
+        "humanWristY": 257.2
+      },
+      "robotTip": {
+        "x": 470.1970116015994,
+        "y": 287.0976822257676
+      },
+      "humanIndexTip": {
+        "x": 990.575401264786,
+        "y": 247.12029898640378
+      },
+      "gapDistPx": 521.9117354487425,
+      "frameMs": 21263.3
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.41,
+        "humanIndex2": 0.68,
+        "humanIndex3": 1.62,
+        "humanMiddle1": 2.21,
+        "robotIndex1": -0.41,
+        "robotIndex2": 0.68,
+        "robotIndex3": 1.62,
+        "robotWristY": 125.1,
+        "humanWristY": 257.2
+      },
+      "robotTip": {
+        "x": 471.74645374858613,
+        "y": 286.37195928918527
+      },
+      "humanIndexTip": {
+        "x": 988.8512645168948,
+        "y": 247.9301568099561
+      },
+      "gapDistPx": 518.531732392127,
+      "frameMs": 21463.4
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.49,
+        "humanIndex2": 0.43,
+        "humanIndex3": 1.24,
+        "humanMiddle1": 1.75,
+        "robotIndex1": -0.49,
+        "robotIndex2": 0.43,
+        "robotIndex3": 1.24,
+        "robotWristY": 125.1,
+        "humanWristY": 257.2
+      },
+      "robotTip": {
+        "x": 473.2130960832673,
+        "y": 285.4012498116421
+      },
+      "humanIndexTip": {
+        "x": 987.1323113540406,
+        "y": 249.16599459183416
+      },
+      "gapDistPx": 515.1950635879307,
+      "frameMs": 21663.5
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.57,
+        "humanIndex2": 0.11,
+        "humanIndex3": 0.67,
+        "humanMiddle1": 1.03,
+        "robotIndex1": -0.57,
+        "robotIndex2": 0.11,
+        "robotIndex3": 0.67,
+        "robotWristY": 125.2,
+        "humanWristY": 257.3
+      },
+      "robotTip": {
+        "x": 474.55485810281385,
+        "y": 284.19995879483344
+      },
+      "humanIndexTip": {
+        "x": 985.4661596239259,
+        "y": 250.81307423783306
+      },
+      "gapDistPx": 512.0010176576011,
+      "frameMs": 21863.5
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.66,
+        "humanIndex2": -0.28,
+        "humanIndex3": -0.01,
+        "humanMiddle1": 0.15,
+        "robotIndex1": -0.66,
+        "robotIndex2": -0.28,
+        "robotIndex3": -0.01,
+        "robotWristY": 125.4,
+        "humanWristY": 257.5
+      },
+      "robotTip": {
+        "x": 475.7290651365732,
+        "y": 282.83615456402106
+      },
+      "humanIndexTip": {
+        "x": 983.9151221263572,
+        "y": 252.7904148351791
+      },
+      "gapDistPx": 509.07348683139776,
+      "frameMs": 22063.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.75,
+        "humanIndex2": -0.69,
+        "humanIndex3": -0.74,
+        "humanMiddle1": -0.75,
+        "robotIndex1": -0.75,
+        "robotIndex2": -0.69,
+        "robotIndex3": -0.74,
+        "robotWristY": 125.6,
+        "humanWristY": 257.7
+      },
+      "robotTip": {
+        "x": 476.70698000397664,
+        "y": 281.41549043809994
+      },
+      "humanIndexTip": {
+        "x": 982.5356486109508,
+        "y": 254.97242244850423
+      },
+      "gapDistPx": 506.5193755715634,
+      "frameMs": 22263.5
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.84,
+        "humanIndex2": -1.11,
+        "humanIndex3": -1.42,
+        "humanMiddle1": -1.53,
+        "robotIndex1": -0.84,
+        "robotIndex2": -1.11,
+        "robotIndex3": -1.42,
+        "robotWristY": 125.9,
+        "humanWristY": 257.9
+      },
+      "robotTip": {
+        "x": 477.45922433749803,
+        "y": 280.09820808937235
+      },
+      "humanIndexTip": {
+        "x": 981.397465592865,
+        "y": 257.1587057350661
+      },
+      "gapDistPx": 504.4600794590348,
+      "frameMs": 22463.4
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.94,
+        "humanIndex2": -1.48,
+        "humanIndex3": -1.96,
+        "humanMiddle1": -2.07,
+        "robotIndex1": -0.94,
+        "robotIndex2": -1.48,
+        "robotIndex3": -1.96,
+        "robotWristY": 126.2,
+        "humanWristY": 258.2
+      },
+      "robotTip": {
+        "x": 477.980845875455,
+        "y": 279.0513742524286
+      },
+      "humanIndexTip": {
+        "x": 980.5452752557103,
+        "y": 259.1392317657462
+      },
+      "gapDistPx": 502.9587449251793,
+      "frameMs": 22663.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.02,
+        "humanIndex2": -1.76,
+        "humanIndex3": -2.29,
+        "humanMiddle1": -2.28,
+        "robotIndex1": -1.02,
+        "robotIndex2": -1.76,
+        "robotIndex3": -2.29,
+        "robotWristY": 126.6,
+        "humanWristY": 258.6
+      },
+      "robotTip": {
+        "x": 478.2789526121831,
+        "y": 278.4382700181843
+      },
+      "humanIndexTip": {
+        "x": 980.0089515218672,
+        "y": 260.70858838123456
+      },
+      "gapDistPx": 502.04315891849296,
+      "frameMs": 22863.6
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.07,
+        "humanIndex2": -1.9,
+        "humanIndex3": -2.36,
+        "humanMiddle1": -2.16,
+        "robotIndex1": -1.07,
+        "robotIndex2": -1.9,
+        "robotIndex3": -2.36,
+        "robotWristY": 127,
+        "humanWristY": 258.9
+      },
+      "robotTip": {
+        "x": 478.36241261003306,
+        "y": 278.40462327151624
+      },
+      "humanIndexTip": {
+        "x": 979.8135314791512,
+        "y": 261.66905451066685
+      },
+      "gapDistPx": 501.730309904474,
+      "frameMs": 23063.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.08,
+        "humanIndex2": -1.9,
+        "humanIndex3": -2.15,
+        "humanMiddle1": -1.74,
+        "robotIndex1": -1.08,
+        "robotIndex2": -1.9,
+        "robotIndex3": -2.15,
+        "robotWristY": 127.5,
+        "humanWristY": 259.4
+      },
+      "robotTip": {
+        "x": 478.2410542545978,
+        "y": 279.0445028801311
+      },
+      "humanIndexTip": {
+        "x": 979.9708919229809,
+        "y": 261.9003791860065
+      },
+      "gapDistPx": 502.0226598311887,
+      "frameMs": 23263.2
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.04,
+        "humanIndex2": -1.72,
+        "humanIndex3": -1.68,
+        "humanMiddle1": -1.1,
+        "robotIndex1": -1.04,
+        "robotIndex2": -1.72,
+        "robotIndex3": -1.68,
+        "robotWristY": 128,
+        "humanWristY": 259.8
+      },
+      "robotTip": {
+        "x": 477.91331161805897,
+        "y": 280.3961281082978
+      },
+      "humanIndexTip": {
+        "x": 980.4947055589311,
+        "y": 261.34279155484273
+      },
+      "gapDistPx": 502.9424292793056,
+      "frameMs": 23463.4
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.94,
+        "humanIndex2": -1.38,
+        "humanIndex3": -1.02,
+        "humanMiddle1": -0.35,
+        "robotIndex1": -0.94,
+        "robotIndex2": -1.38,
+        "robotIndex3": -1.02,
+        "robotWristY": 128.6,
+        "humanWristY": 260.3
+      },
+      "robotTip": {
+        "x": 477.36951774495225,
+        "y": 282.4227709426707
+      },
+      "humanIndexTip": {
+        "x": 981.3915377708101,
+        "y": 260.02882622600276
+      },
+      "gapDistPx": 504.5192617045651,
+      "frameMs": 23663.2
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.76,
+        "humanIndex2": -0.89,
+        "humanIndex3": -0.24,
+        "humanMiddle1": 0.38,
+        "robotIndex1": -0.76,
+        "robotIndex2": -0.89,
+        "robotIndex3": -0.24,
+        "robotWristY": 129.2,
+        "humanWristY": 260.8
+      },
+      "robotTip": {
+        "x": 476.59230750966503,
+        "y": 285.0337992557416
+      },
+      "humanIndexTip": {
+        "x": 982.6636759531472,
+        "y": 258.0657165584198
+      },
+      "gapDistPx": 506.78941133633435,
+      "frameMs": 23863.5
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.52,
+        "humanIndex2": -0.29,
+        "humanIndex3": 0.56,
+        "humanMiddle1": 0.99,
+        "robotIndex1": -0.52,
+        "robotIndex2": -0.29,
+        "robotIndex3": 0.56,
+        "robotWristY": 129.8,
+        "humanWristY": 261.3
+      },
+      "robotTip": {
+        "x": 475.5780901030334,
+        "y": 288.0527080980575
+      },
+      "humanIndexTip": {
+        "x": 984.2796931226533,
+        "y": 255.65128414660745
+      },
+      "gapDistPx": 509.73245255605667,
+      "frameMs": 24063.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.54,
+        "humanIndex2": 1.34,
+        "humanIndex3": 2.04,
+        "humanMiddle1": 1.43,
+        "robotIndex1": -0.22,
+        "robotIndex2": 0.36,
+        "robotIndex3": 1.28,
+        "robotWristY": 130.4,
+        "humanWristY": 261.9
+      },
+      "robotTip": {
+        "x": 474.3297183251933,
+        "y": 291.29047756777663
+      },
+      "humanIndexTip": {
+        "x": 987.6251937257321,
+        "y": 247.5696543161184
+      },
+      "gapDistPx": 515.1541084495666,
+      "frameMs": 24263.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 4.61,
+        "humanIndex2": 6.76,
+        "humanIndex3": 6.3,
+        "humanMiddle1": 2.64,
+        "robotIndex1": -2.68,
+        "robotIndex2": -2.63,
+        "robotIndex3": -0.99,
+        "robotWristY": 131,
+        "humanWristY": 262.4
+      },
+      "robotTip": {
+        "x": 472.8366286882507,
+        "y": 277.7559542423238
+      },
+      "humanIndexTip": {
+        "x": 999.9105337246556,
+        "y": 219.52732179720834
+      },
+      "gapDistPx": 530.280562539071,
+      "frameMs": 24463.4
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 2.77,
+        "humanIndex2": 4.46,
+        "humanIndex3": 4.39,
+        "humanMiddle1": 2.41,
+        "robotIndex1": -3.42,
+        "robotIndex2": -3.49,
+        "robotIndex3": -1.79,
+        "robotWristY": 131.6,
+        "humanWristY": 263
+      },
+      "robotTip": {
+        "x": 471.0521018611496,
+        "y": 274.07919953966666
+      },
+      "humanIndexTip": {
+        "x": 995.8644718794552,
+        "y": 232.4355151911618
+      },
+      "gapDistPx": 526.4619835945886,
+      "frameMs": 24663.5
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.92,
+        "humanIndex2": 2.04,
+        "humanIndex3": 2.22,
+        "humanMiddle1": 1.36,
+        "robotIndex1": -1.26,
+        "robotIndex2": -0.77,
+        "robotIndex3": 0.04,
+        "robotWristY": 132.2,
+        "humanWristY": 263.5
+      },
+      "robotTip": {
+        "x": 470.16274395237883,
+        "y": 287.12058103734705
+      },
+      "humanIndexTip": {
+        "x": 992.7493621782066,
+        "y": 246.2744216599693
+      },
+      "gapDistPx": 524.1804863637993,
+      "frameMs": 24863.2
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1.63,
+        "humanIndex2": 2.74,
+        "humanIndex3": 2.37,
+        "humanMiddle1": 0.96,
+        "robotIndex1": 1.29,
+        "robotIndex2": 2.31,
+        "robotIndex3": 2.03,
+        "robotWristY": 132.7,
+        "humanWristY": 264.1
+      },
+      "robotTip": {
+        "x": 467.8978827483677,
+        "y": 301.9658210570334
+      },
+      "humanIndexTip": {
+        "x": 995.5654660464442,
+        "y": 242.81189241909132
+      },
+      "gapDistPx": 530.9729425657538,
+      "frameMs": 25063.4
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 5.82,
+        "humanIndex2": 7.79,
+        "humanIndex3": 5.84,
+        "humanMiddle1": 1.5,
+        "robotIndex1": -0.6,
+        "robotIndex2": -0.46,
+        "robotIndex3": -0.58,
+        "robotWristY": 133.3,
+        "humanWristY": 264.6
+      },
+      "robotTip": {
+        "x": 466.96600242280573,
+        "y": 290.08182069227684
+      },
+      "humanIndexTip": {
+        "x": 1008.6380469641108,
+        "y": 216.27940267626866
+      },
+      "gapDistPx": 546.6766875792008,
+      "frameMs": 25263.7
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 4.6,
+        "humanIndex2": 5.78,
+        "humanIndex3": 3.82,
+        "humanMiddle1": 1.25,
+        "robotIndex1": -2.09,
+        "robotIndex2": -2.83,
+        "robotIndex3": -2.87,
+        "robotWristY": 133.8,
+        "humanWristY": 265.1
+      },
+      "robotTip": {
+        "x": 465.00392706185534,
+        "y": 280.2226568972543
+      },
+      "humanIndexTip": {
+        "x": 1005.3924009708475,
+        "y": 226.46365558921156
+      },
+      "gapDistPx": 543.0559206521256,
+      "frameMs": 25463.5
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 2.07,
+        "humanIndex2": 2.01,
+        "humanIndex3": 0.52,
+        "humanMiddle1": 0.08,
+        "robotIndex1": -0.67,
+        "robotIndex2": -1.52,
+        "robotIndex3": -2.22,
+        "robotWristY": 134.3,
+        "humanWristY": 265.6
+      },
+      "robotTip": {
+        "x": 463.7682621879043,
+        "y": 287.54361915567637
+      },
+      "humanIndexTip": {
+        "x": 999.640551438835,
+        "y": 246.20777672112536
+      },
+      "gapDistPx": 537.4641962557199,
+      "frameMs": 25663.2
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 2.09,
+        "humanIndex2": 1.5,
+        "humanIndex3": -0.1,
+        "humanMiddle1": -0.27,
+        "robotIndex1": 1.98,
+        "robotIndex2": 1.37,
+        "robotIndex3": -0.21,
+        "robotWristY": 134.7,
+        "humanWristY": 266
+      },
+      "robotTip": {
+        "x": 461.8900774105854,
+        "y": 302.2266257930825
+      },
+      "humanIndexTip": {
+        "x": 1000.6032699242736,
+        "y": 248.32458704166618
+      },
+      "gapDistPx": 541.4031155893446,
+      "frameMs": 25863.3
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 5.67,
+        "humanIndex2": 5.62,
+        "humanIndex3": 3.05,
+        "humanMiddle1": 0.31,
+        "robotIndex1": 0.49,
+        "robotIndex2": -1.04,
+        "robotIndex3": -2.13,
+        "robotWristY": 135.1,
+        "humanWristY": 266.4
+      },
+      "robotTip": {
+        "x": 460.9457307514181,
+        "y": 292.4970544039248
+      },
+      "humanIndexTip": {
+        "x": 1010.7124188638691,
+        "y": 225.38236117814452
+      },
+      "gapDistPx": 553.8481681877477,
+      "frameMs": 26063.6
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 4.9,
+        "humanIndex2": 4.25,
+        "humanIndex3": 2.11,
+        "humanMiddle1": 0.59,
+        "robotIndex1": -2.29,
+        "robotIndex2": -4.99,
+        "robotIndex3": -5.08,
+        "robotWristY": 135.4,
+        "humanWristY": 266.8
+      },
+      "robotTip": {
+        "x": 458.6407374518166,
+        "y": 275.58456886866173
+      },
+      "humanIndexTip": {
+        "x": 1009.2288645248381,
+        "y": 231.89944437169618
+      },
+      "gapDistPx": 552.3184550384797,
+      "frameMs": 26263.2
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 1.56,
+        "humanIndex2": -0.26,
+        "humanIndex3": -1.12,
+        "humanMiddle1": -0.4,
+        "robotIndex1": -1.81,
+        "robotIndex2": -4.59,
+        "robotIndex3": -4.48,
+        "robotWristY": 135.7,
+        "humanWristY": 267.1
+      },
+      "robotTip": {
+        "x": 457.8792484433967,
+        "y": 278.3984946835416
+      },
+      "humanIndexTip": {
+        "x": 1002.4853166522357,
+        "y": 256.0098103573238
+      },
+      "gapDistPx": 545.066071880969,
+      "frameMs": 26463.4
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.84,
+        "humanIndex2": -1.21,
+        "humanIndex3": -1.45,
+        "humanMiddle1": -0.75,
+        "robotIndex1": 0.66,
+        "robotIndex2": -1.44,
+        "robotIndex3": -1.63,
+        "robotWristY": 135.9,
+        "humanWristY": 267.4
+      },
+      "robotTip": {
+        "x": 457.7880305699643,
+        "y": 293.51982362442067
+      },
+      "humanIndexTip": {
+        "x": 1002.2352414233877,
+        "y": 261.1168755627415
+      },
+      "gapDistPx": 545.4105943682796,
+      "frameMs": 26663.2
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": 0.3,
+        "humanIndex2": -1.69,
+        "humanIndex3": -1.38,
+        "humanMiddle1": -0.87,
+        "robotIndex1": 0.3,
+        "robotIndex2": -1.69,
+        "robotIndex3": -1.38,
+        "robotWristY": 136,
+        "humanWristY": 267.7
+      },
+      "robotTip": {
+        "x": 457.13122601664844,
+        "y": 292.4455078853084
+      },
+      "humanIndexTip": {
+        "x": 1002.3040263749787,
+        "y": 264.16455519235035
+      },
+      "gapDistPx": 545.9058476841636,
+      "frameMs": 26863.2
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.27,
+        "humanIndex2": -2.02,
+        "humanIndex3": -1.19,
+        "humanMiddle1": -0.97,
+        "robotIndex1": -0.27,
+        "robotIndex2": -2.02,
+        "robotIndex3": -1.19,
+        "robotWristY": 136.1,
+        "humanWristY": 267.9
+      },
+      "robotTip": {
+        "x": 456.6785216406159,
+        "y": 290.5261560590302
+      },
+      "humanIndexTip": {
+        "x": 1002.2524352546037,
+        "y": 266.8252126731218
+      },
+      "gapDistPx": 546.0884817806223,
+      "frameMs": 27063.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.84,
+        "humanIndex2": -2.15,
+        "humanIndex3": -0.93,
+        "humanMiddle1": -1.03,
+        "robotIndex1": -0.84,
+        "robotIndex2": -2.15,
+        "robotIndex3": -0.93,
+        "robotWristY": 136.1,
+        "humanWristY": 268
+      },
+      "robotTip": {
+        "x": 456.4429360417875,
+        "y": 288.93363699119203
+      },
+      "humanIndexTip": {
+        "x": 1002.0818916743377,
+        "y": 268.96454010876477
+      },
+      "gapDistPx": 546.0042442454819,
+      "frameMs": 27263.5
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.36,
+        "humanIndex2": -2.1,
+        "humanIndex3": -0.66,
+        "humanMiddle1": -0.98,
+        "robotIndex1": -1.36,
+        "robotIndex2": -2.1,
+        "robotIndex3": -0.66,
+        "robotWristY": 136.1,
+        "humanWristY": 268.1
+      },
+      "robotTip": {
+        "x": 456.44307871768285,
+        "y": 287.75335881537507
+      },
+      "humanIndexTip": {
+        "x": 1001.7934339025628,
+        "y": 270.4696646925738
+      },
+      "gapDistPx": 545.6241710030863,
+      "frameMs": 27463.3
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -1.81,
+        "humanIndex2": -1.87,
+        "humanIndex3": -0.39,
+        "humanMiddle1": -0.8,
+        "robotIndex1": -1.81,
+        "robotIndex2": -1.87,
+        "robotIndex3": -0.39,
+        "robotWristY": 135.9,
+        "humanWristY": 268.1
+      },
+      "robotTip": {
+        "x": 456.6864399504435,
+        "y": 287.02493099489004
+      },
+      "humanIndexTip": {
+        "x": 1001.388232852397,
+        "y": 271.2873787294362
+      },
+      "gapDistPx": 544.9290905630846,
+      "frameMs": 27663.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -2.15,
+        "humanIndex2": -1.5,
+        "humanIndex3": -0.16,
+        "humanMiddle1": -0.47,
+        "robotIndex1": -2.15,
+        "robotIndex2": -1.5,
+        "robotIndex3": -0.16,
+        "robotWristY": 135.8,
+        "humanWristY": 268.1
+      },
+      "robotTip": {
+        "x": 457.1721836278206,
+        "y": 286.7627390142526
+      },
+      "humanIndexTip": {
+        "x": 1000.8705624202663,
+        "y": 271.39683597881816
+      },
+      "gapDistPx": 543.9154696068389,
+      "frameMs": 27863.2
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -2.31,
+        "humanIndex2": -1.15,
+        "humanIndex3": -0.02,
+        "humanMiddle1": -0.13,
+        "robotIndex1": -2.31,
+        "robotIndex2": -1.15,
+        "robotIndex3": -0.02,
+        "robotWristY": 135.6,
+        "humanWristY": 268.1
+      },
+      "robotTip": {
+        "x": 457.6877078592899,
+        "y": 286.86541172667916
+      },
+      "humanIndexTip": {
+        "x": 1000.4149326714635,
+        "y": 271.0226440940024
+      },
+      "gapDistPx": 542.9584089399357,
+      "frameMs": 28013.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -2.4,
+        "humanIndex2": -0.51,
+        "humanIndex3": 0.17,
+        "humanMiddle1": 0.56,
+        "robotIndex1": -2.4,
+        "robotIndex2": -0.51,
+        "robotIndex3": 0.17,
+        "robotWristY": 135.2,
+        "humanWristY": 267.9
+      },
+      "robotTip": {
+        "x": 458.81034505277756,
+        "y": 287.5592629523443
+      },
+      "humanIndexTip": {
+        "x": 999.5417303178343,
+        "y": 269.59111826240905
+      },
+      "gapDistPx": 541.0298376561739,
+      "frameMs": 28263.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -2.4,
+        "humanIndex2": -0.51,
+        "humanIndex3": 0.17,
+        "humanMiddle1": 0.56,
+        "robotIndex1": -2.4,
+        "robotIndex2": -0.51,
+        "robotIndex3": 0.17,
+        "robotWristY": 135.2,
+        "humanWristY": 267.9
+      },
+      "robotTip": {
+        "x": 458.81034505277756,
+        "y": 287.5592629523443
+      },
+      "humanIndexTip": {
+        "x": 999.5417303178343,
+        "y": 269.59111826240905
+      },
+      "gapDistPx": 541.0298376561739,
+      "frameMs": 28263.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -2.4,
+        "humanIndex2": -0.51,
+        "humanIndex3": 0.17,
+        "humanMiddle1": 0.56,
+        "robotIndex1": -2.4,
+        "robotIndex2": -0.51,
+        "robotIndex3": 0.17,
+        "robotWristY": 135.2,
+        "humanWristY": 267.9
+      },
+      "robotTip": {
+        "x": 458.81034505277756,
+        "y": 287.5592629523443
+      },
+      "humanIndexTip": {
+        "x": 999.5417303178343,
+        "y": 269.59111826240905
+      },
+      "gapDistPx": 541.0298376561739,
+      "frameMs": 28263.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -2.4,
+        "humanIndex2": -0.51,
+        "humanIndex3": 0.17,
+        "humanMiddle1": 0.56,
+        "robotIndex1": -2.4,
+        "robotIndex2": -0.51,
+        "robotIndex3": 0.17,
+        "robotWristY": 135.2,
+        "humanWristY": 267.9
+      },
+      "robotTip": {
+        "x": 458.81034505277756,
+        "y": 287.5592629523443
+      },
+      "humanIndexTip": {
+        "x": 999.5417303178343,
+        "y": 269.59111826240905
+      },
+      "gapDistPx": 541.0298376561739,
+      "frameMs": 28263.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -2.4,
+        "humanIndex2": -0.51,
+        "humanIndex3": 0.17,
+        "humanMiddle1": 0.56,
+        "robotIndex1": -2.4,
+        "robotIndex2": -0.51,
+        "robotIndex3": 0.17,
+        "robotWristY": 135.2,
+        "humanWristY": 267.9
+      },
+      "robotTip": {
+        "x": 458.81034505277756,
+        "y": 287.5592629523443
+      },
+      "humanIndexTip": {
+        "x": 999.5417303178343,
+        "y": 269.59111826240905
+      },
+      "gapDistPx": 541.0298376561739,
+      "frameMs": 28263.1
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.61,
+        "humanIndex2": 1.27,
+        "humanIndex3": 0.88,
+        "humanMiddle1": 1.73,
+        "robotIndex1": -0.61,
+        "robotIndex2": 1.27,
+        "robotIndex3": 0.88,
+        "robotWristY": 132.9,
+        "humanWristY": 266.5
+      },
+      "robotTip": {
+        "x": 465.4632220212888,
+        "y": 294.0385600471666
+      },
+      "humanIndexTip": {
+        "x": 995.0889658894708,
+        "y": 257.5214936984122
+      },
+      "gapDistPx": 530.8831554143007,
+      "frameMs": 29263.2
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.61,
+        "humanIndex2": 1.27,
+        "humanIndex3": 0.88,
+        "humanMiddle1": 1.73,
+        "robotIndex1": -0.61,
+        "robotIndex2": 1.27,
+        "robotIndex3": 0.88,
+        "robotWristY": 132.9,
+        "humanWristY": 266.5
+      },
+      "robotTip": {
+        "x": 465.4632220212888,
+        "y": 294.0385600471666
+      },
+      "humanIndexTip": {
+        "x": 995.0889658894708,
+        "y": 257.5214936984122
+      },
+      "gapDistPx": 530.8831554143007,
+      "frameMs": 29263.2
+    },
+    {
+      "webglActive": true,
+      "boneAngles": {
+        "humanIndex1": -0.61,
+        "humanIndex2": 1.27,
+        "humanIndex3": 0.88,
+        "humanMiddle1": 1.73,
+        "robotIndex1": -0.61,
+        "robotIndex2": 1.27,
+        "robotIndex3": 0.88,
+        "robotWristY": 132.9,
+        "humanWristY": 266.5
+      },
+      "robotTip": {
+        "x": 465.4632220212888,
+        "y": 294.0385600471666
+      },
+      "humanIndexTip": {
+        "x": 995.0889658894708,
+        "y": 257.5214936984122
+      },
+      "gapDistPx": 530.8831554143007,
+      "frameMs": 29263.2
+    }
+  ],
+  "telemetry": {
+    "webglActive": true,
+    "boneAngles": {
+      "humanIndex1": 0.72,
+      "humanIndex2": 1.22,
+      "humanIndex3": 1.16,
+      "humanMiddle1": 0.18,
+      "robotIndex1": 0.72,
+      "robotIndex2": 1.22,
+      "robotIndex3": 1.16,
+      "robotWristY": 131.6,
+      "humanWristY": 265.5
+    },
+    "robotTip": {
+      "x": 469.0041286809045,
+      "y": 296.55260821966016
+    },
+    "humanIndexTip": {
+      "x": 992.5722150815163,
+      "y": 251.78385668294976
+    },
+    "gapDistPx": 525.4786220307676,
+    "frameMs": 29729.9
+  }
+}

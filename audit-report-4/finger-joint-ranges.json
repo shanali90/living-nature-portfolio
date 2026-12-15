@@ -1,0 +1,40 @@
+{
+  "samples": 109,
+  "angles": {
+    "humanIndex1": {
+      "min": -2.4,
+      "max": 5.82,
+      "range": 8.22
+    },
+    "humanIndex2": {
+      "min": -2.29,
+      "max": 7.79,
+      "range": 10.08
+    },
+    "humanIndex3": {
+      "min": -2.36,
+      "max": 6.3,
+      "range": 8.66
+    },
+    "humanMiddle1": {
+      "min": -2.28,
+      "max": 2.64,
+      "range": 4.92
+    },
+    "robotIndex1": {
+      "min": -5.38,
+      "max": 2.34,
+      "range": 7.72
+    },
+    "robotIndex2": {
+      "min": -4.99,
+      "max": 2.32,
+      "range": 7.31
+    },
+    "robotIndex3": {
+      "min": -5.08,
+      "max": 2.24,
+      "range": 7.32
+    }
+  }
+}

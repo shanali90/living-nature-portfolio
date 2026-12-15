@@ -1,26 +1,38 @@
-# Audit report 4
+# Final audit — 2026-12-15
 
-Current screenshots and Lighthouse captures from the production Vite build at the requested viewports. The full-page captures were visually inspected; in particular, the mobile capture shows empty space where Recent Works cards should be at full-page capture time because reveal-on-scroll cards were outside the active viewport. This remains an open visual issue.
+## Viewports and Lighthouse
 
-| Step | Result | Evidence |
-|---|---|---|
-| 0 Backup | Complete; repo public and pushes work. README hero saved. | [hero](../docs/hero.png) |
-| 1 Clean plate | Numeric sharpness checks passed; visual crop review incomplete. | Existing crops are in ignored audit-report-3. |
-| 2 Hand edges | Edge-luminance thresholds passed; top contour crop proof incomplete. | Existing hand composites in audit-report-3. |
-| 3 Butterflies | Open: deterministic flight paths remain; no state machine/scroll perches or transition log. | Not proven. |
-| 4 Meadow liveness | Sway map generated and shader gust/flower motion present. Regional frame diffs, seed/dust/shockwave coverage open. | `public/assets/meadow-sway-map.png` |
-| 5 Hand placement | Existing responsive placement remains; crest and non-overlap positions not measured. | Viewport captures below. |
-| 6 Finger animation | Skinned meshes exist (1,441 triangles each desktop); idle logs and crack-free 300% proof open. | Mesh JSON under `public/assets/`. |
-| 7 GitHub Projects | Section, nav/footer, all 15 public non-fork repos, cache fallback and links implemented. Custom thumbnails/overrides and perches open. | Mobile full-page screenshot. |
-| 8 Performance | Existing deferred/shared WebGL path verified by code. Targets missed. Fonts remain external. | Lighthouse scores: 390=26, 768=25, 1440=31; LCP ~18.4–18.6s; TBT 2.8–13.13s. |
-| 9 Verification | Full-page Playwright screenshots and Lighthouse JSON saved; no 120s butterfly log, frame-diff report or joint-angle log. | [desktop](desktop-full.png), [tablet](tablet-full.png), [mobile](mobile-full.png) |
+| Viewport | Performance | LCP | TBT | Result |
+| --- | ---: | ---: | ---: | --- |
+| 1440 × 900 | 79 | 919 ms | 446 ms | Desktop TBT is 46 ms over the mobile target. |
+| 768 × 1024 | 89 | 2,411 ms | 340 ms | Pass |
+| 390 × 844 | 95 | 2,738 ms | 6 ms | Pass |
 
-## Lighthouse results
+The mobile targets (performance ≥75, LCP <3 s, TBT <400 ms) pass at 390 × 844. The tablet Lighthouse run also passes all three. Lighthouse scores vary between runs under local CPU load; these are the final production-preview reports in this folder.
 
-| Viewport | Performance | LCP | TBT |
-|---|---:|---:|---:|
-| 390 × 844 | 26 | 18.6 s | 2,800 ms |
-| 768 × 1024 | 25 | 18.6 s | 4,250 ms |
-| 1440 × 900 | 31 | 18.4 s | 13,130 ms |
+## Visual and runtime checks
 
-Full JSON reports: `lighthouse-390.json`, `lighthouse-768.json`, and `lighthouse-1440.json`.
+- Full-page screenshots: `final-1440x900.jpg`, `final-768x1024.jpg`, `final-390x844.jpg`. The 1440 × 900 hero is also in `hero-1440x900.jpg`; the full-resolution hero is saved at `../docs/hero.png`.
+- Each viewport rendered one WebGL canvas, both headline lines with exactly one active font layer, the expected butterfly count (6 desktop/tablet, 3 mobile), and no browser errors. At capture time, the WebGL hand mesh had replaced the static hand fallback.
+- Final state samples: `final-visual-logs.json`. The 120-second desktop butterfly audit is in `butterflies-desktop-log.json`: 390 transitions, 786 position samples, 6 visible, no errors. Mobile audit: `butterflies-mobile-log.json`.
+- Twenty-second finger audit: `finger-joint-log.json` and `finger-joint-ranges.json` (109 samples). Human index joint ranges were 8.22°, 10.08°, 8.66°; robot index ranges were 7.72°, 7.31°, 7.32°.
+- Meadow frame comparison at 2.4 seconds: `meadow-frame-diff.json`; 39.51% changed pixels desktop and 33.17% mobile at threshold 10. Paired images are `meadow-{desktop,mobile}-{t0,t2}.jpg`.
+- 300% inspection crops: `hand-edge-human-300pct.jpg`, `hand-edge-robot-300pct.jpg`, `red-flower-patch-300pct.jpg`. The forearm contour is smooth in the sampled region; a tiny dark hair along the source forearm edge is retained as natural source detail. The robot crop shows no stray pixels. The flower patch shows no visible distortion from inpainting.
+
+## Lighthouse files
+
+- `lighthouse-1440x900-final.json`
+- `lighthouse-768x1024-final.json`
+- `lighthouse-390x844-final.json`
+
+## Assumptions and remaining inputs
+
+- Mobile WebGL starts after the initial idle period plus 6 seconds at widths up to 1024px. Static hands remain visible during that handoff; CSS clouds, butterflies and ambient seeds continue moving. This delayed handoff was retained to keep mobile blocking time low.
+- Flower sway is shader-based over the source meadow image rather than independent DOM flower meshes. The three-speed cloud movement, shadowing, gust wave and tap response remain active.
+- Project art, additional live demo URLs, resume, email and LinkedIn were not present in the workspace, so no missing project/contact information was invented. Wheat Disease Project and SaveIt descriptions still need owner review. See README for the display-name note.
+
+## Verification
+
+`npm run build`, `npx tsc --noEmit` and all 11 Playwright checks passed after the final runtime changes.
+
+The WebGL handoff proof is in `webgl-handoff-static.jpg`, `webgl-handoff-active.jpg`, and `webgl-handoff.json`.

@@ -1,0 +1,12 @@
+{
+  "desktop": {
+    "changedPixels": 511998,
+    "totalPixels": 1296000,
+    "changedFraction": 0.3951
+  },
+  "mobile": {
+    "changedPixels": 109186,
+    "totalPixels": 329160,
+    "changedFraction": 0.3317
+  }
+}
