@@ -519,9 +519,8 @@ export const HeroSection: React.FC = () => {
       <Navigation />
       <HeroTypography />
 
-      <a className="hero-scroll-whisper" href="#projects" aria-label="Scroll to selected projects">
-        <span>Selected projects</span>
-        <svg aria-hidden="true" viewBox="0 0 16 16" className="hero-arrow-icon"><path d="M3 8h9M8 3l5 5-5 5" /></svg>
+      <a className="hero-scroll-whisper" href="#projects" aria-label="Scroll to projects">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7" /></svg>
       </a>
     </section>
   );

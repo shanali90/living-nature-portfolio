@@ -160,3 +160,6 @@
 ### Part 5 — AI thumbnails (blocked; continue with other parts)
 - Built-in image-generation tool is not available in this session. Per the explicit fallback instruction, do not substitute generated/procedural/composited images. No `my-assets/projects/` directory or existing project images were found.
 - Status: NEEDS IMAGES. Full editable style and per-repository prompts are stored as `thumbnailStyle` and `thumbnailPrompts` in `src/config/portfolioConfig.ts`. Project cards remain neutral placeholders until generated images are supplied. Continue with remaining parts.
+### Part 2 — Hero cleanup (complete)
+- Changed the tagline to the requested compact specialty line and removed the text chip, replacing it with a thin animated scroll cue with no text. The resume action stays hidden because no resume URL is configured; the hero renders one project CTA.
+- Verification: build and TypeScript check pass. Reduced-motion disables the cue animation.
