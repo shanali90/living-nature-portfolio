@@ -148,3 +148,15 @@
 - Assumptions: the mobile static-to-WebGL handoff delay is 6 seconds after idle for widths up to 1024px; the background source image stays untouched and only generated derivatives are cleaned. Flower head sway uses the background shader map.
 - GitHub: https://github.com/shanali90/living-nature-portfolio
 - Step 8 follow-up: extended the same delayed mobile handoff to tablet widths up to 1024px; the final tablet Lighthouse run improved to 89 / 2,411ms LCP / 340ms TBT.
+
+## Master fix pass — resumed 2026-12-15
+
+### Part 1 — Identity, content, contact (complete)
+- Replaced public “Shana” labels with Shan / Shan Ali. Updated title, social metadata and description; removed IMCS/student wording from hero and About lead; Education now says “BS Artificial Intelligence, University of Sindh”.
+- Existing `.env.local` already held contact email and phone and remains ignored. Config reads only `VITE_CONTACT_EMAIL` / `VITE_CONTACT_PHONE`; added `.env.example` placeholders and Vite env typings. Added Person JSON-LD with visible GitHub only.
+- Added ordered social configuration; empty and disabled profiles are configured hidden. No contact values were added to tracked source.
+- Verification: `npm run build --ignore-scripts` and `npx tsc --noEmit` pass. Assumption: use the supplied resume identity and contact data; keep IG, Threads and YouTube disabled.
+
+### Part 5 — AI thumbnails (blocked; continue with other parts)
+- Built-in image-generation tool is not available in this session. Per the explicit fallback instruction, do not substitute generated/procedural/composited images. No `my-assets/projects/` directory or existing project images were found.
+- Status: NEEDS IMAGES. Full editable style and per-repository prompts are stored as `thumbnailStyle` and `thumbnailPrompts` in `src/config/portfolioConfig.ts`. Project cards remain neutral placeholders until generated images are supplied. Continue with remaining parts.
