@@ -210,6 +210,47 @@ button {
   box-shadow: 0 0 10px 1px rgba(255, 245, 196, 0.9);
 }
 
+.ambient-seed-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ambient-seed {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: rgba(255, 246, 204, 0.78);
+  box-shadow: 0 0 7px rgba(255, 237, 165, 0.72);
+  opacity: 0;
+  animation: seed-drift var(--seed-duration) ease-in-out var(--seed-delay) infinite;
+  will-change: transform, opacity;
+}
+
+.ambient-seed--leaf {
+  width: 5px;
+  height: 2px;
+  border-radius: 80% 15% 80% 20%;
+  background: rgba(239, 216, 155, 0.7);
+}
+
+.hero-stage[data-hidden='true'] .ambient-seed {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ambient-seed { animation-play-state: paused; }
+}
+
+@keyframes seed-drift {
+  0%, 100% { opacity: 0; transform: translate3d(0, 8px, 0) rotate(0deg); }
+  18%, 72% { opacity: 0.66; }
+  50% { opacity: 0.9; transform: translate3d(var(--seed-x), var(--seed-y), 0) rotate(95deg); }
+}
+
 /* ==========================================================================
    Cloud Layer — Masked strictly above the grassy hill contour
    ========================================================================== */

@@ -112,3 +112,11 @@
 - Step 8 Performance: open; self-host fonts and measure mobile Lighthouse targets.
 - Step 9 final audit: open; capture 1440x900, 768x1024 and 390x844 screenshots, hand crops, frame diffs, butterfly/joint logs; update README and push.
 - Assumptions carried forward: missing user project art, live demo URLs, resume, email and LinkedIn remain unfilled; no fabricated media/contact details. AI project descriptions for Wheat Disease Project and SaveIt still need owner review.
+
+### Step 4 — Meadow liveness (completed)
+- Existing shader supports a travelling gust wave, sway-map meadow movement, cloud shadow/parallax and click/tap shockwaves with petal bursts. Added 22 low-opacity drifting pollen/seed specks using CSS transform/opacity animation; they pause when the tab is hidden and under reduced motion.
+- Verification: build and `npx tsc --noEmit` pass; butterfly specs pass (2/2). Desktop and mobile frame-pair screenshot comparison at 2.4 seconds reports 39.51% and 33.17% pixels changed over threshold 10, respectively. Screenshots and diff report are in ignored `audit-report-4/`; visually reviewed mobile frame.
+- Assumptions: shader-animated flowers count as stem-anchored sway because the background artwork is rendered as a single image layer. Per flower head independent geometry is unavailable in that source layer.
+
+### Next
+- Step 5 hand placement, then step 6 finger animation; step 7 already completed and pushed. Steps 8 and 9 remain.

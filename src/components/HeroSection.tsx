@@ -60,6 +60,12 @@ export const HeroSection: React.FC = () => {
     const stage = stageRef.current;
     if (!stage) return;
 
+    const syncVisibility = () => {
+      stage.dataset.hidden = String(document.hidden);
+    };
+    syncVisibility();
+    document.addEventListener('visibilitychange', syncVisibility);
+
     const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
     const pointerQuery = window.matchMedia('(pointer: fine)');
 
@@ -464,6 +470,7 @@ export const HeroSection: React.FC = () => {
       stage.removeEventListener('pointerleave', handlePointerLeave);
       window.removeEventListener('scroll', handleScrollVelocity);
       motionQuery.removeEventListener('change', handleMotionChange);
+      document.removeEventListener('visibilitychange', syncVisibility);
     };
   }, []);
 
@@ -488,6 +495,22 @@ export const HeroSection: React.FC = () => {
               particleRefs.current[idx] = el;
             }}
             className="meadow-particle"
+          />
+        ))}
+      </div>
+      <div className="ambient-seed-layer" aria-hidden="true">
+        {Array.from({ length: 22 }).map((_, idx) => (
+          <span
+            key={idx}
+            className={idx % 4 === 0 ? 'ambient-seed ambient-seed--leaf' : 'ambient-seed'}
+            style={{
+              left: `${(idx * 47 + 9) % 100}%`,
+              top: `${(idx * 31 + 13) % 82}%`,
+              '--seed-x': `${((idx * 19) % 61) - 30}px`,
+              '--seed-y': `${-24 - ((idx * 17) % 62)}px`,
+              '--seed-duration': `${9 + (idx % 7) * 1.7}s`,
+              '--seed-delay': `${-((idx * 13) % 19)}s`,
+            } as React.CSSProperties}
           />
         ))}
       </div>
