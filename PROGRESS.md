@@ -58,3 +58,10 @@
 - In progress: fonts still load from Google Fonts, viewport-specific preload/Lighthouse goals not measured, and no performance-mark frame-time report.
 - Left: self-host fonts and run mobile Lighthouse; inspect LCP/TBT and improve where possible.
 - Assumptions: retain current shared-context architecture; do not risk swapping fonts without mapping downloaded font files to each family/weight first.
+
+## Step 9 — Verification
+- Done: Playwright full-page screenshots captured at 1440x900, 768x1024, 390x844; `docs/hero.png` saved. Lighthouse JSON captured at all three viewport sizes. Inspected mobile full-page screenshot; it exposes blank Recent Works card space during full-page capture.
+- Done: headline automated Playwright check passes at all three widths before and after hover settle.
+- In progress: Lighthouse performance is poor (26 mobile / 25 tablet / 31 desktop; LCP ~18.5s; TBT 2.8–13.1s). No 120-second butterfly state log, regional frame-diff numbers or joint-angle log. Need hand/crop 300% proof and visual clean-plate/flower review.
+- Left: implement state machine, finish asset proof, optimize performance, repair full-page reveal screenshot issue, complete 300% crops and logs; final report table has open items.
+- Assumptions: Lighthouse ran against local production-preview/dev target at localhost. Screenshot visual order looked top-to-bottom using fullpage output; no browser or GPU perf claims beyond recorded audits.

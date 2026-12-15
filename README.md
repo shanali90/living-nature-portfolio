@@ -34,3 +34,8 @@ Original assets live in a local `my-assets/` folder and are not included in the 
 ## Hero
 
 ![Portfolio hero](docs/hero.png)
+
+## Screenshot
+
+![Hero screenshot](docs/hero.png)
+
