@@ -553,7 +553,7 @@ button {
   opacity: 0;
   visibility: hidden;
   transform: translate3d(0, 1px, 0);
-  transition-property: opacity, transform;
+  transition-property: transform;
   transition-duration: var(--crossfade-ms, 140ms);
   transition-timing-function: ease-out;
   will-change: opacity, transform;

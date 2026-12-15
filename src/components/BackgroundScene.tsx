@@ -545,6 +545,7 @@ export const BackgroundScene: React.FC<BackgroundSceneProps> = ({ pointerRef }) 
           const tier = isMobileGPU ? 'mobile' : 'desktop';
           humanGL = buildHandResources(hMeshJson[tier], hTex.tex, hTex.width, hTex.height);
           robotGL = buildHandResources(rMeshJson[tier], rTex.tex, rTex.width, rTex.height);
+          pointerRef.current.webglActive = true;
         } catch (err) {
           console.warn('Secondary WebGL asset load warning:', err);
         }
@@ -559,11 +560,11 @@ export const BackgroundScene: React.FC<BackgroundSceneProps> = ({ pointerRef }) 
           const pixelW = container.clientWidth * dprCap;
           const portraitW = pixelW <= 780 ? 780 : pixelW <= 1170 ? 1170 : 1560;
           targetKey = 'portrait-' + portraitW;
-          targetSrc = `/assets/meadow-portrait-${portraitW}.webp`;
+          targetSrc = `/assets/meadow-clean-v8-portrait-${portraitW}.webp`;
         } else {
           const targetW = pickBestWidth(container.clientWidth * dprCap);
           targetKey = 'landscape-' + targetW;
-          targetSrc = `/assets/meadow-${targetW}.webp`;
+          targetSrc = `/assets/meadow-clean-v8-${targetW}.webp`;
         }
         if (targetKey === loadedKey) return;
         loadedKey = targetKey;
@@ -579,7 +580,6 @@ export const BackgroundScene: React.FC<BackgroundSceneProps> = ({ pointerRef }) 
             texW = width;
             texH = height;
             texReady = true;
-            pointerRef.current.webglActive = true;
             setWebglActive(true);
             startLoop();
           })
@@ -840,7 +840,7 @@ export const BackgroundScene: React.FC<BackgroundSceneProps> = ({ pointerRef }) 
           }
         } else {
           if (texReady) {
-            pointerRef.current.webglActive = true;
+            pointerRef.current.webglActive = Boolean(robotGL && humanGL);
             setWebglActive(true);
           }
           startLoop();
@@ -881,10 +881,17 @@ export const BackgroundScene: React.FC<BackgroundSceneProps> = ({ pointerRef }) 
     // Defer WebGL init until after first paint (LCP)
     const ric = (window as unknown as { requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number })
       .requestIdleCallback;
+    const startAfterFirstPaint = () => {
+      if (window.matchMedia('(max-width: 640px)').matches) {
+        fallbackTimer = window.setTimeout(initWebGL, 6000);
+      } else {
+        initWebGL();
+      }
+    };
     if (typeof ric === 'function') {
-      idleHandle = ric(initWebGL, { timeout: 350 });
+      idleHandle = ric(startAfterFirstPaint, { timeout: 500 });
     } else {
-      fallbackTimer = window.setTimeout(initWebGL, 80);
+      fallbackTimer = window.setTimeout(startAfterFirstPaint, 80);
     }
 
     return () => {

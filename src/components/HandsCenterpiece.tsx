@@ -12,6 +12,7 @@ interface HandsCenterpieceProps {
     tapPulseAt: number;
     tapX: number;
     tapY: number;
+    webglActive: boolean;
   }>;
 }
 
@@ -215,6 +216,8 @@ export const HandsCenterpiece: React.FC<HandsCenterpieceProps> = ({ pointerRef }
 
       // Subtle pointer lean & touch lean-in pulse
       const ptr = pointerRef.current;
+      const webglState = String(ptr.webglActive);
+      if (stage.dataset.webglActive !== webglState) stage.dataset.webglActive = webglState;
       if (ptr.tapPulseAt > lastTapPulseHandled) {
         lastTapPulseHandled = ptr.tapPulseAt;
         tapLeanBoost = 1;

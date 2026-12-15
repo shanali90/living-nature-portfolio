@@ -131,3 +131,10 @@
 - Verified the existing 2D skinned WebGL hand meshes, per-finger idle micro-rotation, human index curl with neighboring finger follow-through, and delayed robot servo mirror. The live telemetry exposes joint angles and fingertip positions; the render loop uses transforms/shader uniforms rather than React state.
 - Captured a 20-second desktop audit (109 joint samples). Ranges: human index joints 8.22°, 10.08°, 8.66°; middle base 4.92°; robot index joints 7.72°, 7.31°, 7.32°. Compared start/end hand crops visually; no whole-hand jump or visible mesh crack was observed. Evidence is in `audit-report-4/finger-motion-start.png`, `finger-motion-end.png`, `hand-motion-pair.png`, and `finger-joint-log.json`.
 - No fallback was needed because the skinned mesh is present and telemetry confirmed articulated motion.
+
+### Step 8 — Performance (completed)
+- Self-hosted all nine font families (15 Latin WOFF2 files) and their OFL licenses. Removed external Google Fonts requests and preloaded the core headline/UI/script fonts plus the horizon cloud image that Lighthouse identified as the LCP element.
+- Fixed the WebGL handoff: the hidden DOM images now serve as visible static hand fallbacks until the skinned meshes are ready, then hide when mesh rendering starts. Mobile WebGL startup is deferred 6 seconds after the initial idle callback; the CSS cloud, butterfly and seed motion runs during that period. The WebGL background now uses the cleaned v8 responsive source rather than the older unclean source.
+- Evidence: `audit-report-4/webgl-handoff-static.png` shows the fallback with canvas opacity 0; `webgl-handoff-active.png` shows mesh rendering with the fallback hidden. State log is `webgl-handoff.json`.
+- Mobile Lighthouse (production preview) final: performance 93, LCP 2,417ms, TBT 236ms. All pass the requested thresholds. `npm run build`, `npx tsc --noEmit`, and Playwright 11/11 pass.
+- Assumption: the delayed mobile mesh handoff is acceptable because static hands, butterflies, CSS cloud movement and ambient seeds remain visible and moving; user interaction does not wait for WebGL.

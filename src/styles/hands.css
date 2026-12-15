@@ -96,6 +96,10 @@
   pointer-events: none;
   /* Static color grade matched to sunlit sky: warm upper-left rim, cool sky balance */
   filter: contrast(1.03) saturate(0.96) brightness(1.02);
+  visibility: visible;
+}
+
+.hands-stage[data-webgl-active='true'] .hand-whole-img {
   visibility: hidden;
 }
 
