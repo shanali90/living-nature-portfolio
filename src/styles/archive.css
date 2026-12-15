@@ -1,0 +1,20 @@
+/* Stretched-link button covering a work card. The card footer pill
+   (z-index: 2 in global.css) sits above this layer (z-index: 1), and the
+   card title row (.ref-card-top) is pointer-events: none, so clicks pass
+   through to this button. */
+.ref-card-stretch {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.ref-card-stretch:focus-visible {
+  outline: 2px solid var(--color-sun-gold);
+  outline-offset: -2px;
+}

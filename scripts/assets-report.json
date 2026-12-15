@@ -1,0 +1,236 @@
+{
+ "closeup_vs_3840_diff": 1.9776296858924898,
+ "butterflies": {
+  "sprites": [
+   {
+    "id": "bf-sky-a",
+    "sourceBbox": [
+     968,
+     547,
+     70,
+     57
+    ],
+    "segBbox": [
+     960,
+     525,
+     100,
+     83
+    ],
+    "rotateDeg": 35.0,
+    "symIoU": 0.702,
+    "axisFrac": 0.48,
+    "spritePx": [
+     220,
+     205
+    ]
+   },
+   {
+    "id": "bf-sky-b",
+    "sourceBbox": [
+     1715,
+     551,
+     70,
+     57
+    ],
+    "segBbox": [
+     1704,
+     535,
+     87,
+     78
+    ],
+    "rotateDeg": -30.0,
+    "symIoU": 0.542,
+    "axisFrac": 0.51,
+    "spritePx": [
+     220,
+     172
+    ]
+   },
+   {
+    "id": "bf-sky-c",
+    "sourceBbox": [
+     466,
+     727,
+     52,
+     65
+    ],
+    "segBbox": [
+     456,
+     702,
+     77,
+     99
+    ],
+    "rotateDeg": -13.0,
+    "symIoU": 0.787,
+    "axisFrac": 0.48,
+    "spritePx": [
+     220,
+     277
+    ]
+   },
+   {
+    "id": "bf-sky-d",
+    "sourceBbox": [
+     2351,
+     784,
+     50,
+     69
+    ],
+    "segBbox": [
+     2331,
+     768,
+     80,
+     100
+    ],
+    "rotateDeg": -57.0,
+    "symIoU": 0.756,
+    "axisFrac": 0.46,
+    "spritePx": [
+     220,
+     158
+    ]
+   },
+   {
+    "id": "bf-mid-e",
+    "sourceBbox": [
+     994,
+     791,
+     71,
+     78
+    ],
+    "segBbox": [
+     952,
+     778,
+     132,
+     165
+    ],
+    "rotateDeg": -34.0,
+    "symIoU": 0.386,
+    "axisFrac": 0.38,
+    "spritePx": [
+     220,
+     179
+    ]
+   },
+   {
+    "id": "bf-large-g",
+    "sourceBbox": [
+     1640,
+     1115,
+     143,
+     97
+    ],
+    "segBbox": [
+     1628,
+     1119,
+     155,
+     148
+    ],
+    "rotateDeg": -30.0,
+    "symIoU": 0.41,
+    "axisFrac": 0.5,
+    "spritePx": [
+     220,
+     163
+    ]
+   },
+   {
+    "id": "bf-low-h",
+    "sourceBbox": [
+     2222,
+     1298,
+     72,
+     100
+    ],
+    "segBbox": [
+     2186,
+     1257,
+     132,
+     166
+    ],
+    "rotateDeg": 26.0,
+    "symIoU": 0.822,
+    "axisFrac": 0.5,
+    "spritePx": [
+     220,
+     291
+    ]
+   },
+   {
+    "id": "bf-extra-i",
+    "sourceBbox": [
+     1453,
+     904,
+     99,
+     48
+    ],
+    "segBbox": [
+     1422,
+     871,
+     167,
+     117
+    ],
+    "rotateDeg": -9.0,
+    "symIoU": 0.672,
+    "axisFrac": 0.5,
+    "spritePx": [
+     220,
+     145
+    ]
+   }
+  ],
+  "inpaintMaskPx": 245671,
+  "remainingOrangeComps_gt600": []
+ },
+ "portraitCrop3840": [
+  960,
+  998,
+  2160
+ ],
+ "undergroundTall": {
+  "src": [
+   1664,
+   2496
+  ]
+ },
+ "hands": {
+  "robot": {
+   "size": [
+    3072,
+    1299
+   ],
+   "bbox": [
+    0,
+    26,
+    3039,
+    1274
+   ],
+   "tipFrac": [
+    0.9892,
+    0.6613
+   ],
+   "bottomCols": null
+  },
+  "human": {
+   "size": [
+    3097,
+    1084
+   ],
+   "bbox": [
+    33,
+    26,
+    3096,
+    1083
+   ],
+   "tipFrac": [
+    0.0106,
+    0.1476
+   ],
+   "bottomCols": [
+    1924,
+    2347,
+    424
+   ]
+  }
+ }
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env*
+audit-report*/
+*.zip
+.kilo/
+.codex/
+tsconfig.tsbuildinfo
+my-assets/

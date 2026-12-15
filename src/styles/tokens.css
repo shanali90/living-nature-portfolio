@@ -1,0 +1,30 @@
+:root {
+  /* Palette — sunlit summer meadow, soil strata & deep groundwater */
+  --color-sky-deep: #155592;
+  --color-sky-mid: #2c7cbe;
+  --color-sky-cream: #faf6ed;
+  --color-sky-cream-muted: rgba(250, 246, 237, 0.88);
+  --color-sun-gold: #f5dfb0;
+  --color-meadow-deep: #182311;
+  --color-soil-dark: #1d1610;
+  --color-water-deep: #17252a;
+  --color-water-slate: #1c2d33;
+  --color-linen: #f6f2e9;
+  --color-ink-light: #f4f1ea;
+  --color-ink-light-muted: rgba(244, 241, 234, 0.74);
+
+  /* Typography */
+  --font-display: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-script: 'Pinyon Script', 'Cormorant Garamond', cursive;
+  --font-sans: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-ui: 'Outfit', 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Atmospheric Motion Timing */
+  --duration-cloud-high: 114s;
+  --duration-cloud-mid: 86s;
+  --duration-cloud-horizon: 64s;
+
+  /* Spacing & Layout */
+  --content-max-width: 1120px;
+}

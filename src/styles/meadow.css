@@ -1,0 +1,188 @@
+.meadow-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 15;
+  pointer-events: none;
+  overflow: hidden;
+  transform: translate3d(
+    calc(var(--px, 0) * -12px),
+    calc(var(--py, 0) * -6.5px),
+    0
+  );
+  will-change: transform;
+}
+
+.meadow-cluster {
+  position: absolute;
+  transform-origin: 50% 100%;
+  will-change: transform;
+}
+
+.meadow-cluster-react {
+  width: 100%;
+  transform-origin: 50% 100%;
+  transform: rotate(var(--bend-deg, 0deg)) skewX(var(--bend-skew, 0deg));
+  transition: transform 0.72s cubic-bezier(0.22, 1.38, 0.36, 1);
+  transition-delay: var(--bend-delay, 0ms);
+  will-change: transform;
+}
+
+.meadow-cluster--ridge {
+  filter: blur(0.2px);
+}
+
+.meadow-cluster--fg {
+  bottom: -12px;
+}
+
+.meadow-cluster--bokeh {
+  bottom: -16px;
+  filter: blur(1.05px);
+  opacity: 0.88;
+}
+
+.meadow-cluster-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.flower-head-react {
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+  transform: scale(var(--fl-scale, 1)) rotate(var(--fl-rot, 0deg));
+  filter: drop-shadow(0 0 var(--fl-glow, 0px) rgba(255, 241, 182, 0.92));
+  transition:
+    transform 0.54s cubic-bezier(0.22, 1.45, 0.36, 1),
+    filter 0.45s ease;
+}
+
+/* Primary root-anchored wind sway cycles (4s - 10s, varied timings & curves) */
+.meadow-sway--a {
+  animation: meadow-gust-a var(--sway-duration, 6.4s) ease-in-out infinite;
+  animation-delay: var(--sway-delay, 0s);
+}
+
+.meadow-sway--b {
+  animation: meadow-gust-b var(--sway-duration, 7.8s) ease-in-out infinite;
+  animation-delay: var(--sway-delay, 0s);
+}
+
+.meadow-sway--c {
+  animation: meadow-gust-c var(--sway-duration, 8.9s) ease-in-out infinite;
+  animation-delay: var(--sway-delay, 0s);
+}
+
+@keyframes meadow-gust-a {
+  0%,
+  100% {
+    transform: rotate(-1.9deg) skewX(-0.9deg);
+  }
+  34% {
+    transform: rotate(3.1deg) skewX(1.4deg);
+  }
+  62% {
+    transform: rotate(1.1deg) skewX(0.4deg);
+  }
+  80% {
+    transform: rotate(2.6deg) skewX(1.1deg);
+  }
+}
+
+@keyframes meadow-gust-b {
+  0%,
+  100% {
+    transform: rotate(2.3deg) skewX(1.1deg);
+  }
+  38% {
+    transform: rotate(-2.5deg) skewX(-1.2deg);
+  }
+  68% {
+    transform: rotate(0.9deg) skewX(0.3deg);
+  }
+  86% {
+    transform: rotate(-1.1deg) skewX(-0.5deg);
+  }
+}
+
+@keyframes meadow-gust-c {
+  0%,
+  100% {
+    transform: rotate(-1.2deg) skewX(-0.6deg);
+  }
+  28% {
+    transform: rotate(1.8deg) skewX(0.8deg);
+  }
+  56% {
+    transform: rotate(3.3deg) skewX(1.5deg);
+  }
+  82% {
+    transform: rotate(-2.1deg) skewX(-1deg);
+  }
+}
+
+/* Secondary subtle blade & blossom compliance attached inside each tuft */
+.blade-secondary {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: blade-ripple var(--blade-duration, 5.6s) ease-in-out infinite;
+  animation-delay: var(--blade-delay, -1.2s);
+}
+
+.flower-head-sway {
+  transform-box: fill-box;
+  transform-origin: 50% 85%;
+  animation: blossom-nod var(--flower-duration, 6.8s) ease-in-out infinite;
+  animation-delay: var(--flower-delay, -2.1s);
+}
+
+@keyframes blade-ripple {
+  0%,
+  100% {
+    transform: rotate(-1.6deg);
+  }
+  45% {
+    transform: rotate(2.4deg);
+  }
+  75% {
+    transform: rotate(0.6deg);
+  }
+}
+
+@keyframes blossom-nod {
+  0%,
+  100% {
+    transform: rotate(-3.2deg);
+  }
+  42% {
+    transform: rotate(4.1deg);
+  }
+  74% {
+    transform: rotate(-1.1deg);
+  }
+}
+
+@media (max-width: 640px) {
+  .meadow-cluster[data-mobile-hide='true'] {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .meadow-stage {
+    transform: none !important;
+  }
+
+  .meadow-sway--a,
+  .meadow-sway--b,
+  .meadow-sway--c,
+  .blade-secondary,
+  .flower-head-sway,
+  .meadow-cluster-react,
+  .flower-head-react {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}
