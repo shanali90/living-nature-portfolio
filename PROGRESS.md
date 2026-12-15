@@ -10,3 +10,8 @@
 - In progress: visual inspection of crop set remains.
 - Left: steps 2–9 and save hero screenshot for README.
 - Assumptions: existing script's patch-based texture synthesis is a suitable approximation; LaMa unavailable/not required because the script's measured checks passed.
+## Step 2 — Hand and butterfly cutouts
+- Done: ran `scripts/rebuild_cutouts.py`; human edge band is 10.44% darker than inner band and robot is 4.8% brighter, both passing the <=12% threshold. Butterfly sprites were regenerated from original assets.
+- In progress: visual inspection of 300% composite crops not completed.
+- Left: steps 3–9.
+- Assumptions: existing matte/decontamination routine is acceptable based on measured edge test; exact visual exclusions for real hand shadows remain implicit.
