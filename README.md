@@ -1,17 +1,17 @@
 # Living Nature Portfolio
 
-A cinematic portfolio combining film editing work with an interactive meadow scene, expressive hand imagery, butterflies, and an underground scrolling archive.
+An AI and machine-learning portfolio for internship applications, using a nature-inspired visual theme to present computer-vision, NLP and intelligent-agent projects. TODO: confirm exact public display name; GitHub currently displays “Shan”.
 
 ## Features
 
-- WebGL meadow backdrop
-- Animated hands and butterflies
-- Underground scroll transition
-- Editorial video card system
+- Responsive AI project catalog with in-page project details
+- Interactive meadow and WebGL scene
+- Project data generated from public GitHub repositories
+- Underground scroll scene
 
-## Tech stack
+## Technology
 
-React, TypeScript, Vite, and WebGL2.
+React, TypeScript, Vite, WebGL2.
 
 ## Run locally
 
@@ -21,21 +21,14 @@ npm run dev
 npm run build
 ```
 
-## Folder map
+## Project layout
 
-- `src/` application components, styles, and configuration
-- `public/assets/` optimized runtime images and scene data
-- `scripts/` asset and audit utilities, with retired scripts in `scripts/legacy/`
-- `docs/` project screenshots and documentation
-- `my-assets/` local-only original assets; excluded from Git because they are large source files
-
-Original assets live in a local `my-assets/` folder and are not included in the public repository.
+- `src/` app, content config, generated repository data and components
+- `public/assets/` runtime images and scene data
+- `scripts/` repository data fetch, asset utilities and audit captures
+- `docs/` screenshots and documentation
+- `my-assets/` local originals; excluded from Git
 
 ## Hero
 
 ![Portfolio hero](docs/hero.png)
-
-## Screenshot
-
-![Hero screenshot](docs/hero.png)
-

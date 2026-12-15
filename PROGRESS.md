@@ -65,3 +65,17 @@
 - In progress: Lighthouse performance is poor (26 mobile / 25 tablet / 31 desktop; LCP ~18.5s; TBT 2.8–13.1s). No 120-second butterfly state log, regional frame-diff numbers or joint-angle log. Need hand/crop 300% proof and visual clean-plate/flower review.
 - Left: implement state machine, finish asset proof, optimize performance, repair full-page reveal screenshot issue, complete 300% crops and logs; final report table has open items.
 - Assumptions: Lighthouse ran against local production-preview/dev target at localhost. Screenshot visual order looked top-to-bottom using fullpage output; no browser or GPU perf claims beyond recorded audits.
+
+# Content pivot: AI / Machine Learning portfolio
+
+## Part A — Remove film editing content and rewrite copy
+- Done: changed hero, navigation, role, page title, social metadata, About and Contact to AI/ML content; removed the video card/modal section and old card images; resume CTA and email/LinkedIn fields are hidden because no files/values are configured. About bio matches the GitHub profile bio. README notes display-name check (GitHub says “Shan”).
+- Done: scanned `src/`, `index.html`, and `README.md` for requested editing terms; no matches.
+- Assumptions: keep configured display name “Shana” for the interface while noting the GitHub profile name mismatch in README. Nature scene remains as requested.
+- Left: Part B project details/modal QA and Part C multi-viewport checks.
+
+## Part B — Projects redesign
+- In progress: generated project catalog and modal UI implemented; order/hidden repos configured. GitHub API rate-limited unauthenticated requests during this run, so a one-time authenticated `gh api` enrichment filled accessible README and language data without storing tokens. Missing READMEs remain marked in JSON.
+- Missing project thumbnails: no `my-assets/projects/` directory was present; all visible project cards currently use neutral dark fallback artwork.
+- Missing demos: no demo assets or URLs configured; no resume file, email, or LinkedIn URL exists in config.
+- Left: ensure all visible summaries/features are specific and accurate; implement demo walkthroughs for at least three featured projects; run modal/hash/keyboard and overflow checks. Missing README details for mark-liv-jarvis, wheat_disease_project, ai-cv-screening-tool, resumeiq, ai-youtube-video-summarizer, AI_based_face_attandence, nlp-lab-04-bow-cosine, Nova-Ai-chatboat and saveit-review require owner review if still flagged.

@@ -1,9 +1,6 @@
 import React, { useEffect, useMemo, useRef } from 'react';
 import { portfolioConfig } from '../config/portfolioConfig';
 
-interface HeroTypographyProps {
-  onOpenShowreel: () => void;
-}
 
 type Phase = 'idle' | 'hover' | 'settle';
 
@@ -14,7 +11,7 @@ function pickDifferentIndex(length: number, current: number) {
   return next;
 }
 
-export const HeroTypography: React.FC<HeroTypographyProps> = ({ onOpenShowreel }) => {
+export const HeroTypography: React.FC = () => {
   const { hero } = portfolioConfig;
   const { headlineFontMotion } = hero;
   const {
@@ -332,17 +329,11 @@ export const HeroTypography: React.FC<HeroTypographyProps> = ({ onOpenShowreel }
         <p className="hero-tagline">{hero.tagline}</p>
 
         <div className="hero-actions">
-          <a className="hero-action-primary" href="#work">
+          <a className="hero-action-primary" href="#projects">
             <span>{hero.primaryCtaLabel}</span>
             <svg aria-hidden="true" viewBox="0 0 16 16" className="hero-arrow-icon"><path d="M3 8h9M8 3l5 5-5 5" /></svg>
           </a>
-          <button
-            type="button"
-            className="hero-action-secondary"
-            onClick={onOpenShowreel}
-          >
-            <span>{hero.secondaryCtaLabel}</span>
-          </button>
+          {portfolioConfig.identity.resumeUrl?.startsWith('/') && <a className="hero-action-secondary" href={portfolioConfig.identity.resumeUrl} download><span>{hero.secondaryCtaLabel}</span></a>}
         </div>
       </div>
     </div>

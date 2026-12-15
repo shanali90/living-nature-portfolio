@@ -7,15 +7,12 @@ import { Navigation } from './Navigation';
 import { HeroTypography } from './HeroTypography';
 import { ScenePointerState } from '../types/scene';
 
-interface HeroSectionProps {
-  onOpenShowreel: () => void;
-}
 
 const PARTICLE_POOL_SIZE = 40;
 
 const MEADOW_PETAL_COLORS = ['#fbf7ed', '#df7b97', '#7ca9df', '#f4c73e'];
 
-export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenShowreel }) => {
+export const HeroSection: React.FC = () => {
   const stageRef = useRef<HTMLElement | null>(null);
   const trailRef = useRef<HTMLDivElement | null>(null);
   const flareRef = useRef<HTMLDivElement | null>(null);
@@ -480,10 +477,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenShowreel }) => {
 
       <ButterflyLayer />
       <Navigation />
-      <HeroTypography onOpenShowreel={onOpenShowreel} />
+      <HeroTypography />
 
-      <a className="hero-scroll-whisper" href="#work" aria-label="Scroll to selected works">
-        <span>Selected Works</span>
+      <a className="hero-scroll-whisper" href="#projects" aria-label="Scroll to selected projects">
+        <span>Selected projects</span>
         <svg aria-hidden="true" viewBox="0 0 16 16" className="hero-arrow-icon"><path d="M3 8h9M8 3l5 5-5 5" /></svg>
       </a>
     </section>
