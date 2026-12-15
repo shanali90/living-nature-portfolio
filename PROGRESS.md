@@ -163,3 +163,15 @@
 ### Part 2 — Hero cleanup (complete)
 - Changed the tagline to the requested compact specialty line and removed the text chip, replacing it with a thin animated scroll cue with no text. The resume action stays hidden because no resume URL is configured; the hero renders one project CTA.
 - Verification: build and TypeScript check pass. Reduced-motion disables the cue animation.
+
+### Part 3 — Navbar, footer and socials (complete)
+- Added a fixed glass navbar with active-section observation, scroll opacity, mobile menu focus trapping and Escape close. The brand role label reads “AI & Machine Learning” and hides on mobile.
+- Added the shared, ordered social icon pills in Contact and the footer. Empty or disabled social URLs render no link. Footer contains the configured email/phone/location and site navigation.
+- Verification: Playwright passes the social/contact/footer checks at 1440, 768 and 390 widths, including hidden-link DOM checks and mobile keyboard behavior. Build and `npx tsc --noEmit` pass.
+- Assumptions: social profiles remain as configured; only GitHub is currently visible.
+
+### Housekeeping — manual repository refresh
+- Removed automatic repository fetching from build and dev hooks. `npm run fetch:repos` is now the manual refresh command.
+- Updated the fetcher to merge new API repositories while preserving every existing repository field, featured order and hidden list; configured overrides remain untouched.
+- The API refreshed `src/data/projects.generated.json` during the previous build. This data file is being committed with the manual refresh change.
+- Verification: pending build and TypeScript check in this housekeeping pass.

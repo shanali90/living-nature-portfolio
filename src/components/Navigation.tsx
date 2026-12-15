@@ -29,7 +29,7 @@ export const Navigation: React.FC = () => {
     <header ref={navRef} className={`hero-nav ${open?'is-open':''} ${scrolled?'is-scrolled':''}`}>
       <a href="#top" className="hero-brand">
         <span>{identity.brandName}</span>
-        <span className="hero-brand-role">{identity.roleTitle}</span>
+        <span className="hero-brand-role">AI &amp; Machine Learning</span>
       </a>
 
       <button className="nav-menu-toggle" aria-expanded={open} aria-controls="primary-nav" aria-label={open?'Close navigation':'Open navigation'} onClick={()=>setOpen(v=>!v)}><span/><span/><span/></button>
