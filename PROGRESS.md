@@ -82,6 +82,7 @@
 - Left: add local thumbnails and demo assets/URLs when supplied; validate the two repositories with missing README content. Part C screenshot, DOM scan, and test verification remains.
 
 ## Part C — Verification and screenshots
-- In progress: Playwright passed 8 checks across 1440, 768 and 390 widths (including headline layers, overflow, project card presence, click/hash/Escape/focus behavior). A first content-pivot screenshot pass is saved under `audit-report-5/`; mobile full-page screenshot inspected at 2× and showed clean dark cards and spaced About chips. Card title/status hierarchy was then adjusted; recapture and inspect the final state.
-- Left: rerun build and `npx tsc --noEmit`, rerun Playwright after final visual change, recapture screenshots, inspect final desktop/mobile project cards and update README with screenshot links; commit and push.
-- Assumptions: the capture script uses local Chrome at device scale factor 2 as the visual inspection proof. Screenshots show neutral thumbnail fallbacks because original project art is unavailable.
+- Done: `npm run build` and `npx tsc --noEmit` pass. Playwright passed 9 checks, including viewport overflow and console/page errors at all three sizes, headline visibility before/after hover, modal click/hash/Escape/focus behavior, rendered text scan, and built HTML scan. Full-page screenshots and 2× featured-card crops are saved in `audit-report-5/`; the desktop hero is saved to `docs/hero.png`. Reviewed desktop and mobile card crops at 2× and the mobile full-page capture; the 3:4 cards, neutral fallback icons, category/language footer and About chips render as intended.
+- Done: README now links all responsive screenshots and documents the missing project art/demo inputs.
+- Left: add authentic thumbnail/demo media when available; obtain owner review for Wheat Disease Project and SaveIt descriptions. No remaining verification step in this content pivot.
+- Assumptions: the capture script uses local Chrome at device scale factor 2 as visual proof. The unavailable project art uses neutral monochrome fallback cards; no sample output was fabricated for mini-demos.

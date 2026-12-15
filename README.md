@@ -32,3 +32,13 @@ npm run build
 ## Hero
 
 ![Portfolio hero](docs/hero.png)
+
+## Responsive screenshots
+
+- [Desktop, 1440 × 900](audit-report-5/desktop-full.png)
+- [Tablet, 768 × 1024](audit-report-5/tablet-full.png)
+- [Mobile, 390 × 844](audit-report-5/mobile-full.png)
+- [Desktop featured-card crop at 2×](audit-report-5/featured-card-desktop.png)
+- [Mobile featured-card crop at 2×](audit-report-5/featured-card-mobile.png)
+
+Project artwork and walkthrough media are not included yet; cards use neutral fallback artwork until project images are supplied. ResumeIQ is the only project with a configured live demo link.
