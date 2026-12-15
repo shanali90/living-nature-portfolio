@@ -905,30 +905,30 @@ export const BackgroundScene: React.FC<BackgroundSceneProps> = ({ pointerRef }) 
           <source
             type="image/avif"
             media="(max-aspect-ratio: 1/1)"
-            srcSet="/assets/meadow-portrait-780.avif 780w, /assets/meadow-portrait-1170.avif 1170w, /assets/meadow-portrait-1560.avif 1560w"
+            srcSet="/assets/meadow-clean-v8-portrait-780.avif 780w, /assets/meadow-clean-v8-portrait-1170.avif 1170w, /assets/meadow-clean-v8-portrait-1560.avif 1560w"
             sizes="100vw"
           />
           <source
             type="image/webp"
             media="(max-aspect-ratio: 1/1)"
-            srcSet="/assets/meadow-portrait-780.webp 780w, /assets/meadow-portrait-1170.webp 1170w, /assets/meadow-portrait-1560.webp 1560w"
+            srcSet="/assets/meadow-clean-v8-portrait-780.webp 780w, /assets/meadow-clean-v8-portrait-1170.webp 1170w, /assets/meadow-clean-v8-portrait-1560.webp 1560w"
             sizes="100vw"
           />
           <source
             type="image/avif"
             media="(min-aspect-ratio: 1001/1000)"
-            srcSet="/assets/meadow-768.avif 768w, /assets/meadow-1280.avif 1280w, /assets/meadow-1920.avif 1920w, /assets/meadow-2560.avif 2560w, /assets/meadow-3840.avif 3840w"
+            srcSet="/assets/meadow-clean-v8-768.avif 768w, /assets/meadow-clean-v8-1280.avif 1280w, /assets/meadow-clean-v8-1920.avif 1920w, /assets/meadow-clean-v8-2560.avif 2560w, /assets/meadow-clean-v8-3840.avif 3840w"
             sizes="100vw"
           />
           <source
             type="image/webp"
             media="(min-aspect-ratio: 1001/1000)"
-            srcSet="/assets/meadow-768.webp 768w, /assets/meadow-1280.webp 1280w, /assets/meadow-1920.webp 1920w, /assets/meadow-2560.webp 2560w, /assets/meadow-3840.webp 3840w"
+            srcSet="/assets/meadow-clean-v8-768.webp 768w, /assets/meadow-clean-v8-1280.webp 1280w, /assets/meadow-clean-v8-1920.webp 1920w, /assets/meadow-clean-v8-2560.webp 2560w, /assets/meadow-clean-v8-3840.webp 3840w"
             sizes="100vw"
           />
           <img
             className="backdrop-image"
-            src="/assets/meadow-1920.webp"
+            src="/assets/meadow-clean-v8-1920.webp"
             alt=""
             width={1920}
             height={1080}
@@ -951,4 +951,7 @@ export const BackgroundScene: React.FC<BackgroundSceneProps> = ({ pointerRef }) 
     </div>
   );
 };
+
+
+
 

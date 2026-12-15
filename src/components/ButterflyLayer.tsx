@@ -1,465 +1,145 @@
-﻿import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef } from 'react';
+import { createPortal } from 'react-dom';
+import type { ScenePointerState } from '../types/scene';
+import flowerPerches from '../../public/assets/flower-perches.json';
+import { portfolioConfig } from '../config/portfolioConfig';
 import '../styles/butterflies.css';
 
-interface ButterflyFlightSpec {
-  spriteId: string;
-  spriteW: number;
-  spriteH: number;
-  axisFrac: number;
-  sizePx: number;
-  flightDurationMs: number;
-  initialProgress: number;
-  flapCycleSec: string;
-  flapDelaySec: string;
-  bobDurationSec: string;
-  parallaxX: string;
-  parallaxY: string;
-  mobileHide?: boolean;
-  cx: number;
-  cy: number;
-  ax1: number;
-  ax2: number;
-  ax3: number;
-  ay1: number;
-  ay2: number;
-  ay3: number;
-  px1: number;
-  px2: number;
-  py1: number;
-  py2: number;
-  baseScale: number;
-  scaleSwing: number;
-  scalePhase: number;
-  baseTiltOffset: number;
-  warpA: number;
-  warpK: number;
-  warpPhase: number;
+type FlightState = 'FLY' | 'APPROACH' | 'LAND' | 'REST' | 'TAKEOFF';
+type PerchType = 'flower' | 'hand' | 'headline' | 'section' | 'card';
+type Point = { x: number; y: number; type: PerchType; el?: Element };
+type Butterfly = {
+  id: string; w: number; h: number; size: number; axis: number;
+  x: number; y: number; vx: number; vy: number; angle: number;
+  state: FlightState; stateAt: number; stateFor: number; target: Point | null;
+  phase: number; perchType: PerchType | null; node: HTMLDivElement | null;
+};
+
+const SPRITES = [
+  ['bf-large-g', 220, 163, 60, .5], ['bf-low-h', 220, 291, 52, .5],
+  ['bf-sky-a', 220, 205, 46, .48], ['bf-sky-c', 220, 277, 44, .48],
+  ['bf-mid-e', 220, 179, 42, .38], ['bf-sky-b', 220, 172, 40, .51],
+] as const;
+const TYPES = portfolioConfig.butterflyPerches.order as PerchType[];
+const perchOffset = (type: PerchType) => portfolioConfig.butterflyPerches.offsets[type] ?? {x:0,y:0};
+const rand = (a: number, b: number) => a + Math.random() * (b - a);
+const log = (b: Butterfly, now: number, next: FlightState, perch?: PerchType | null) => {
+  if (b.state === next) return;
+  b.state = next; b.stateAt = now;
+  const w = window as Window & { __butterflyAudit?: boolean; __butterflyLog?: Array<Record<string, unknown>> };
+  if(w.__butterflyAudit)(w.__butterflyLog ??= []).push({ t: Math.round(now), id: b.id, state: next, perch: perch ?? b.perchType });
+};
+
+function visiblePoint(el: Element, type: PerchType, x: number, y: number): Point | null {
+  const r = el.getBoundingClientRect();
+  if (!r.width || r.bottom < -10 || r.top > innerHeight + 10 || r.right < 0 || r.left > innerWidth) return null;
+  return { x: Math.max(12, Math.min(innerWidth - 12, x)), y: Math.max(12, Math.min(innerHeight - 12, y)), type, el };
 }
 
-const BUTTERFLIES: ButterflyFlightSpec[] = [
-  {
-    spriteId: 'bf-large-g',
-    spriteW: 220,
-    spriteH: 163,
-    axisFrac: 0.5,
-    sizePx: 60,
-    flightDurationMs: 18600,
-    initialProgress: 0.14,
-    flapCycleSec: '2.7s',
-    flapDelaySec: '-0.4s',
-    bobDurationSec: '3.4s',
-    parallaxX: '-22px',
-    parallaxY: '-14px',
-    cx: 22,
-    cy: 58,
-    ax1: 11,
-    ax2: 3.6,
-    ax3: 1.4,
-    ay1: 7.5,
-    ay2: 2.8,
-    ay3: 1.2,
-    px1: 0.4,
-    px2: 1.9,
-    py1: 1.1,
-    py2: 2.7,
-    baseScale: 0.98,
-    scaleSwing: 0.12,
-    scalePhase: 0.6,
-    baseTiltOffset: -8,
-    warpA: 0.65,
-    warpK: 2,
-    warpPhase: 0.5,
-  },
-  {
-    spriteId: 'bf-low-h',
-    spriteW: 220,
-    spriteH: 291,
-    axisFrac: 0.5,
-    sizePx: 52,
-    flightDurationMs: 14200,
-    initialProgress: 0.78,
-    flapCycleSec: '2.5s',
-    flapDelaySec: '-1.6s',
-    bobDurationSec: '3s',
-    parallaxX: '-17px',
-    parallaxY: '-10px',
-    cx: 24,
-    cy: 71,
-    ax1: 9.5,
-    ax2: 3.1,
-    ax3: 1.1,
-    ay1: 5.2,
-    ay2: 1.9,
-    ay3: 0.8,
-    px1: 1.4,
-    px2: 4.1,
-    py1: 2.8,
-    py2: 0.9,
-    baseScale: 0.88,
-    scaleSwing: 0.11,
-    scalePhase: 1.5,
-    baseTiltOffset: 12,
-    warpA: 0.7,
-    warpK: 2,
-    warpPhase: 2.4,
-  },
-  {
-    spriteId: 'bf-sky-a',
-    spriteW: 220,
-    spriteH: 205,
-    axisFrac: 0.48,
-    sizePx: 46,
-    flightDurationMs: 15800,
-    initialProgress: 0.56,
-    flapCycleSec: '2.9s',
-    flapDelaySec: '-2.2s',
-    bobDurationSec: '3.8s',
-    parallaxX: '-19px',
-    parallaxY: '-11px',
-    cx: 77,
-    cy: 57,
-    ax1: 11,
-    ax2: 3.8,
-    ax3: 1.4,
-    ay1: 8.5,
-    ay2: 3,
-    ay3: 1.2,
-    px1: 2.1,
-    px2: 0.7,
-    py1: 3.3,
-    py2: 1.4,
-    baseScale: 0.94,
-    scaleSwing: 0.14,
-    scalePhase: 2.2,
-    baseTiltOffset: 10,
-    warpA: 0.6,
-    warpK: 2,
-    warpPhase: 4,
-  },
-  {
-    spriteId: 'bf-sky-c',
-    spriteW: 220,
-    spriteH: 277,
-    axisFrac: 0.48,
-    sizePx: 44,
-    flightDurationMs: 22400,
-    initialProgress: 0.34,
-    flapCycleSec: '2.6s',
-    flapDelaySec: '-1.1s',
-    bobDurationSec: '4s',
-    parallaxX: '-13px',
-    parallaxY: '-8px',
-    cx: 79,
-    cy: 52,
-    ax1: 8.5,
-    ax2: 2.9,
-    ax3: 1.1,
-    ay1: 5.5,
-    ay2: 2.1,
-    ay3: 0.9,
-    px1: 4.2,
-    px2: 2.8,
-    py1: 0.5,
-    py2: 3.9,
-    baseScale: 0.86,
-    scaleSwing: 0.12,
-    scalePhase: 4,
-    baseTiltOffset: -6,
-    warpA: 0.68,
-    warpK: 2,
-    warpPhase: 1.2,
-  },
-  {
-    spriteId: 'bf-mid-e',
-    spriteW: 220,
-    spriteH: 179,
-    axisFrac: 0.38,
-    sizePx: 42,
-    flightDurationMs: 24200,
-    initialProgress: 0.63,
-    flapCycleSec: '2.8s',
-    flapDelaySec: '-0.9s',
-    bobDurationSec: '3.3s',
-    parallaxX: '-9px',
-    parallaxY: '-6px',
-    mobileHide: true,
-    cx: 53,
-    cy: 58,
-    ax1: 14,
-    ax2: 4.6,
-    ax3: 1.6,
-    ay1: 4.8,
-    ay2: 1.9,
-    ay3: 0.8,
-    px1: 3.6,
-    px2: 1.1,
-    py1: 1.9,
-    py2: 4.6,
-    baseScale: 0.78,
-    scaleSwing: 0.1,
-    scalePhase: 3.1,
-    baseTiltOffset: -4,
-    warpA: 0.58,
-    warpK: 2,
-    warpPhase: 5.3,
-  },
-  {
-    spriteId: 'bf-sky-b',
-    spriteW: 220,
-    spriteH: 172,
-    axisFrac: 0.51,
-    sizePx: 40,
-    flightDurationMs: 19800,
-    initialProgress: 0.08,
-    flapCycleSec: '2.4s',
-    flapDelaySec: '-1.9s',
-    bobDurationSec: '2.8s',
-    parallaxX: '-16px',
-    parallaxY: '-9px',
-    mobileHide: true,
-    cx: 38,
-    cy: 36,
-    ax1: 10.5,
-    ax2: 3.4,
-    ax3: 1.3,
-    ay1: 5.8,
-    ay2: 2.4,
-    ay3: 1,
-    px1: 5,
-    px2: 3.2,
-    py1: 2.2,
-    py2: 0.6,
-    baseScale: 0.9,
-    scaleSwing: 0.12,
-    scalePhase: 5.1,
-    baseTiltOffset: 6,
-    warpA: 0.72,
-    warpK: 2,
-    warpPhase: 3.1,
-  },
-  {
-    spriteId: 'bf-sky-d',
-    spriteW: 220,
-    spriteH: 158,
-    axisFrac: 0.46,
-    sizePx: 38,
-    flightDurationMs: 21200,
-    initialProgress: 0.42,
-    flapCycleSec: '3s',
-    flapDelaySec: '-2.6s',
-    bobDurationSec: '3.9s',
-    parallaxX: '-12px',
-    parallaxY: '-7px',
-    mobileHide: true,
-    cx: 62,
-    cy: 40,
-    ax1: 9,
-    ax2: 3,
-    ax3: 1.2,
-    ay1: 6.2,
-    ay2: 2.3,
-    ay3: 0.9,
-    px1: 1,
-    px2: 5.4,
-    py1: 4.8,
-    py2: 2,
-    baseScale: 0.92,
-    scaleSwing: 0.13,
-    scalePhase: 1.9,
-    baseTiltOffset: -10,
-    warpA: 0.62,
-    warpK: 2,
-    warpPhase: 0.9,
-  },
-  {
-    spriteId: 'bf-extra-i',
-    spriteW: 220,
-    spriteH: 145,
-    axisFrac: 0.5,
-    sizePx: 34,
-    flightDurationMs: 17600,
-    initialProgress: 0.89,
-    flapCycleSec: '2.5s',
-    flapDelaySec: '-1.4s',
-    bobDurationSec: '2.6s',
-    parallaxX: '-15px',
-    parallaxY: '-8px',
-    mobileHide: true,
-    cx: 66,
-    cy: 68,
-    ax1: 10,
-    ax2: 3.5,
-    ax3: 1.3,
-    ay1: 5,
-    ay2: 2,
-    ay3: 0.9,
-    px1: 3,
-    px2: 1.6,
-    py1: 0.9,
-    py2: 3.4,
-    baseScale: 0.86,
-    scaleSwing: 0.11,
-    scalePhase: 3.8,
-    baseTiltOffset: 8,
-    warpA: 0.66,
-    warpK: 2,
-    warpPhase: 2.9,
-  },
-];
-
-function samplePosition(spec: ButterflyFlightSpec, t: number) {
-  const theta = t * Math.PI * 2;
-  const x =
-    spec.cx +
-    spec.ax1 * Math.cos(theta + spec.px1) +
-    spec.ax2 * Math.sin(2 * theta + spec.px2) +
-    spec.ax3 * Math.cos(3 * theta - spec.px1);
-
-  const y =
-    spec.cy +
-    spec.ay1 * Math.sin(theta + spec.py1) +
-    spec.ay2 * Math.cos(2 * theta + spec.py2) +
-    spec.ay3 * Math.sin(3 * theta - spec.py1);
-
-  const scale = spec.baseScale + spec.scaleSwing * Math.sin(theta + spec.scalePhase);
-  return { x, y, scale };
-}
-
-function warpTime(spec: ButterflyFlightSpec, t: number) {
-  return (
-    t +
-    (spec.warpA * Math.sin(2 * Math.PI * spec.warpK * t + spec.warpPhase)) /
-      (2 * Math.PI * spec.warpK)
-  );
-}
-
-function buildFlightKeyframes(spec: ButterflyFlightSpec): Keyframe[] {
-  const steps = 64;
-  const dt = 1 / steps;
-  const keyframes: Keyframe[] = [];
-
-  for (let i = 0; i <= steps; i++) {
-    const t = i / steps;
-    const prev = samplePosition(spec, warpTime(spec, t - dt * 0.5));
-    const curr = samplePosition(spec, warpTime(spec, t));
-    const next = samplePosition(spec, warpTime(spec, t + dt * 0.5));
-
-    const dx = next.x - prev.x;
-    const dy = next.y - prev.y;
-
-    const bankDeg = Math.max(-22, Math.min(22, dx * 7.5 + dy * 3.0 + spec.baseTiltOffset));
-    const yawDeg = Math.max(-16, Math.min(16, dx * 6.0));
-
-    keyframes.push({
-      transform: `translate3d(${curr.x.toFixed(3)}vw, ${curr.y.toFixed(3)}vh, 0) rotate(${bankDeg.toFixed(2)}deg) rotateY(${yawDeg.toFixed(2)}deg) scale(${curr.scale.toFixed(3)})`,
-    });
-  }
-
-  return keyframes;
-}
-
-export const ButterflyLayer: React.FC = () => {
-  const anchorRefs = useRef<Record<string, HTMLDivElement | null>>({});
-
+export const ButterflyLayer: React.FC<{ pointerRef: React.MutableRefObject<ScenePointerState> }> = ({ pointerRef }) => {
+  const nodes = useRef<Record<string, HTMLDivElement | null>>({});
+  const sim = useRef<Butterfly[]>([]);
   useEffect(() => {
-    const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const animations: Animation[] = [];
-
-    const setupFlights = () => {
-      animations.forEach((anim) => anim.cancel());
-      animations.length = 0;
-
-      BUTTERFLIES.forEach((spec) => {
-        const el = anchorRefs.current[spec.spriteId];
-        if (!el) return;
-
-        const keyframes = buildFlightKeyframes(spec);
-        if (mediaQuery.matches) {
-          const restFrame = keyframes[Math.floor(keyframes.length * spec.initialProgress)];
-          if (restFrame && typeof restFrame.transform === 'string') {
-            el.style.transform = restFrame.transform;
-          }
-          return;
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    const mobile = matchMedia('(max-width: 640px)');
+    const make = () => SPRITES.map(([id, w, h, size, axis], i): Butterfly => ({
+      id, w, h, size, axis, x: innerWidth * (.14 + i * .14), y: innerHeight * (.24 + (i % 3) * .13),
+      vx: rand(-90, 90), vy: rand(-45, 45), angle: rand(-Math.PI, Math.PI), state: 'FLY', stateAt: performance.now(),
+      stateFor: rand(1800, 3600), target: null, phase: rand(0, 10), perchType: null, node: nodes.current[id] ?? null,
+    }));
+    sim.current = make();
+    const audit=window as Window & {__butterflyAudit?:boolean;__butterflyLog?:Array<Record<string,unknown>>};
+    if(audit.__butterflyAudit)(audit.__butterflyLog??=[]).push(...sim.current.map(b=>({t:Math.round(performance.now()),id:b.id,state:'FLY'})));
+    let raf = 0, last = 0, lastAudit = 0, lastPerchScan = 0, typeCursor = 0, lastTap = pointerRef.current.hands.lastTapAt;
+    let points: Point[] = [];
+    const pickPoints = (now=performance.now()): Point[] => {
+      const out: Point[] = [];
+      const meadow=document.querySelector('.hero-stage');
+      const backdrop=document.querySelector('.backdrop-image') as HTMLImageElement|null;
+      if(meadow){const r=meadow.getBoundingClientRect(),iw=backdrop?.naturalWidth||2688,ih=backdrop?.naturalHeight||1512,scale=Math.max(r.width/iw,r.height/ih),bw=iw*scale,bh=ih*scale,left=r.left+(r.width-bw)*.5,top=r.top+(r.height-bh)*.6;
+        (flowerPerches as {x:number;y:number;phase:number}[]).forEach(f=>{const o=perchOffset('flower'),sway=Math.sin(now*.002+f.phase/255*Math.PI*2)*3;const p=visiblePoint(meadow,'flower',left+f.x*bw+o.x,top+f.y*bh+sway+o.y);if(p) out.push(p)})}
+      document.querySelectorAll('.hero-headline').forEach(el => { const r=el.getBoundingClientRect(),o=perchOffset('headline'); const p=visiblePoint(el,'headline',r.left+r.width/2+o.x,r.top+3+o.y); if(p) out.push(p); });
+      document.querySelectorAll('.underground-heading,.archive-heading').forEach(el => { const r=el.getBoundingClientRect(),o=perchOffset('section'); const p=visiblePoint(el,'section',r.left+r.width/2+o.x,r.top+2+o.y); if(p) out.push(p); });
+      document.querySelectorAll('.project-card').forEach(el => { const r=el.getBoundingClientRect(),o=perchOffset('card'); const p=visiblePoint(el,'card',r.left+o.x,r.top+o.y); if(p) out.push(p); });
+      const h=pointerRef.current.hands;
+      const ho=perchOffset('hand');
+      if(h.robotTip.x>0) out.push({x:h.robotTip.x+ho.x,y:h.robotTip.y+ho.y,type:'hand'});
+      if(h.humanIndexTip.x>0) out.push({x:h.humanIndexTip.x+ho.x,y:h.humanIndexTip.y+ho.y,type:'hand'});
+      if(h.robotKnuckle1.x>0) out.push({x:h.robotKnuckle1.x+ho.x,y:h.robotKnuckle1.y+ho.y,type:'hand'});
+      if(h.robotKnuckle2.x>0) out.push({x:h.robotKnuckle2.x+ho.x,y:h.robotKnuckle2.y+ho.y,type:'hand'});
+      if(h.humanKnuckle.x>0) out.push({x:h.humanKnuckle.x+ho.x,y:h.humanKnuckle.y+ho.y,type:'hand'});
+      return out;
+    };
+    const choose = (points: Point[]) => {
+      if (!points.length) return null;
+      for (let n=0;n<TYPES.length;n++) {
+        const type=TYPES[(typeCursor++)%TYPES.length];
+        const matches=points.filter(p=>p.type===type);
+        if(matches.length) return matches[Math.floor(Math.random()*matches.length)];
+      }
+      return points[Math.floor(Math.random()*points.length)];
+    };
+    const setState = (b: Butterfly, state: FlightState, now: number, perch?: PerchType | null) => {
+      log(b, now, state, perch); b.node?.setAttribute('data-state', state.toLowerCase());
+    };
+    const frame = (time: number) => {
+      raf=0;
+      if(document.hidden || reduced.matches) return;
+      const dt=Math.min(.05,Math.max(0,(time-last)/1000||.016)); last=time;
+      const scrollFast=Math.abs(pointerRef.current.scrollVelocity)>3;
+      const tapped=pointerRef.current.hands.lastTapAt!==lastTap;
+      if(tapped) lastTap=pointerRef.current.hands.lastTapAt;
+      if(time-lastPerchScan>500){points=pickPoints(time);lastPerchScan=time}
+      for(const b of sim.current){
+        if(mobile.matches && Number(SPRITES.findIndex(s=>s[0]===b.id))>=3){if(b.node)b.node.style.opacity='0';continue}else if(b.node)b.node.style.opacity='';
+        const age=time-b.stateAt;
+        if(b.state==='REST'&&b.target){
+          const h=pointerRef.current.hands;
+          const ho=perchOffset('hand'),hands:Point[]=[h.robotTip,h.robotKnuckle1,h.robotKnuckle2,h.humanIndexTip,h.humanKnuckle].filter(p=>p.x>0).map(p=>({x:p.x+ho.x,y:p.y+ho.y,type:'hand'}));
+          const moving=b.perchType==='hand'?hands.sort((a,c)=>Math.hypot(a.x-b.x,a.y-b.y)-Math.hypot(c.x-b.x,c.y-b.y))[0]:b.target.el?points.find(p=>p.el===b.target?.el):points.filter(p=>p.type===b.perchType).sort((a,c)=>Math.hypot(a.x-b.x,a.y-b.y)-Math.hypot(c.x-b.x,c.y-b.y))[0];
+          if(moving)b.target=moving;
         }
-
-        el.style.transform = '';
-        const anim = el.animate(keyframes, {
-          duration: spec.flightDurationMs,
-          iterations: Infinity,
-          easing: 'linear',
-        });
-        anim.currentTime = spec.flightDurationMs * spec.initialProgress;
-        animations.push(anim);
-      });
+        if((scrollFast||tapped) && (b.state==='REST'||b.state==='LAND')) setState(b,'TAKEOFF',time);
+        if(b.state==='FLY'){
+          b.angle += Math.sin(time*.0007+b.phase)*dt*.32;
+          const speed=Math.max(50,Math.min(140,Math.hypot(b.vx,b.vy)));
+          b.vx=Math.cos(b.angle)*speed; b.vy=Math.sin(b.angle)*speed+Math.sin(time*.0014+b.phase)*13;
+          b.x+=b.vx*dt; b.y+=b.vy*dt;
+          if(b.x<20||b.x>innerWidth-20){b.angle=Math.PI-b.angle;b.vx*=-1} if(b.y<45||b.y>innerHeight-45){b.angle=-b.angle;b.vy*=-1}
+          const px=pointerRef.current; if(px.active&&Math.hypot((px.x+1)*innerWidth/2-b.x,(px.y+1)*innerHeight/2-b.y)<95) setState(b,'TAKEOFF',time);
+          if(age>b.stateFor){b.target=choose(points);b.stateFor=rand(2000,3800);if(b.target){b.perchType=b.target.type;setState(b,'APPROACH',time,b.target.type)}}
+        } else if(b.state==='APPROACH'){
+          if(!b.target){setState(b,'FLY',time);continue}
+          const dx=b.target.x-b.x,dy=b.target.y-b.y,d=Math.hypot(dx,dy),f=1-Math.exp(-dt*2.5);
+          b.x+=dx*f;b.y+=dy*f;b.angle=Math.atan2(dy,dx);
+          if(d<9||age>2400){b.x=b.target.x;b.y=b.target.y;setState(b,'LAND',time,b.target.type)}
+        } else if(b.state==='LAND'){
+          if(age>520){b.stateFor=rand(3000,8500);setState(b,'REST',time,b.perchType)}
+        } else if(b.state==='REST'){
+          const glide=1-Math.exp(-dt*2.4);b.x+=((b.target?.x??b.x)-b.x)*glide;b.y+=((b.target?.y??b.y)-b.y)*glide;
+          if(age>b.stateFor)setState(b,'TAKEOFF',time,b.perchType);
+        } else if(b.state==='TAKEOFF'){
+          b.vy=-Math.abs(b.vy)-100;b.y+=b.vy*dt;b.x+=b.vx*dt;
+          if(age>460){b.angle=rand(-Math.PI,Math.PI);b.vx=Math.cos(b.angle)*rand(50,140);b.vy=Math.sin(b.angle)*rand(50,110);b.stateFor=rand(2000,3800);setState(b,'FLY',time)}
+        }
+        const rot=Math.max(-25,Math.min(25,b.vx*.12));
+        if(b.node)b.node.style.transform=`translate3d(${b.x.toFixed(1)}px,${b.y.toFixed(1)}px,0) rotate(${rot.toFixed(1)}deg)`;
+      }
+      const audit=window as Window & {__butterflyAudit?:boolean;__butterflyPositions?:Array<Record<string,unknown>>};
+      if(audit.__butterflyAudit&&time-lastAudit>1000){lastAudit=time;(audit.__butterflyPositions??=[]).push(...sim.current.map(b=>({t:Math.round(time),id:b.id,state:b.state,x:Math.round(b.x),y:Math.round(b.y)})))}
+      raf=requestAnimationFrame(frame);
     };
-
-    setupFlights();
-    mediaQuery.addEventListener('change', setupFlights);
-
-    return () => {
-      mediaQuery.removeEventListener('change', setupFlights);
-      animations.forEach((anim) => anim.cancel());
-    };
-  }, []);
-
-  return (
-    <div className="butterfly-stage" aria-hidden="true">
-      {BUTTERFLIES.map((spec) => (
-        <div
-          key={spec.spriteId}
-          className="butterfly-parallax-wrap"
-          data-bf-id={spec.spriteId}
-          data-mobile-hide={spec.mobileHide ? 'true' : undefined}
-          style={
-            {
-              '--bf-parallax': spec.parallaxX,
-              '--bf-parallax-y': spec.parallaxY,
-            } as React.CSSProperties
-          }
-        >
-          <div className="butterfly-escape-wrap">
-            <div
-              ref={(node) => {
-                anchorRefs.current[spec.spriteId] = node;
-              }}
-              className="butterfly-flight-anchor"
-            >
-              <div
-                className="butterfly-bob"
-                style={
-                  {
-                    '--bf-size': `${spec.sizePx}px`,
-                    '--bob-duration': spec.bobDurationSec,
-                    '--bob-delay': spec.flapDelaySec,
-                    '--flap-cycle': spec.flapCycleSec,
-                    '--flap-delay': spec.flapDelaySec,
-                    aspectRatio: `${spec.spriteW}/${spec.spriteH}`,
-                  } as React.CSSProperties
-                }
-              >
-                <img
-                  className="butterfly-wing-left"
-                  src={`/assets/butterflies/${spec.spriteId}-left.webp`}
-                  alt=""
-                  draggable={false}
-                  style={{
-                    transformOrigin: `${Number((spec.axisFrac * 100).toFixed(2))}% 50%`,
-                  }}
-                />
-                <img
-                  className="butterfly-wing-right"
-                  src={`/assets/butterflies/${spec.spriteId}-right.webp`}
-                  alt=""
-                  draggable={false}
-                  style={{
-                    transformOrigin: `${Number((spec.axisFrac * 100).toFixed(2))}% 50%`,
-                  }}
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      ))}
-    </div>
-  );
+    const start=()=>{if(!document.hidden&&!reduced.matches&&!raf){last=performance.now();raf=requestAnimationFrame(frame)}};
+    const stop=()=>{if(raf){cancelAnimationFrame(raf);raf=0}};
+    const changeMotion=()=>{if(reduced.matches){stop();sim.current.forEach(b=>{b.node?.setAttribute('data-state','rest');const p=pickPoints().find(x=>x.type==='flower'||x.type==='section');if(p&&b.node)b.node.style.transform=`translate3d(${p.x}px,${p.y}px,0)`})}else start()};
+    const visibility=()=>document.hidden?stop():start();
+    const click=({clientX,clientY}:PointerEvent)=>{for(const b of sim.current)if(Math.hypot(clientX-b.x,clientY-b.y)<150){b.vx=(b.x-clientX)*2;b.vy=-Math.abs(b.y-clientY)*2-80;setState(b,'TAKEOFF',performance.now())}};
+    const resize=()=>{sim.current.forEach(b=>{b.x=Math.min(innerWidth-20,Math.max(20,b.x));b.y=Math.min(innerHeight-40,Math.max(40,b.y))})};
+    document.addEventListener('visibilitychange',visibility);addEventListener('resize',resize);addEventListener('pointerdown',click);reduced.addEventListener('change',changeMotion);start();changeMotion();
+    return()=>{stop();document.removeEventListener('visibilitychange',visibility);removeEventListener('resize',resize);removeEventListener('pointerdown',click);reduced.removeEventListener('change',changeMotion)};
+  },[pointerRef]);
+  return createPortal(<div className="butterfly-stage" aria-hidden="true">{SPRITES.map(([id,w,h,size,axis],i)=><div key={id} className="butterfly-parallax-wrap" data-bf-id={id} data-mobile-hide={i>=3?'true':undefined}>
+    <div className="butterfly-escape-wrap"><div ref={el=>{nodes.current[id]=el}} className="butterfly-flight-anchor" data-state="fly">
+      <div className="butterfly-bob" style={{'--bf-size':`${size}px`,aspectRatio:`${w}/${h}`} as React.CSSProperties}><img className="butterfly-wing-left" src={`/assets/butterflies/${id}-left.webp`} alt="" draggable={false} style={{transformOrigin:`${axis*100}% 50%`}}/><img className="butterfly-wing-right" src={`/assets/butterflies/${id}-right.webp`} alt="" draggable={false} style={{transformOrigin:`${axis*100}% 50%`}}/></div>
+    </div></div></div>)}</div>,document.body);
 };

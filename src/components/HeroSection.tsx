@@ -67,6 +67,9 @@ export const HeroSection: React.FC = () => {
     let interactRafId: number | null = null;
     let impulseRafId: number | null = null;
     let trailFadeTimer: number | null = null;
+    let scrollVelocityTimer: number | null = null;
+    let lastScrollY = window.scrollY;
+    let lastScrollAt = performance.now();
 
     let currentX = 0;
     let currentY = 0;
@@ -79,6 +82,17 @@ export const HeroSection: React.FC = () => {
     let lastRawTime = 0;
     let lastSparkleTime = 0;
     let ringIdx = 0;
+
+    const handleScrollVelocity = () => {
+      const now = performance.now();
+      const dt = Math.max(8, now - lastScrollAt);
+      const nextY = window.scrollY;
+      pointerRef.current.scrollVelocity = ((nextY - lastScrollY) / dt) * 16;
+      lastScrollY = nextY;
+      lastScrollAt = now;
+      if (scrollVelocityTimer !== null) window.clearTimeout(scrollVelocityTimer);
+      scrollVelocityTimer = window.setTimeout(() => { pointerRef.current.scrollVelocity = 0; }, 140);
+    };
 
     const activeAlertButterflies = new Map<Element, number>();
 
@@ -229,7 +243,7 @@ export const HeroSection: React.FC = () => {
         }
       }
 
-      const butterflyWraps = stage.querySelectorAll('.butterfly-parallax-wrap');
+      const butterflyWraps = document.querySelectorAll('.butterfly-parallax-wrap');
       const fleeRadius = isTap ? 240 : 145;
       const tapAwayScale = isTap ? 1.3 : 1;
       butterflyWraps.forEach((wrap) => {
@@ -433,6 +447,7 @@ export const HeroSection: React.FC = () => {
     stage.addEventListener('pointerup', handlePointerUp, { passive: true });
     stage.addEventListener('pointercancel', handlePointerUp, { passive: true });
     stage.addEventListener('pointerleave', handlePointerLeave, { passive: true });
+    window.addEventListener('scroll', handleScrollVelocity, { passive: true });
     motionQuery.addEventListener('change', handleMotionChange);
 
     return () => {
@@ -440,12 +455,14 @@ export const HeroSection: React.FC = () => {
       if (interactRafId !== null) window.cancelAnimationFrame(interactRafId);
       if (impulseRafId !== null) window.cancelAnimationFrame(impulseRafId);
       if (trailFadeTimer !== null) window.clearTimeout(trailFadeTimer);
+      if (scrollVelocityTimer !== null) window.clearTimeout(scrollVelocityTimer);
       activeAlertButterflies.forEach((tid) => window.clearTimeout(tid));
       stage.removeEventListener('pointermove', handlePointerMove);
       stage.removeEventListener('pointerdown', handlePointerDown);
       stage.removeEventListener('pointerup', handlePointerUp);
       stage.removeEventListener('pointercancel', handlePointerUp);
       stage.removeEventListener('pointerleave', handlePointerLeave);
+      window.removeEventListener('scroll', handleScrollVelocity);
       motionQuery.removeEventListener('change', handleMotionChange);
     };
   }, []);
@@ -475,7 +492,7 @@ export const HeroSection: React.FC = () => {
         ))}
       </div>
 
-      <ButterflyLayer />
+      <ButterflyLayer pointerRef={pointerRef} />
       <Navigation />
       <HeroTypography />
 

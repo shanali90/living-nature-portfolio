@@ -14,6 +14,8 @@ CROP_DIR = ROOT / "audit-report-3" / "crops" / "clean-plate"
 CROP_DIR.mkdir(parents=True, exist_ok=True)
 
 CANDS = [
+    ("bf-portrait-static", 757, 380, 60, 56),
+    ("bf-shadow-speck", 920, 480, 150, 140),
     ("bf-sky-a", 968, 547, 70, 57),
     ("bf-sky-b", 1715, 551, 70, 57),
     ("bf-sky-c", 466, 727, 52, 65),
@@ -206,11 +208,28 @@ def main():
     H, W = img_bgr.shape[:2]
 
     inpaint_mask = np.zeros((H, W), np.uint8)
+    candidate_masks = {}
     for cid, x, y, w, h in CANDS:
+        if cid in ("bf-shadow-speck", "bf-portrait-static"):
+            # These small baked silhouettes fall below the orange-component
+            # area threshold. Use tight masks with a 5px edge expansion.
+            m = np.zeros((h + 10, w + 10), np.uint8)
+            cv2.ellipse(m, (w // 2 + 5, h // 2 + 5), (w // 2, h // 2), -18, 0, 360, 1, -1)
+            x0, y0 = max(0, x - 5), max(0, y - 5)
+            cmask = np.zeros((H, W), np.uint8)
+            cmask[y0:y0 + m.shape[0], x0:x0 + m.shape[1]] = m
+            candidate_masks[cid] = cmask
+            inpaint_mask[y0:y0 + m.shape[0], x0:x0 + m.shape[1]] = np.maximum(
+                inpaint_mask[y0:y0 + m.shape[0], x0:x0 + m.shape[1]], m
+            )
+            continue
         px, py = int(w * 0.4) + 20, int(h * 0.4) + 20
         x0, y0 = max(0, x - px), max(0, y - py)
         x1, y1 = min(W, x + w + px), min(H, y + h + py)
         m = tight_butterfly_mask(img_bgr[y0:y1, x0:x1])
+        cmask = np.zeros((H, W), np.uint8)
+        cmask[y0:y0 + m.shape[0], x0:x0 + m.shape[1]] = m
+        candidate_masks[cid] = cmask
         inpaint_mask[y0:y1, x0:x1] = np.maximum(inpaint_mask[y0:y1, x0:x1], m)
 
     # Also catch any bright orange monarch blobs not in CANDS
@@ -225,6 +244,16 @@ def main():
 
     cv2.imwrite(str(ROOT / "scripts" / "inpaint-mask.png"), inpaint_mask * 255)
     cleaned = exemplar_inpaint_local(img_bgr, inpaint_mask, patch_r=7)
+    manual_mask=np.maximum(candidate_masks["bf-shadow-speck"],candidate_masks["bf-portrait-static"])
+    telea=cv2.inpaint(img_bgr,manual_mask,4,cv2.INPAINT_TELEA)
+    cleaned[manual_mask>0]=telea[manual_mask>0]
+    # Match the fine, low-amplitude image grain in the local sky around the
+    # tiny dark silhouette. A subtle monochrome grain avoids a visibly soft patch.
+    grain_mask = np.maximum(candidate_masks["bf-shadow-speck"],candidate_masks["bf-portrait-static"]).astype(np.float32)
+    grain_mask = cv2.GaussianBlur(grain_mask, (0, 0), 1.0)
+    rng = np.random.default_rng(6012)
+    grain = rng.normal(0.0, 2.2, (H, W, 1)).astype(np.float32)
+    cleaned = np.clip(cleaned.astype(np.float32) + grain * grain_mask[:, :, None], 0, 255).astype(np.uint8)
     cv2.imwrite(str(ROOT / "scripts" / "meadow-cleaned-2688.jpg"), cleaned, [cv2.IMWRITE_JPEG_QUALITY, 95])
 
     # Verify sharpness & save 300% crops
@@ -233,8 +262,8 @@ def main():
         pad = 40
         x0, y0 = max(0, x - pad), max(0, y - pad)
         x1, y1 = min(W, x + w + pad), min(H, y + h + pad)
-        pmask = inpaint_mask[y0:y1, x0:x1]
-        ring = cv2.dilate(pmask, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (41, 41))) - pmask
+        pmask = candidate_masks[cid][y0:y1, x0:x1]
+        ring = cv2.dilate(pmask, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (41, 41))) - inpaint_mask[y0:y1, x0:x1]
         v_patch = laplacian_var(cleaned[y0:y1, x0:x1], pmask)
         v_ring = laplacian_var(cleaned[y0:y1, x0:x1], ring)
         ratio = v_patch / max(1e-3, v_ring)
@@ -264,13 +293,13 @@ def main():
     for wdt in (768, 1280, 1920, 2560):
         hgt = int(round(wdt * H / W))
         v = clean_pil.resize((wdt, hgt), Image.LANCZOS)
-        save_img(v, ROOT / "public" / "assets" / f"meadow-{wdt}.avif")
-        save_img(v, ROOT / "public" / "assets" / f"meadow-{wdt}.webp")
+        save_img(v, ROOT / "public" / "assets" / f"meadow-clean-v8-{wdt}.avif")
+        save_img(v, ROOT / "public" / "assets" / f"meadow-clean-v8-{wdt}.webp")
 
     # 3840 variant upscaled cleanly from cleaned 2688 with gentle unsharp mask
     v3840 = clean_pil.resize((3840, 2160), Image.LANCZOS)
-    save_img(v3840, ROOT / "public" / "assets" / "meadow-3840.avif")
-    save_img(v3840, ROOT / "public" / "assets" / "meadow-3840.webp")
+    save_img(v3840, ROOT / "public" / "assets" / "meadow-clean-v8-3840.avif")
+    save_img(v3840, ROOT / "public" / "assets" / "meadow-clean-v8-3840.webp")
 
     # Portrait variant (390:844 aspect, focal center-left hill x=0.38)
     pa = 390 / 844
@@ -281,8 +310,8 @@ def main():
     for wdt in (780, 1170, 1560):
         hgt = int(round(wdt / pa))
         vp = crop_p.resize((wdt, hgt), Image.LANCZOS)
-        save_img(vp, ROOT / "public" / "assets" / f"meadow-portrait-{wdt}.avif")
-        save_img(vp, ROOT / "public" / "assets" / f"meadow-portrait-{wdt}.webp")
+        save_img(vp, ROOT / "public" / "assets" / f"meadow-clean-v8-portrait-{wdt}.avif")
+        save_img(vp, ROOT / "public" / "assets" / f"meadow-clean-v8-portrait-{wdt}.webp")
 
     (CROP_DIR / "sharpness-report.json").write_text(json.dumps(patch_checks, indent=2), encoding="utf-8")
     print("Clean plate rebuild complete.")
@@ -290,3 +319,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+

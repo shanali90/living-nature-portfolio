@@ -23,10 +23,11 @@
 - Left: complete steps 3–9; step 0 README screenshot and visual crop proofs remain open.
 - Assumptions: do not re-run the hands extraction after user reports jagged contour without a precise original-source crop mapping; treat it as open until that contour is directly proven.
 ## Step 3 — Butterflies
-- Done: retained existing split left/right sprite assets, 8 sprite cap, reduced-motion branch, and CSS/WAAPI flight paths. Rebuilt clean sprite cutouts in step 2.
-- In progress: requested shared state machine, content/hand-following perches, scroll migration, early takeoff triggers, and 120-second transition log are not implemented or proven. Existing implementation is deterministic looping flight, so not equivalent.
-- Left: finish those behaviors and capture state transition evidence.
-- Assumptions: keep existing motion implementation as baseline while extending, rather than replacing sprites/components wholesale.
+- Done: replaced cyclic WAAPI paths with one shared rAF state machine (FLY, APPROACH, LAND, REST, TAKEOFF), 6 visible desktop sprites / 3 mobile, split-wing flap states, viewport-aware flower/hand/headline/section/card perches with config offsets, scroll migration, pointer/click/tap takeoff, reduced-motion rest and hidden-tab pause. Position updates are transform-only; perch DOM reads are cached at 2Hz and hand anchors follow the live bone points.
+- Done: 120-second desktop browser session logged 367 state transitions and all five perch types; all five states appeared, six butterflies were visible, 774 position samples had 0 stationary consecutive FLY frames, and 0 desktop console/page errors. Playwright butterfly-state and mobile reduced-motion checks pass.
+- In progress: the 2× screenshot revealed a baked dark butterfly remnant in the portrait meadow despite the earlier clean-plate pass. Added a tight mask and grain-matched patch to the derived clean plate and switched the runtime to versioned output assets; visual verification of that correction and refreshed 120-second evidence is pending. The first mobile audit had one transient `ERR_NETWORK_CHANGED` resource error.
+- Left: verify the clean backdrop remnant is gone, rerun the 120-second log against the final asset set, and save its JSON/screenshots into the final audit report.
+- Assumptions: use the sway-map flower coordinates mapped to the selected backdrop dimensions; a close pointer/click/tap causes local takeoff. Keep six total desktop butterflies and three visible on mobile.
 
 ## Step 4 — Meadow liveness
 - Done: ran `scripts/build-sway-map.py`; generated 1344x756 map and 14 flower perch anchors. Existing scene already has shader meadow, motion, cloud parallax, and reduced motion.
@@ -68,6 +69,13 @@
 
 # Content pivot: AI / Machine Learning portfolio
 
+## Pause point — user requested stop
+- Content pivot Parts A/B/C are complete and pushed in commits `e3b23e7`, `e1a7bcd`, and `72847e7`.
+- Step 3 is partially implemented locally and not committed/pushed. `ButterflyLayer.tsx`, `HeroSection.tsx`, `portfolioConfig.ts`, `butterflies.css`, `index.html`, `BackgroundScene.tsx`, `scripts/rebuild_clean_plate.py`, and new `public/assets/meadow-clean-final-*` files contain uncommitted work. Original `my-assets/` and source images were not deleted or edited.
+- Before this pause, Playwright's 11 tests passed and the prior build/typecheck passed, but both must be rerun after the latest local changes. A 120-second audit recorded 367 transitions, all five states and all five perch types, six desktop butterflies, 774 moving samples, and no desktop console errors. A mobile audit recorded three visible butterflies and one transient `ERR_NETWORK_CHANGED` resource error.
+- The most recent clean-plate sharpness run passed 10/11 candidates; `bf-sky-a` was 0.278 (<0.70). A 300% crop shows the baked butterfly removed from the patched portrait area, but the remaining local patch and screenshot from `meadow-clean-final-*` still need visual review. The newest 120-second audit must be repeated after the latest code/assets.
+- Resume at step 3: rerun `npm run build`, `npx tsc --noEmit`, Playwright, final-asset screenshots and the 120-second audit; resolve or report the failed sharpness check; then update this file and commit/push step 3. Steps 4, 5, 6, 8 and final verification remain.
+
 ## Part A — Remove film editing content and rewrite copy
 - Done: changed hero, navigation, role, page title, social metadata, About and Contact to AI/ML content; removed the video card/modal section and old card images; resume CTA and email/LinkedIn fields are hidden because no files/values are configured. About bio matches the GitHub profile bio. README notes display-name check (GitHub says “Shan”).
 - Done: scanned `src/`, `index.html`, and `README.md` for requested editing terms; no matches.
@@ -86,3 +94,21 @@
 - Done: README now links all responsive screenshots and documents the missing project art/demo inputs.
 - Left: add authentic thumbnail/demo media when available; obtain owner review for Wheat Disease Project and SaveIt descriptions. No remaining verification step in this content pivot.
 - Assumptions: the capture script uses local Chrome at device scale factor 2 as visual proof. The unavailable project art uses neutral monochrome fallback cards; no sample output was fabricated for mini-demos.
+
+## Resume run — 2026-12-15
+
+### Step 3 — Butterflies (completed locally; commit pending)
+- The centralized state machine, 6 desktop / 3 mobile count, all five states, five perch categories, pointer/scroll takeoff, reduced-motion rest, hidden-tab pause and transform-driven motion are implemented.
+- Visual/audit proof: 120-second desktop scroll session produced 390 transitions, 786 position samples, six visible butterflies and zero browser errors; mobile showed three with zero errors. Playwright passed all 11 tests, including the state/perch and mobile/reduced-motion checks. Desktop screenshot: `audit-report-4/butterflies-desktop.png`; mobile screenshot: `audit-report-4/butterflies-mobile.png`; logs alongside.
+- Clean plate now uses version 8. Removed the baked portrait butterflies and inspected the 300% before/after crop. All 12 sharpness checks passed (minimum 0.701). Original source images and `my-assets/` remain intact.
+- Verification after the final v8 asset: pending immediately before commit.
+- Assumptions: small WebGL sprites use the same centralized state machine as DOM butterflies; background source butterflies are inpainted from generated derivatives, with the original preserved.
+
+### Remaining steps
+- Step 4 Meadow liveness: in progress; audit existing shader sway/cloud shadows/parallax/shockwaves and implement pollen/seed particles if absent. Need frame-diff visual proof.
+- Step 5 hand placement: open; measure and adjust across the three viewports, then capture screenshots.
+- Step 6 finger animation: open; verify mesh/joint motion and gesture logs; use pose-frame fallback only if mesh check fails.
+- Step 7 Projects: completed in prior pushed content pivot (`e1a7bcd`); do not redo.
+- Step 8 Performance: open; self-host fonts and measure mobile Lighthouse targets.
+- Step 9 final audit: open; capture 1440x900, 768x1024 and 390x844 screenshots, hand crops, frame diffs, butterfly/joint logs; update README and push.
+- Assumptions carried forward: missing user project art, live demo URLs, resume, email and LinkedIn remain unfilled; no fabricated media/contact details. AI project descriptions for Wheat Disease Project and SaveIt still need owner review.

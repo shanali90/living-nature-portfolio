@@ -1,9 +1,9 @@
 ﻿.butterfly-stage {
-  position: absolute;
+  position: fixed;
   inset: 0;
   z-index: 18;
   pointer-events: none;
-  overflow: hidden;
+  overflow: clip;
 }
 
 .butterfly-parallax-wrap {
@@ -46,9 +46,8 @@
   perspective: 340px;
   transform-style: preserve-3d;
   filter: drop-shadow(0 6px 10px rgba(15, 36, 62, 0.16));
-  animation: butterfly-thermal-bob var(--bob-duration, 3.4s) ease-in-out infinite;
-  animation-delay: var(--bob-delay, 0s);
   will-change: transform;
+  transform: translate(-50%, -50%);
 }
 
 .butterfly-wing-left,
@@ -72,6 +71,18 @@
   animation: wing-flap-right var(--flap-cycle, 2.7s) ease-in-out infinite;
   animation-delay: var(--flap-delay, 0s);
 }
+
+.butterfly-flight-anchor[data-state='rest'] .butterfly-wing-left,
+.butterfly-flight-anchor[data-state='rest'] .butterfly-wing-right {
+  animation: butterfly-rest-wing 3.2s ease-in-out infinite;
+}
+.butterfly-flight-anchor[data-state='approach'] .butterfly-wing-left,
+.butterfly-flight-anchor[data-state='approach'] .butterfly-wing-right { animation-duration: 3.1s; }
+.butterfly-flight-anchor[data-state='land'] .butterfly-wing-left,
+.butterfly-flight-anchor[data-state='land'] .butterfly-wing-right { animation-duration: 1.2s; }
+.butterfly-flight-anchor[data-state='takeoff'] .butterfly-wing-left,
+.butterfly-flight-anchor[data-state='takeoff'] .butterfly-wing-right { animation-duration: .14s; }
+@keyframes butterfly-rest-wing { 0%,100% { transform: rotateY(26deg); } 50% { transform: rotateY(8deg); } }
 
 @keyframes wing-flap-left {
   0% {
