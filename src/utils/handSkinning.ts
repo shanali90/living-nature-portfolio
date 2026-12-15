@@ -92,7 +92,7 @@ export function computeHandPlacements(
   const isMobile = vw <= 640;
   const isTablet = vw > 640 && vw <= 1024;
 
-  // Balance visual weight & ensure forearm cut ends stay >= 15vw beyond viewport
+  // Balance visual weight and keep forearm ends >= 15vw beyond viewport
   const robotW = isMobile ? vw * 0.64 : isTablet ? vw * 0.50 : vw * 0.50;
   const humanW = isMobile ? vw * 0.72 : isTablet ? vw * 0.54 : vw * 0.54;
 
@@ -110,7 +110,7 @@ export function computeHandPlacements(
   let shiftR = approachT * travel + leanX * (isMobile ? 4 : 12);
   let shiftH = -approachT * travel + leanX * (isMobile ? 4 : 12);
 
-  // Clamp so cut forearm ends NEVER come closer than 15vw to viewport edge
+  // Clamp so forearm ends NEVER come closer than 15vw to viewport edge
   const minOff = vw * 0.15;
   shiftR = Math.min(shiftR, robotBaseOff - minOff);
   shiftH = Math.max(shiftH, -(humanBaseOff - minOff));

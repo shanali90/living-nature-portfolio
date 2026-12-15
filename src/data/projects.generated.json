@@ -1,0 +1,259 @@
+{
+  "repos": [
+    {
+      "name": "mark-liv-jarvis",
+      "title": "Mark Liv Jarvis",
+      "summary": "⚙️ MARK LIV (54) The Ultimate Cross-Platform Personal AI Assistant — By FatihMakes",
+      "description": "⚙️ MARK LIV (54) The Ultimate Cross-Platform Personal AI Assistant — By FatihMakes\n\nA real-time voice AI that can hear, see, speak, and control your computer — on any OS. Supports Windows, macOS, and Linux. Built on the Gemini Live API for native audio streaming, delivering zero subscriptions and total digital autonomy.\n\nMARK LIV is the release where JARVIS gets a face. A holographic head sits at the centre of the HUD and speaks your assistant's words with real lip-sync — not a jaw flapping to the volume meter, but actual mouth shapes: lips closing on m , b , p , spreading on i , rounding on u . Brows ride the sentence, the eyes flick between fixation points, and it blinks. Turn the sound down and you can follow roughly what it just said.",
+      "features": [
+        "**no new dependencies** — it runs on the PyQt6 and numpy the app already needed;",
+        "**no OpenGL, no shaders, no GPU driver** to disagree with you — a VM, a remote desktop session and an old integrated laptop all render the same picture;",
+        "**one 25 KB asset**, and everything else is a formula.",
+        "**the audio** — a formant read of each 20 ms slice gives openness (how far the jaw drops) and width (spread for *i* and *e*, rounded for *u* and *o*). This is physics, so it is language-independent by construction.",
+        "**the transcript** — because no spectrum can tell you the lips are *closed*. /m/, /b/ and /p/ look identical to a filter bank and completely different on a face. The words supply the shape; the audio supplies the timing and the force.",
+        "Answers were sometimes **logged and spoken twice** — the Live API re-sends the tail of a transcript across the several turn-completes a tool call produces. Now de-duplicated at both the chunk and the flush level."
+      ],
+      "language": "Python",
+      "languages": [
+        "Python",
+        "HTML",
+        "PowerShell",
+        "Batchfile"
+      ],
+      "topics": [],
+      "updated_at": "2026-12-04T11:09:51Z",
+      "html_url": "https://github.com/shanali90/mark-liv-jarvis",
+      "homepage": "",
+      "readmeMissing": false,
+      "category": "AI Agent"
+    },
+    {
+      "name": "wheat_disease_project",
+      "title": "Wheat Disease Project",
+      "summary": "Wheat disease project; repository README is unavailable, so details need owner review.",
+      "description": "The repository name suggests a wheat disease project. Technical details need owner review.",
+      "features": [],
+      "language": "Other",
+      "languages": [],
+      "topics": [],
+      "updated_at": "2025-11-22T21:28:50Z",
+      "html_url": "https://github.com/shanali90/wheat_disease_project",
+      "homepage": "",
+      "readmeMissing": true,
+      "category": "Computer Vision"
+    },
+    {
+      "name": "ai-cv-screening-tool",
+      "title": "AI CV Screening Tool",
+      "summary": "Production-grade AI-powered Candidate CV Screening & Ranking application built for Techwave Developers .",
+      "description": "Production-grade AI-powered Candidate CV Screening & Ranking application built for Techwave Developers .\n\n- Backend: Python 3.11+, FastAPI, SQLAlchemy 2 (SQLite locally, Neon PostgreSQL in production via psycopg), Pydantic v2, google-genai SDK, pypdf/pdfplumber, python-docx, reportlab, bcrypt, PyJWT (HS256 in HttpOnly cookie), slowapi (rate limiting), python-dotenv. - Frontend: Node 18+/20+, React 18, Vite, TypeScript, Tailwind CSS, React Router v6, TanStack Query v5, Lucide React icons, Recharts. - Single Command: FastAPI serves the built React frontend ( /dist ) in production; Vite dev server proxies /api during development.\n\n[!WARNING] Microsoft OneDrive / Cloud Sync Advisory : If this project is stored inside a OneDrive, Dropbox, or iCloud synced folder, real-time file synchronizers can lock SQLite database files ( cvscreener.db , .db-wal , .db-shm ) and introduce file latency into node modules . If you experience locking issues or EBUSY errors, copy or clone the project directory to an unsynced local path (such as C:\\projects\\cv-screening ).",
+      "features": [
+        "**Backend:** Python 3.11+, FastAPI, SQLAlchemy 2 (SQLite locally, Neon PostgreSQL in production via psycopg), Pydantic v2, google-genai SDK, pypdf/pdfplumber, python-docx, reportlab, bcrypt, PyJWT (HS256 in HttpOnly cookie), slowapi (rate limiting), python-dotenv.",
+        "**Frontend:** Node 18+/20+, React 18, Vite, TypeScript, Tailwind CSS, React Router v6, TanStack Query v5, Lucide React icons, Recharts.",
+        "**Single Command:** FastAPI serves the built React frontend (`/dist`) in production; Vite dev server proxies `/api` during development.",
+        "**Windows (PowerShell):**",
+        "**Linux / macOS / WSL (Bash):**",
+        "**Application URL:** [http://localhost:8000](http://localhost:8000)"
+      ],
+      "language": "Python",
+      "languages": [
+        "Python",
+        "TypeScript",
+        "PowerShell",
+        "Shell",
+        "JavaScript",
+        "CSS",
+        "Dockerfile",
+        "HTML"
+      ],
+      "topics": [],
+      "updated_at": "2026-12-15T04:58:52Z",
+      "html_url": "https://github.com/shanali90/ai-cv-screening-tool",
+      "homepage": "",
+      "readmeMissing": false,
+      "category": "AI Agent"
+    },
+    {
+      "name": "resumeiq",
+      "title": "Resumeiq",
+      "summary": "ResumeIQ — AI-Powered Resume Analyzer & Job Matching System",
+      "description": "ResumeIQ — AI-Powered Resume Analyzer & Job Matching System\n\nLive Production Instance : https://resumeiq-43uio4qwnnkl.streamlit.app Note : Streamlit Community Cloud instances sleep after inactivity. Click \"Yes, get this app back up!\" to wake in ~30–60 seconds.\n\nResumeIQ is an explainable, intelligent resume evaluation and candidate-job matching platform built with FastAPI, Streamlit, and Google Gemini.",
+      "features": [
+        "**Environment**: `Docker`",
+        "**Instance Type**: `Free (512 MB RAM)`",
+        "**Branch**: `main`",
+        "`GEMINI_API_KEY`: *(Your key or leave empty)*",
+        "`GEMINI_MODEL`: `gemini-2.5-flash`",
+        "`APP_ENV`: `production`"
+      ],
+      "language": "Python",
+      "languages": [
+        "Python",
+        "Shell",
+        "Dockerfile"
+      ],
+      "topics": [],
+      "updated_at": "2026-11-12T19:14:48Z",
+      "html_url": "https://github.com/shanali90/resumeiq",
+      "homepage": "",
+      "readmeMissing": false,
+      "category": "AI Agent"
+    },
+    {
+      "name": "ai-youtube-video-summarizer",
+      "title": "AI YouTube Video Summarizer",
+      "summary": "A full-stack, strictly monochrome ( 000000 – FFFFFF – F2F2F2 ) web application that validates YouTube URLs, retrieves official captions/subtitles on the backend without downloading video or audio files, summarizes short and long videos via Google Gemini ( google-genai SDK with single-pass up to 45k chars and paced map-reduce chunking above), persists summaries and Q&A threads in SQLite , and exports clean .TXT and monochrome .PDF reports. Includes a direct Manual Transcript Fallback if YouTube blocks datacenter/ISP connections.",
+      "description": "A full-stack, strictly monochrome ( 000000 – FFFFFF – F2F2F2 ) web application that validates YouTube URLs, retrieves official captions/subtitles on the backend without downloading video or audio files, summarizes short and long videos via Google Gemini ( google-genai SDK with single-pass up to 45k chars and paced map-reduce chunking above), persists summaries and Q&A threads in SQLite , and exports clean .TXT and monochrome .PDF reports. Includes a direct Manual Transcript Fallback if YouTube blocks datacenter/ISP connections.\n\n- Backend ( backend/ ) : FastAPI, Pydantic v2, SQLite ( sqlite3 with WAL mode and cascade foreign keys), youtube-transcript-api v1.x (with IPv4 adapter & bounded connect/read timeouts), google-genai SDK (45s/90s timeouts, auto-skip on 404/400, fallback across gemini-3.5-flash-lite → gemini-3.8-flash → gemini-3.6-flash → gemini-2.5-flash → gemini-2.0-flash ), and reportlab + uharfbuzz + python-bidi with bundled Noto fonts for Latin, Hindi (Devanagari), Urdu, and Arabic PDF generation. - Frontend ( frontend/ ) : React 18, Vite, React Router v6, Tailwind CSS, Lucide icons, Inter typography, 120-second AbortController timeout, and strict monochrome palette ( 000000 , FFFFFF , 1A1A1A , 6B6B6B , D9D9D9 , F2F2F2 ).\n\n| Route | Page | Purpose | | --- | --- | --- | | / | HomePage | Paste YouTube URL (or expand Or paste transcript text directly ), choose style ( Short , Detailed , Bullet Points ) and language, track step-by-step progress | | /summary/:id | SummaryPage | View video header, Copy Summary, Download .TXT / .PDF , key points, main takeaways, and clickable youtu.be/{id}?t={sec} timestamps | | /ask & /ask/:id | AskQuestionsPage | Select a saved video, use suggested starter chips, and ask follow-up questions grounded strictly in the transcript | | /history | HistoryPage | Search saved summaries, jump to summary/Q&A views, or delete records with confirmation | | /about | AboutHelpPage | Explains the 4-step pipeline, supported URL formats, caption/rate-limit constraints, and privacy protections | | | NotFoundPage | Monochrome 404 fallback page with link back to Home |",
+      "features": [
+        "**Backend (`backend/`)**: FastAPI, Pydantic v2, SQLite (`sqlite3` with WAL mode and cascade foreign keys), `youtube-transcript-api` v1.x (with IPv4 adapter & bounded connect/read timeouts), `google-genai` SDK (45s/90s timeouts, auto-skip on 404/400, fallback across `gemini-3.5-flash-lite` → `gemini-3.8-flash` → `gemini-3.6-flash` → `gemini-2.5-flash` → `gemini-2.0-flash`), and `reportlab` + `uharfbuzz` + `python-bidi` with bundled Noto fonts for Latin, Hindi (Devanagari), Urdu, and Arabic PDF generation.",
+        "**Frontend (`frontend/`)**: React 18, Vite, React Router v6, Tailwind CSS, Lucide icons, `Inter` typography, 120-second `AbortController` timeout, and strict monochrome palette (`#000000`, `#FFFFFF`, `#1A1A1A`, `#6B6B6B`, `#D9D9D9`, `#F2F2F2`).",
+        "**Root Directory**: `backend`",
+        "**Runtime**: `Python 3`",
+        "**Build Command**: `pip install -r requirements.txt`",
+        "**Start Command**: `uvicorn app.main:app --host 0.0.0.0 --port $PORT`"
+      ],
+      "language": "Python",
+      "languages": [
+        "Python",
+        "JavaScript",
+        "CSS",
+        "HTML"
+      ],
+      "topics": [],
+      "updated_at": "2026-11-28T20:57:04Z",
+      "html_url": "https://github.com/shanali90/ai-youtube-video-summarizer",
+      "homepage": "https://ai-youtube-video-summarizer-two.vercel.app",
+      "readmeMissing": false,
+      "category": "AI Agent"
+    },
+    {
+      "name": "-InboxPilot",
+      "title": "InboxPilot",
+      "summary": "InboxPilot is a self-hosted Gmail-to-WhatsApp assistant for secure inbox triage,",
+      "description": "InboxPilot is a self-hosted Gmail-to-WhatsApp assistant for secure inbox triage, designed for secure, owner-controlled inbox triage. It fetches unread Gmail messages, stores their full text in SQLite or PostgreSQL, classifies them into ten practical categories, and sends owner-only WhatsApp notifications. Reply drafting is human-in-the-loop: a draft is shown first and cannot be sent until the owner explicitly approves it. DRY RUN=true is the safe default.\n\n- Gmail history polling with fallback, classification, archive decisions, and idempotency. - Owner-only signed WhatsApp webhook with paginated menus and 24-hour outbox handling. - Redacted, prompt-injection-resistant reply drafts with hash, recipient, and thread locks. - Dry-run approvals, pause kill switch, send caps, secret scanning, and local simulators. - Ten-category triage: Urgent & Priority, Work & Projects, Interviews & Careers, Clients & Support, Finance & Billing, Security & Alerts, DevOps & Server Alerts, Education & Internships, Newsletters & Updates, and General & Personal. - Full plain-text Gmail extraction with cleaned HTML fallback and a structured Email Explainer for View actions. - Meta-safe interactive payload sanitization with plain-text fallback delivery. - Email lifecycle tracking keeps viewed and draft emails active until approval, archival, sending, or deletion.\n\nWebhook signatures use HMAC-SHA256 and owner normalization is checked before processing. Sensitive emails are handled deterministically and never sent to Gemini. Email text is delimited and redacted before prompts. Draft approval re-fetches the Gmail message, checks its original recipient and thread, hashes the exact draft, and respects no-reply, mailing-list, auto-submitted, pause, and dry-run safeguards. OAuth refresh tokens are encrypted at rest with Fernet; credentials and environment files are ignored. Prompt-injection defenses treat email content as untrusted data and keep it outside the system instructions. Reply approval re-fetches the original Gmail thread, validates the recipient, checks the draft hash, enforces send limits, and honors dry-run mode.",
+      "features": [
+        "Gmail history polling with fallback, classification, archive decisions, and idempotency.",
+        "Owner-only signed WhatsApp webhook with paginated menus and 24-hour outbox handling.",
+        "Redacted, prompt-injection-resistant reply drafts with hash, recipient, and thread locks.",
+        "Dry-run approvals, pause kill switch, send caps, secret scanning, and local simulators.",
+        "Ten-category triage: Urgent & Priority, Work & Projects, Interviews & Careers,",
+        "Clients & Support, Finance & Billing, Security & Alerts, DevOps & Server Alerts,"
+      ],
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "topics": [],
+      "updated_at": "2026-12-15T04:59:45Z",
+      "html_url": "https://github.com/shanali90/-InboxPilot",
+      "homepage": "",
+      "readmeMissing": false,
+      "category": "Web App"
+    },
+    {
+      "name": "AI_based_face_attandence",
+      "title": "AI Based Face Attendance",
+      "summary": "Presence — AI Face-Recognition Attendance System",
+      "description": "Presence — AI Face-Recognition Attendance System\n\nSupervisor Quick Start: Start with 00 IMPORTANT FOR SUPERVISOR/MUST READ SUPERVISOR.md (PDF) and Presence Final Report.pdf. Repository: https://github.com/shanali90/AI based face attandence (Private GitHub repository — Localhost delivery)\n\nPresence is an AI-powered face-recognition attendance system built with Python 3.11 , Flask , SQLAlchemy , SQLite , and InsightFace (ArcFace) behind a clean Recognizer abstraction, paired with browser-based webcam capture ( getUserMedia posting frames to /api/recognize at ~5 fps) and a vanilla HTML/CSS/JS frontend.",
+      "features": [
+        "**Argon2id Password Hashing:** Admin credentials are hashed and verified with `argon2-cffi` (with automatic rehash checks on login and dummy hash verification for unknown accounts to reduce timing signals).",
+        "**CSRF Protection:** `Flask-WTF` `CSRFProtect` is enabled globally across state-changing endpoints; clients fetch a session-bound token via `GET /auth/csrf-token` and pass `X-CSRFToken`.",
+        "**Secure Session Cookies:** Configured with `HttpOnly=True`, `SameSite=Lax`, `Secure=True` (configurable only for local HTTP dev), and session clearing on login to prevent session fixation.",
+        "**Login Rate Limiting & Lockout:** Combines sliding-window per-IP/per-username throttling with persistent DB-backed account lockout (`Admin.locked_until`), returning `429 Too Many Requests` with `Retry-After`.",
+        "**Security Headers:** Sets `Content-Security-Policy`, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy: camera=(self), microphone=(), geolocation=()`, `Cross-Origin-Opener-Policy`, `Cross-Origin-Resource-Policy`, and `Cache-Control: no-store` on `/auth`, `/admin`, and `/api` routes.",
+        "**Biometric Data Protection:** Face embeddings are serialized without `pickle` and encrypted using `Fernet` (`FERNET_KEY` from `.env`). Raw photos are never saved to disk or the database."
+      ],
+      "language": "Python",
+      "languages": [
+        "Python",
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "PowerShell",
+        "Procfile"
+      ],
+      "topics": [],
+      "updated_at": "2026-12-15T04:58:06Z",
+      "html_url": "https://github.com/shanali90/AI_based_face_attandence",
+      "homepage": "",
+      "readmeMissing": false,
+      "category": "Computer Vision"
+    },
+    {
+      "name": "nlp-lab-04-bow-cosine",
+      "title": "NLP Lab 04 BOW Cosine",
+      "summary": "- Bag of Words (BoW): Converting text into numerical vectors by counting word occurrences (ignoring order). - Cosine Similarity: Measuring how similar two documents are by computing the cosine of the angle between their BoW vectors.",
+      "description": "- Bag of Words (BoW): Converting text into numerical vectors by counting word occurrences (ignoring order). - Cosine Similarity: Measuring how similar two documents are by computing the cosine of the angle between their BoW vectors.\n\nTask 1 – Bag of Words Matrix Builds a BoW matrix from a small product-review corpus using CountVectorizer with English stop-word removal, and displays it as a Pandas DataFrame.\n\nTask 2 – Document Search Engine Ranks a set of documents against a user query using cosine similarity on their BoW vectors.",
+      "features": [
+        "**Bag of Words (BoW):** Converting text into numerical vectors by counting word occurrences (ignoring order).",
+        "**Cosine Similarity:** Measuring how similar two documents are by computing the cosine of the angle between their BoW vectors."
+      ],
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "topics": [],
+      "updated_at": "2026-09-14T19:06:04Z",
+      "html_url": "https://github.com/shanali90/nlp-lab-04-bow-cosine",
+      "homepage": "",
+      "readmeMissing": false,
+      "category": "NLP"
+    },
+    {
+      "name": "Nova-Ai-chatboat",
+      "title": "Nova AI Chatbot",
+      "summary": "This is a high-end, AI Chatbot interface powered by the Groq API . It features a modern, responsive design with glassmorphism, ambient background animations, and real-time conversation memory.",
+      "description": "This is a high-end, modern AI Chatbot interface powered by the Groq API . It features a modern, responsive design with glassmorphism, ambient background animations, and real-time conversation memory.\n\n🚀 Key Features - Ultra-Fast Responses : Powered by Groq's Llama 3.1 8B model. - Premium Design : Dark mode with ambient orbs, pulsing status indicators, and smooth transitions. - Memory Retention : Remembers previous messages in the conversation. - Copy to Clipboard : Quick-copy bot responses with a single click. - Responsive Layout : Works beautifully on both desktop and mobile.\n\n1. Prerequisites - Node.js installed (nodejs.org). - A Groq API Key (Get one for free at console.groq.com).",
+      "features": [
+        "**Ultra-Fast Responses**: Powered by Groq's Llama 3.1 8B model.",
+        "**Premium Design**: Dark mode with ambient orbs, pulsing status indicators, and smooth transitions.",
+        "**Memory Retention**: Remembers previous messages in the conversation.",
+        "**Copy to Clipboard**: Quick-copy bot responses with a single click.",
+        "**Responsive Layout**: Works beautifully on both desktop and mobile.",
+        "**Node.js** installed ([nodejs.org](https://nodejs.org/))."
+      ],
+      "language": "CSS",
+      "languages": [
+        "CSS",
+        "JavaScript",
+        "HTML"
+      ],
+      "topics": [],
+      "updated_at": "2026-05-05T12:45:06Z",
+      "html_url": "https://github.com/shanali90/Nova-Ai-chatboat",
+      "homepage": "",
+      "readmeMissing": false,
+      "category": "AI Agent"
+    },
+    {
+      "name": "saveit-review",
+      "title": "Saveit Review",
+      "summary": "Saveit Review; repository README is unavailable, so details need owner review.",
+      "description": "The repository name suggests a review-focused app. Technical details need owner review.",
+      "features": [],
+      "language": "TypeScript",
+      "languages": [],
+      "topics": [],
+      "updated_at": "2026-10-28T21:44:03Z",
+      "html_url": "https://github.com/shanali90/saveit-review",
+      "homepage": "",
+      "readmeMissing": true,
+      "category": "Web App"
+    }
+  ],
+  "featuredOrder": [
+    "mark-liv-jarvis",
+    "AI_based_face_attendance",
+    "wheat_disease_project",
+    "ai-cv-screening-tool",
+    "resumeiq",
+    "ai-youtube-video-summarizer"
+  ],
+  "hiddenRepos": [
+    "skills-copilot-codespaces-vscode",
+    "skills-introduction-to-github",
+    "skills-introduction-to-github2",
+    "my-portfolio",
+    "living-nature-portfolio"
+  ]
+}

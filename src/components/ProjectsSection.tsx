@@ -1,39 +1,42 @@
-import React, { useEffect, useState } from 'react';
-import bundledRepos from '../data/github-repos.json';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import generated from '../data/projects.generated.json';
+import { portfolioConfig } from '../config/portfolioConfig';
 import '../styles/projects.css';
 
-type Repo = typeof bundledRepos[number];
-const CACHE_KEY = 'github-repos-cache-v1';
-const rank = (repo: Repo) => /jarvis|wheat|disease|nlp|chat|ai|ml|resume/i.test([repo.name, repo.description, ...repo.topics, repo.language].join(' ')) ? 0 : /portfolio|web/i.test(repo.name) ? 2 : 1;
+type Project=typeof generated.repos[number];
+const all=(generated.repos as Project[]).filter(p=>!portfolioConfig.projects.hiddenRepos.includes(p.name));
+const featured=portfolioConfig.projects.featuredOrder.map(name=>all.find(p=>p.name===name)).filter((p):p is Project=>Boolean(p));
+const more=all.filter(p=>!portfolioConfig.projects.featuredOrder.includes(p.name));
+const overrides=portfolioConfig.projects.overrides;
+const details=(p:Project)=>({...p,...overrides[p.name],stack:overrides[p.name]?.stack??p.languages,pipeline:overrides[p.name]?.pipeline??['Input','Processing','Model','Output']});
+const titleOf=(p:Project)=>overrides[p.name]?.title??p.title;
 
-export const ProjectsSection: React.FC = () => {
-  const [repos, setRepos] = useState<Repo[]>(bundledRepos);
-  useEffect(() => {
-    try {
-      const cached = sessionStorage.getItem(CACHE_KEY);
-      if (cached) {
-        const parsed = JSON.parse(cached) as { at: number; repos: Repo[] };
-        if (Date.now() - parsed.at < 3600000) { setRepos(parsed.repos); return; }
-      }
-    } catch { /* use bundled data */ }
-    fetch('https://api.github.com/users/shanali90/repos?per_page=100&sort=updated')
-      .then(r => r.ok ? r.json() : Promise.reject())
-      .then((data: Array<Record<string, unknown>>) => data.filter(r => !r.private && !r.fork).map(r => ({ name: String(r.name), description: String(r.description ?? ''), language: String(r.language ?? 'Other'), stars: Number(r.stargazers_count ?? 0), topics: (r.topics as string[] | undefined) ?? [], updated_at: String(r.updated_at), html_url: String(r.html_url) } as Repo)).sort((a,b) => rank(a)-rank(b) || a.name.localeCompare(b.name)))
-      .then(data => { setRepos(data); sessionStorage.setItem(CACHE_KEY, JSON.stringify({ at: Date.now(), repos: data })); })
-      .catch(() => {});
-  }, []);
-  return <section id="projects" className="archive-section projects-section">
-    <div className="ui-chip"><span>GitHub · shanali90</span></div>
-    <h2 className="archive-heading">Code &amp; AI Projects</h2>
-    <p className="about-lead">BS Artificial Intelligence student at IMCS, University of Sindh. Building AI/ML projects alongside film editing.</p>
-    <div className="project-grid">{repos.map(repo => <article className="project-card" key={repo.name}>
-      <div className="project-thumb" style={{ backgroundImage: `linear-gradient(135deg, hsl(${(repo.name.length * 37) % 360} 45% 24%), hsl(${(repo.name.length * 37 + 70) % 360} 52% 42%)), url(https://opengraph.githubassets.com/1/shanali90/${repo.name})` }}>
-        <span>{repo.language}</span>
-      </div>
-      <div className="project-card-body"><div className="project-status">{repo.language} · {new Date(repo.updated_at).toLocaleDateString('en', { month: 'short', year: 'numeric' })}</div>
-        <h3>{repo.name}</h3><p>{repo.description || `${repo.language} project by shanali90.`}</p>
-        <div className="project-footer"><span>★ {repo.stars}</span><a href={repo.html_url} target="_blank" rel="noopener noreferrer">View on GitHub <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M6 3h7v7M13 3 6 10M11 9v4H3V5h4"/></svg></a></div>
-      </div>
-    </article>)}</div>
-  </section>;
+function Pipeline({steps}:{steps:string[]}){return <svg className="project-pipeline" viewBox="0 0 640 90" role="img" aria-label={`Pipeline: ${steps.join(' to ')}`}>{steps.map((s,i)=><g key={s} transform={`translate(${i*160+10},10)`}><rect width="128" height="52" rx="14"/><text x="64" y="32" textAnchor="middle">{s}</text>{i<steps.length-1&&<path d="M132 36h24m-8-7 8 7-8 7"/>}</g>)}</svg>}
+
+export const ProjectsSection:React.FC=()=>{
+ const [selected,setSelected]=useState<number|null>(null); const opener=useRef<HTMLElement|null>(null); const previousScroll=useRef(0); const dialog=useRef<HTMLDivElement>(null);
+ const projects=useMemo(()=>[...featured,...more],[]);
+ const open=(idx:number, source:HTMLElement)=>{opener.current=source;previousScroll.current=window.scrollY;setSelected(idx);history.pushState({project:true},'',`#project-${projects[idx].name}`)};
+ const navigate=(idx:number)=>{const next=(idx+projects.length)%projects.length;setSelected(next);history.replaceState({project:true},'',`#project-${projects[next].name}`)};
+ const close=()=>{setSelected(null);history.replaceState(null,'',location.pathname+location.search);requestAnimationFrame(()=>{window.scrollTo(0,previousScroll.current);opener.current?.focus()})};
+ useEffect(()=>{const hash=decodeURIComponent(location.hash);const match=hash.startsWith('#project-')?projects.findIndex(p=>`#project-${p.name}`===hash):-1;if(match>=0)setSelected(match);const pop=()=>{const h=decodeURIComponent(location.hash);const i=projects.findIndex(p=>`#project-${p.name}`===h);setSelected(i>=0?i:null)};addEventListener('popstate',pop);return()=>removeEventListener('popstate',pop)},[projects]);
+ useEffect(()=>{if(selected===null)return;const old=document.body.style.overflow;document.body.style.overflow='hidden';dialog.current?.focus();const key=(e:KeyboardEvent)=>{if(e.key==='Escape')close();if(e.key==='Tab'&&dialog.current){const els=[...dialog.current.querySelectorAll<HTMLElement>('button,a[href],video,[tabindex="0"]')].filter(el=>el.offsetParent);const first=els[0],last=els[els.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus()}}};addEventListener('keydown',key);return()=>{document.body.style.overflow=old;removeEventListener('keydown',key)}},[selected]);
+ const card=(p:Project,idx:number,large:boolean)=><button key={p.name} type="button" className={`project-card ${large?'project-card--featured':''}`} onClick={e=>open(idx,e.currentTarget)} aria-label={`Open project: ${titleOf(p)}`}>
+  <div className="project-thumb">{overrides[p.name]?.thumbnail&&<img src={overrides[p.name].thumbnail} alt="" loading="lazy"/>}{!overrides[p.name]?.thumbnail&&<svg className="project-placeholder-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 10h32v28H8zM15 18h18M15 24h18M15 30h11"/></svg>}<h3>{titleOf(p)}</h3></div>
+  <div className="project-card-body"><span className="project-status">{overrides[p.name]?.category||p.category} · {new Date(p.updated_at).getFullYear()}</span><p>{overrides[p.name]?.summary||p.summary}</p><div className="project-footer"><span>{overrides[p.name]?.category||p.category} · {p.language}</span><span className="project-pill">View project <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 8h10m-5-5 5 5-5 5"/></svg></span></div></div>
+ </button>;
+ return <section id="projects" className="projects-section">
+  <div className="underground-header"><div className="ui-chip"><span>Featured projects</span></div><h2 className="underground-heading">Selected AI Projects</h2></div>
+  <div className="project-grid project-grid--featured">{featured.map(p=>card(p,projects.indexOf(p),true))}</div>
+  {more.length>0&&<><h2 className="archive-heading more-projects-heading">More projects</h2><div className="project-grid project-grid--more">{more.map(p=>card(p,projects.indexOf(p),false))}</div></>}
+  {selected!==null&&projects[selected]&&(()=>{const p=details(projects[selected]);return <div className="project-modal-backdrop" role="presentation" onMouseDown={e=>{if(e.target===e.currentTarget)close()}}><div className="project-modal" ref={dialog} role="dialog" aria-modal="true" aria-labelledby="project-title" tabIndex={-1}>
+    <button className="project-modal-close" onClick={close} aria-label="Close project">×</button><header className="project-modal-header">{p.thumbnail&&<img src={p.thumbnail} alt=""/>}<div><span className="ui-chip">{p.category||'AI / Machine Learning'} · {new Date(p.updated_at).getFullYear()}</span><h2 id="project-title">{p.title}</h2><p>{p.stack.join(' · ')}</p></div></header>
+    <section><h3>Overview</h3><p>{p.description||p.summary}</p>{p.readmeMissing&&<p className="project-note">Project details need owner review.</p>}</section>
+    {p.features.length>0&&<section><h3>Key features</h3><ul>{p.features.slice(0,6).map(x=><li key={x}>{x}</li>)}</ul></section>}
+    <section><h3>How it works</h3><Pipeline steps={p.pipeline}/></section>
+    {p.demo&&<a href={p.demo} target="_blank" rel="noopener noreferrer">Live demo</a>}
+    <footer className="project-modal-actions"><a className="project-pill project-pill--primary" href={p.html_url} target="_blank" rel="noopener noreferrer">View code on GitHub</a>{p.homepage&&<a href={p.homepage} target="_blank" rel="noopener noreferrer">Live demo</a>}<div><button onClick={()=>navigate(selected-1)}>← Previous</button><button onClick={()=>navigate(selected+1)}>Next →</button></div></footer>
+   </div></div>})()}
+ </section>
 };
+

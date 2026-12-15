@@ -1,4 +1,4 @@
-﻿import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { portfolioConfig } from '../config/portfolioConfig';
 import { ScenePointerState } from '../types/scene';
 import {
@@ -122,7 +122,7 @@ void main() {
       skyCol = mix(skyCol, c3.rgb, c3.a * 0.78);
     }
 
-    // Subtle film grain + shared warm daylight grade
+    // Fine image grain + shared warm daylight grade
     float gr = (hash(gl_FragCoord.xy + fract(u_time) * 19.0) - 0.5) * 0.018;
     outColor = vec4(clamp(skyCol + gr, 0.0, 1.0), 1.0);
     return;
@@ -250,7 +250,7 @@ void main() {
   vec4 tex = texture(u_handTex, v_uv);
   if (tex.a < 0.01) discard;
 
-  // Shared sunlit grade + subtle film grain matching backdrop
+  // Shared sunlit grade + subtle grain matching backdrop
   vec3 col = tex.rgb;
   col = mix(col, col * vec3(1.02, 1.01, 0.985), 0.7);
   col = clamp((col - 0.5) * 1.03 + 0.51, 0.0, 1.0);
@@ -951,3 +951,4 @@ export const BackgroundScene: React.FC<BackgroundSceneProps> = ({ pointerRef }) 
     </div>
   );
 };
+
