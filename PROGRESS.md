@@ -52,3 +52,9 @@
 - In progress: local custom thumbnails/overrides and butterfly perches on project content not implemented; no perch system exists.
 - Left: complete overrides/thumb precedence and connect anchors to future butterfly state machine.
 - Assumptions: show every public non-fork API result, including the newly created living-nature-portfolio repo; API descriptions may be blank and use language fallback.
+
+## Step 8 — Performance
+- Done: inspected implementation: static image sits under a deferred WebGL canvas, requestIdleCallback startup, shared WebGL context, mobile renderScale 0.6/throttle 30/noise octave=1, IntersectionObserver and visibility pause are present; no `readPixels` use found.
+- In progress: fonts still load from Google Fonts, viewport-specific preload/Lighthouse goals not measured, and no performance-mark frame-time report.
+- Left: self-host fonts and run mobile Lighthouse; inspect LCP/TBT and improve where possible.
+- Assumptions: retain current shared-context architecture; do not risk swapping fonts without mapping downloaded font files to each family/weight first.
