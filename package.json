@@ -5,7 +5,7 @@
     "type": "module",
     "scripts": {
         "dev": "vite",
-        "build": "tsc -b && vite build",
+        "build": "tsc -b && vite build && node scripts/fix-pages-paths.mjs",
         "fetch:repos": "node scripts/fetch-github-repos.mjs",
         "preview": "vite preview",
         "lint": "eslint .",
